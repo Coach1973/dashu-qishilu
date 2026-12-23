@@ -52,6 +52,18 @@ section[id]{scroll-margin-top:84px}
     linear-gradient(180deg,var(--night) 0%,var(--deep) 46%,#1b4c9e 82%,#3f86dc 100%)}
 .hero .stars{position:absolute;inset:0;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 62%,#fff,transparent),radial-gradient(1.4px 1.4px at 46% 12%,#ffe9b0,transparent),radial-gradient(1px 1px at 63% 74%,#fff,transparent),radial-gradient(1.3px 1.3px at 82% 26%,#fff,transparent),radial-gradient(1px 1px at 91% 58%,#cfe0ff,transparent),radial-gradient(1.2px 1.2px at 7% 82%,#fff,transparent),radial-gradient(1px 1px at 38% 38%,#fff,transparent),radial-gradient(1.1px 1.1px at 72% 44%,#ffe9b0,transparent);background-size:420px 420px;opacity:.8;animation:twinkle 4s ease-in-out infinite alternate}
 @keyframes twinkle{from{opacity:.55}to{opacity:.95}}
+.hero canvas.fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .ring{position:absolute;left:50%;top:44%;width:min(760px,92vw);aspect-ratio:1;transform:translate(-50%,-50%);
+  border-radius:50%;pointer-events:none;opacity:.55;
+  background:conic-gradient(from 0deg,transparent 0 40deg,rgba(243,207,122,.85) 70deg,transparent 110deg,transparent 190deg,rgba(95,160,234,.8) 230deg,transparent 270deg);
+  -webkit-mask:radial-gradient(closest-side,transparent 78%,#000 79%,#000 82%,transparent 83%);
+  mask:radial-gradient(closest-side,transparent 78%,#000 79%,#000 82%,transparent 83%);
+  animation:spin 26s linear infinite}
+.hero .ring.r2{width:min(600px,78vw);animation:spinRev 19s linear infinite;opacity:.4}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes spinRev{to{transform:translate(-50%,-50%) rotate(-360deg)}}
+.hero h1{background-size:220% 100%;animation:shimmer 5s ease-in-out infinite}
+@keyframes shimmer{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
 .hero-in{position:relative;display:flex;flex-direction:column;align-items:center}
 .kicker{font-size:20px;letter-spacing:.42em;text-indent:.42em;color:#f6e3b8;margin:0;font-weight:500}
 .hero h1{margin:18px 0 0;font-family:var(--serif);font-weight:900;font-size:clamp(52px,9vw,104px);line-height:1.12;letter-spacing:.06em;
@@ -89,8 +101,22 @@ section[id]{scroll-margin-top:84px}
 .entry-body{padding:44px 52px 48px}
 .entry-body blockquote{margin:0;font-family:var(--serif);font-size:25px;line-height:2.05;color:var(--ink)}
 .entry-body blockquote p{margin:0}
-.entry-body .keyline{margin:34px 0 0;padding:24px 28px;background:var(--mist);border-left:6px solid var(--gold);border-radius:0 18px 18px 0;
-  font-family:var(--serif);font-weight:700;font-size:26px;color:var(--navy);line-height:1.7}
+.insight{margin:38px 0 0;padding:30px 32px;background:linear-gradient(180deg,#fff8ec,var(--mist));border:1px solid #f0dfba;border-radius:22px}
+.insight-q{font-family:var(--serif);font-weight:900;font-size:28px;color:var(--navy);margin:0;line-height:1.5}
+.insight-hint{margin:10px 0 0;font-size:20px;color:var(--muted)}
+.insight-form{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.insight-form input{font-family:var(--sans);font-size:21px;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 18px;min-width:0}
+.insight-date{flex:0 1 210px}
+.insight-text{flex:1 1 300px}
+.insight-form input:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
+.insight-save{font-family:var(--sans);font-size:21px;font-weight:700;color:#3d2a07;cursor:pointer;border:0;border-radius:14px;
+  padding:14px 30px;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 8px 22px rgba(232,169,63,.4)}
+.insight-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.insight-list li{display:flex;gap:18px;align-items:baseline;background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);
+  border-radius:0 16px 16px 0;padding:16px 22px}
+.insight-list .d{font-size:20px;color:var(--gold-deep);font-weight:700;white-space:nowrap}
+.insight-list .s{font-family:var(--serif);font-size:24px;color:var(--ink);line-height:1.7}
+.insight-list .del{margin-left:auto;flex:none;font-size:20px;color:var(--muted);background:none;border:0;cursor:pointer;padding:4px 8px}
 
 /* 學法同行 */
 .together{background:linear-gradient(180deg,var(--mist),var(--cloud))}
@@ -142,6 +168,9 @@ footer a:hover{text-decoration:underline}
 <main>
   <section class="hero">
     <div class="stars" aria-hidden="true"></div>
+    <div class="ring" aria-hidden="true"></div>
+    <div class="ring r2" aria-hidden="true"></div>
+    <canvas class="fx" id="heroFx" aria-hidden="true"></canvas>
     <div class="wrap hero-in">
       <p class="kicker">法輪大法經書・學法筆記</p>
       <h1>大樹學法啟示錄</h1>
@@ -181,7 +210,16 @@ footer a:hover{text-decoration:underline}
           <blockquote>
             <p>正法是絕對嚴肅的，開始修煉時應該做的師父都已經給你們做了，現在就得靠你正念闖關了。你正念足了師父就能幫你。你正念不足、達不到標準，師父一動就牽扯那麼大的事情。所以一旦大法弟子你修煉的路安排好了，基本上是誰也不能輕易動的，無論是好的壞的都對你無能為力。誰想給你點特殊好處都加不進來，誰想給你點特殊的不是屬於你修煉過程中原有的東西，誰想額外的迫害你，都做不到。除非你自己做不好帶來的。懂我說的了嗎？</p>
           </blockquote>
-          <p class="keyline">你正念足了，師父就能幫你；現在就得靠你正念闖關了。</p>
+          <div class="insight" data-insight="entry-001">
+            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
+            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
+            <div class="insight-form">
+              <input type="date" class="insight-date" aria-label="日期">
+              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
+              <button type="button" class="insight-save">記下這一句</button>
+            </div>
+            <ul class="insight-list"></ul>
+          </div>
         </div>
       </article>
     </div>
@@ -226,6 +264,68 @@ footer a:hover{text-decoration:underline}
     e.preventDefault();
     window.scrollTo({top:0,behavior:'smooth'});
     setTimeout(function(){ if(window.scrollY>2) window.scrollTo({top:0,behavior:'instant'}); },700);
+  });
+})();
+</script>
+<script>
+// 首屏特效：金色光點緩緩上升＋偶爾流星（打開就看得到）
+(function(){
+  var cv=document.getElementById('heroFx'); if(!cv) return;
+  var ctx=cv.getContext('2d'), W=0,H=0,dots=[],meteor=null;
+  function size(){ var r=cv.parentElement.getBoundingClientRect(); W=cv.width=r.width; H=cv.height=r.height; }
+  size(); window.addEventListener('resize',size);
+  for(var i=0;i<90;i++) dots.push({x:Math.random(),y:Math.random(),r:1+Math.random()*2.6,s:.0006+Math.random()*.0016,ph:Math.random()*6.28,gold:Math.random()<.55});
+  function frame(t){
+    ctx.clearRect(0,0,W,H);
+    dots.forEach(function(d){
+      d.y-=d.s; if(d.y<-.02){d.y=1.02;d.x=Math.random();}
+      var x=d.x*W+Math.sin(t/1400+d.ph)*14, y=d.y*H;
+      var tw=.55+.45*Math.sin(t/700+d.ph);
+      ctx.beginPath(); ctx.arc(x,y,d.r,0,6.29);
+      ctx.fillStyle=d.gold?('rgba(243,207,122,'+(.85*tw)+')'):('rgba(190,220,255,'+(.8*tw)+')');
+      ctx.shadowColor=d.gold?'#f3cf7a':'#9fc8ff'; ctx.shadowBlur=12; ctx.fill(); ctx.shadowBlur=0;
+    });
+    if(!meteor && Math.random()<.006) meteor={x:.15+Math.random()*.7,y:Math.random()*.25,vx:.012,vy:.007,life:1};
+    if(meteor){
+      var mx=meteor.x*W,my=meteor.y*H;
+      var grad=ctx.createLinearGradient(mx,my,mx-160,my-95);
+      grad.addColorStop(0,'rgba(255,246,220,'+(.95*meteor.life)+')'); grad.addColorStop(1,'rgba(255,246,220,0)');
+      ctx.strokeStyle=grad; ctx.lineWidth=3; ctx.lineCap='round';
+      ctx.beginPath(); ctx.moveTo(mx,my); ctx.lineTo(mx-160,my-95); ctx.stroke();
+      meteor.x+=meteor.vx; meteor.y+=meteor.vy; meteor.life-=.016;
+      if(meteor.life<=0||meteor.x>1.1) meteor=null;
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+// 點悟填空：教練自己填、自己記（存在這台裝置的瀏覽器裡，依日期一則一則留）
+(function(){
+  document.querySelectorAll('.insight').forEach(function(box){
+    var key='qishilu-'+box.dataset.insight;
+    var dateEl=box.querySelector('.insight-date'), textEl=box.querySelector('.insight-text'),
+        btn=box.querySelector('.insight-save'), list=box.querySelector('.insight-list');
+    var today=new Date(), pad=function(n){return (n<10?'0':'')+n;};
+    dateEl.value=today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
+    function load(){ try{return JSON.parse(localStorage.getItem(key)||'[]');}catch(e){return[];} }
+    function render(){
+      var items=load(); list.innerHTML='';
+      items.forEach(function(it,idx){
+        var li=document.createElement('li');
+        var d=document.createElement('span'); d.className='d'; d.textContent=it.date;
+        var s=document.createElement('span'); s.className='s'; s.textContent=it.text;
+        var del=document.createElement('button'); del.className='del'; del.type='button'; del.textContent='刪除';
+        del.addEventListener('click',function(){ var a=load(); a.splice(idx,1); localStorage.setItem(key,JSON.stringify(a)); render(); });
+        li.appendChild(d); li.appendChild(s); li.appendChild(del); list.appendChild(li);
+      });
+    }
+    btn.addEventListener('click',function(){
+      var text=textEl.value.trim(); if(!text){ textEl.focus(); return; }
+      var a=load(); a.push({date:dateEl.value||dateEl.defaultValue,text:text});
+      localStorage.setItem(key,JSON.stringify(a)); textEl.value=''; render();
+    });
+    textEl.addEventListener('keydown',function(e){ if(e.key==='Enter') btn.click(); });
+    render();
   });
 })();
 </script>
