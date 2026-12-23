@@ -280,7 +280,7 @@ footer a:hover{text-decoration:underline}
       <p class="sec-kicker">新增一則</p>
       <h2 class="sec-title">學到一段，<em>就貼上來</em></h2>
       <p class="sec-lead">把經文段落貼進來送出，我會查好出處、標上註釋，再正式加進啟示錄。</p>
-      <form class="add-card" data-works-form="dashu-qishilu" data-success="收到了，我會查好出處後正式上頁。">
+      <form class="add-card" id="addForm">
         <div class="add-row">
           <div>
             <label for="addTitle">這一則的標題（可以不填）</label>
@@ -293,19 +293,11 @@ footer a:hover{text-decoration:underline}
         </div>
         <label for="addText">經文段落</label>
         <textarea id="addText" name="message" required placeholder="把學到的那一段法貼在這裡"></textarea>
-        <div class="add-row">
-          <div>
-            <label for="addName">姓名</label>
-            <input type="text" id="addName" name="name" value="大樹教練" required>
-          </div>
-          <div>
-            <label for="addPhone">電話或 Email</label>
-            <input type="text" id="addPhone" name="phone" placeholder="第一次填，之後會記住" required>
-          </div>
-        </div>
         <button type="submit" class="add-submit">送出這一則</button>
-        <p class="add-note">送出後會通知我，我查好出處就正式上頁，你不用再另外傳給我。</p>
+        <p class="add-note">送出後這一則會先出現在下面。你貼新一則，就是觸發我去把前面幾則的出處查好標上。</p>
+        <p class="add-note" id="addMsg" role="status"></p>
       </form>
+      <div id="pendingList"></div>
     </div>
   </section>
 
@@ -383,13 +375,48 @@ footer a:hover{text-decoration:underline}
   }
   requestAnimationFrame(frame);
 })();
-// 新增一則：日期帶今天、電話記住不用重填
+// 新增一則：貼上送出，先出現在頁面上；新貼一則＝觸發 COACH 查前面幾則的出處
 (function(){
-  var d=document.getElementById('addDate'), p=document.getElementById('addPhone');
-  if(d){ var t=new Date(),pad=function(n){return (n<10?'0':'')+n;};
-    d.value=t.getFullYear()+'-'+pad(t.getMonth()+1)+'-'+pad(t.getDate()); }
-  if(p){ p.value=localStorage.getItem('qishilu-phone')||'';
-    p.addEventListener('change',function(){ localStorage.setItem('qishilu-phone',p.value.trim()); }); }
+  var form=document.getElementById('addForm'); if(!form) return;
+  var d=document.getElementById('addDate'), title=document.getElementById('addTitle'),
+      text=document.getElementById('addText'), msg=document.getElementById('addMsg'),
+      list=document.getElementById('pendingList');
+  var t=new Date(),pad=function(n){return (n<10?'0':'')+n;};
+  d.value=t.getFullYear()+'-'+pad(t.getMonth()+1)+'-'+pad(t.getDate());
+  function load(){ try{return JSON.parse(localStorage.getItem('qishilu-pending')||'[]');}catch(e){return[];} }
+  function render(){
+    list.innerHTML='';
+    load().forEach(function(it,idx){
+      var card=document.createElement('article'); card.className='entry';
+      var head=document.createElement('div'); head.className='entry-head';
+      var no=document.createElement('p'); no.className='no'; no.textContent='新貼的一則';
+      var h3=document.createElement('h3'); h3.textContent=it.title||'未命名';
+      var meta=document.createElement('p'); meta.className='meta'; meta.textContent=it.date+'・大樹學法啟示錄';
+      head.appendChild(no); head.appendChild(h3); head.appendChild(meta);
+      var body=document.createElement('div'); body.className='entry-body';
+      var bq=document.createElement('blockquote'); var p=document.createElement('p'); p.textContent=it.text;
+      bq.appendChild(p); body.appendChild(bq);
+      var src=document.createElement('p'); src.className='source';
+      src.textContent='出處：COACH 查證後補上（你再貼下一則，就觸發我查這一則）';
+      body.appendChild(src);
+      var del=document.createElement('button'); del.type='button'; del.className='insight-save';
+      del.style.marginTop='22px'; del.textContent='刪除這一則';
+      del.addEventListener('click',function(){ var a=load(); a.splice(idx,1);
+        localStorage.setItem('qishilu-pending',JSON.stringify(a)); render(); });
+      body.appendChild(del);
+      card.appendChild(head); card.appendChild(body); list.appendChild(card);
+    });
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=text.value.trim(); if(!v){ text.focus(); return; }
+    var a=load(); a.push({title:title.value.trim(),date:d.value,text:v});
+    localStorage.setItem('qishilu-pending',JSON.stringify(a));
+    title.value=''; text.value=''; render();
+    msg.textContent='收到了，這一則先出現在下面了。';
+    list.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  render();
 })();
 // 點悟填空：教練自己填、自己記（存在這台裝置的瀏覽器裡，依日期一則一則留）
 (function(){
@@ -452,6 +479,5 @@ footer a:hover{text-decoration:underline}
   });
 })();
 </script>
-<script src="/static/works-form.js" defer></script>
 </body>
 </html>
