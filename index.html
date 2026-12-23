@@ -121,6 +121,22 @@ section[id]{scroll-margin-top:84px}
 .insight-list .s{font-family:var(--serif);font-size:24px;color:var(--ink);line-height:1.7}
 .insight-list .del{margin-left:auto;flex:none;font-size:20px;color:var(--muted);background:none;border:0;cursor:pointer;padding:4px 8px}
 
+
+/* 新增一則 */
+.add-card{max-width:920px;margin:52px auto 0;background:var(--paper);border:1px solid #f0dfba;border-radius:30px;
+  box-shadow:0 24px 60px rgba(19,48,110,.12);padding:44px 52px 48px}
+.add-card label{display:block;font-weight:700;color:var(--ink);font-size:21px;margin:26px 0 10px}
+.add-card label:first-child{margin-top:0}
+.add-card input[type=text],.add-card input[type=date],.add-card textarea{width:100%;font-family:var(--sans);font-size:21px;
+  color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 20px;line-height:1.7}
+.add-card textarea{min-height:220px;resize:vertical}
+.add-card input:focus,.add-card textarea:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
+.add-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.add-submit{margin-top:34px;font-family:var(--sans);font-size:23px;font-weight:700;color:#3d2a07;cursor:pointer;border:0;
+  border-radius:999px;padding:18px 48px;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 10px 26px rgba(232,169,63,.4)}
+.add-note{margin:20px 0 0;font-size:20px;color:var(--muted)}
+@media (max-width:860px){.add-card{padding:34px 26px 38px}.add-row{grid-template-columns:minmax(0,1fr)}}
+
 /* 學法同行 */
 .together{background:linear-gradient(180deg,var(--mist),var(--cloud))}
 .together-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center;margin-top:52px}
@@ -162,7 +178,7 @@ footer a:hover{text-decoration:underline}
     <a class="brand" id="brandTop" href="#"><i></i>大樹學法啟示錄</a>
     <ul class="menu">
       <li><a href="#toc">啟示錄目錄</a></li>
-      <li><a href="#entry-001">第一則</a></li>
+      <li><a href="#add">新增一則</a></li>
       <li><a class="cta" href="https://event.bymyway.com/curated/falun-dafa-books/">比學比修</a></li>
     </ul>
   </div>
@@ -258,6 +274,41 @@ footer a:hover{text-decoration:underline}
     </div>
   </section>
 
+
+  <section class="section" id="add" style="padding-top:0">
+    <div class="wrap">
+      <p class="sec-kicker">新增一則</p>
+      <h2 class="sec-title">學到一段，<em>就貼上來</em></h2>
+      <p class="sec-lead">把經文段落貼進來送出，我會查好出處、標上註釋，再正式加進啟示錄。</p>
+      <form class="add-card" data-works-form="dashu-qishilu" data-success="收到了，我會查好出處後正式上頁。">
+        <div class="add-row">
+          <div>
+            <label for="addTitle">這一則的標題（可以不填）</label>
+            <input type="text" id="addTitle" name="item" placeholder="例如：都是好事">
+          </div>
+          <div>
+            <label for="addDate">日期</label>
+            <input type="date" id="addDate" name="日期">
+          </div>
+        </div>
+        <label for="addText">經文段落</label>
+        <textarea id="addText" name="message" required placeholder="把學到的那一段法貼在這裡"></textarea>
+        <div class="add-row">
+          <div>
+            <label for="addName">姓名</label>
+            <input type="text" id="addName" name="name" value="大樹教練" required>
+          </div>
+          <div>
+            <label for="addPhone">電話或 Email</label>
+            <input type="text" id="addPhone" name="phone" placeholder="第一次填，之後會記住" required>
+          </div>
+        </div>
+        <button type="submit" class="add-submit">送出這一則</button>
+        <p class="add-note">送出後會通知我，我查好出處就正式上頁，你不用再另外傳給我。</p>
+      </form>
+    </div>
+  </section>
+
   <section class="section together">
     <div class="wrap">
       <p class="sec-kicker">學法同行</p>
@@ -332,6 +383,14 @@ footer a:hover{text-decoration:underline}
   }
   requestAnimationFrame(frame);
 })();
+// 新增一則：日期帶今天、電話記住不用重填
+(function(){
+  var d=document.getElementById('addDate'), p=document.getElementById('addPhone');
+  if(d){ var t=new Date(),pad=function(n){return (n<10?'0':'')+n;};
+    d.value=t.getFullYear()+'-'+pad(t.getMonth()+1)+'-'+pad(t.getDate()); }
+  if(p){ p.value=localStorage.getItem('qishilu-phone')||'';
+    p.addEventListener('change',function(){ localStorage.setItem('qishilu-phone',p.value.trim()); }); }
+})();
 // 點悟填空：教練自己填、自己記（存在這台裝置的瀏覽器裡，依日期一則一則留）
 (function(){
   document.querySelectorAll('.insight').forEach(function(box){
@@ -393,5 +452,6 @@ footer a:hover{text-decoration:underline}
   });
 })();
 </script>
+<script src="/static/works-form.js" defer></script>
 </body>
 </html>
