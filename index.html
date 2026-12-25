@@ -247,6 +247,83 @@ section[id]{scroll-margin-top:84px}
 .search-empty button{margin-top:12px;font-family:var(--sans);font-size:19px;font-weight:700;color:#3d2a07;border:0;
   border-radius:999px;padding:10px 24px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e)}
 
+/* 典雅宣紙雙金框三句牌卡（忠於原著・無圖標・底部官方出處） */
+.card-zone{margin:0 0 32px}
+.card-cta-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  background:linear-gradient(180deg,#fdf9ef,#f7eedb);border:1.5px dashed #d6b984;border-radius:18px;padding:16px 22px}
+.card-cta-txt{margin:0;font-size:19px;color:#5c4522}
+.card-cta-btn{font-family:var(--sans);font-size:18px;font-weight:700;color:#3d2a07;border:0;border-radius:999px;
+  padding:10px 22px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 16px rgba(214,167,78,.32)}
+.card-cta-btn:hover{filter:brightness(1.03)}
+
+.dafa-card{position:relative;border-radius:22px;padding:16px;
+  background:radial-gradient(85% 65% at 50% 18%,#fffef9 0%,#faf3e3 58%,#f3e7ce 100%);
+  border:1.5px solid #dfc89c;box-shadow:0 18px 46px rgba(107,79,34,.14);color:#2f2114}
+.dafa-card-inner{position:relative;border:1px solid #d5b880;border-radius:14px;padding:34px 28px 28px}
+.dafa-card-inner::before,.dafa-card-inner::after{content:"";position:absolute;width:22px;height:22px;border-color:#c9a462;border-style:solid;pointer-events:none}
+.dafa-card-inner::before{top:8px;left:8px;border-width:2px 0 0 2px;border-top-left-radius:4px}
+.dafa-card-inner::after{bottom:8px;right:8px;border-width:0 2px 2px 0;border-bottom-right-radius:4px}
+.dc-ord{text-align:center;margin:0;font-family:var(--serif);font-size:17px;letter-spacing:.42em;text-indent:.42em;color:#9a7338;font-weight:700}
+.dc-title{text-align:center;margin:10px 0 0;font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.6vw,46px);
+  letter-spacing:.14em;text-indent:.14em;color:#2f2114;line-height:1.3}
+.dc-divider{width:min(280px,62%);height:1px;margin:18px auto 26px;
+  background:linear-gradient(90deg,transparent,#cfb178 22%,#cfb178 78%,transparent)}
+.dc-grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.dc-grid.cols-1{grid-template-columns:minmax(0,1fr);max-width:540px;margin-inline:auto}
+.dc-grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:720px;margin-inline:auto}
+.dc-grid.stacked{grid-template-columns:minmax(0,1fr)}
+.dc-mini{position:relative;background:linear-gradient(180deg,#fffefb,#fcf7eb);border:1.5px solid #decba2;
+  border-radius:18px;padding:30px 20px 24px;display:flex;align-items:center;justify-content:center;text-align:center;
+  min-height:142px;box-shadow:0 8px 22px rgba(138,104,48,.10);overflow:hidden}
+.dc-mini::before{content:"";position:absolute;top:0;left:0;right:0;height:12px;
+  background:linear-gradient(180deg,#ecdab3,#f7edd5);border-bottom:1px solid #e6d4ad}
+.dc-mini p{margin:0;font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.8;color:#332416}
+.dc-grid.stacked .dc-mini{min-height:auto;padding:24px 26px 20px;text-align:left;justify-content:flex-start}
+.dc-footer{margin:24px auto 0;max-width:92%;width:fit-content;padding:10px 26px;border-radius:999px;
+  background:rgba(255,253,247,.82);border:1px solid #d6bc89;text-align:center;font-family:var(--serif);font-size:17px;color:#6b522c}
+.dc-footer a{color:#7c5820;font-weight:700;text-decoration:none}
+.dc-footer a:hover{text-decoration:underline}
+
+.card-tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;justify-content:flex-end}
+.card-tool-btn{font-family:var(--sans);font-size:17px;font-weight:700;border-radius:999px;padding:9px 20px;cursor:pointer;
+  border:1.5px solid #d6bc89;background:#fffdf7;color:#5a411d;transition:background .2s}
+.card-tool-btn:hover{background:#fbf2dd}
+.card-tool-btn.primary{border:0;color:#3d2a07;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 16px rgba(214,167,78,.32)}
+
+/* 挑選三句面板 */
+.picker-box{margin-top:16px;background:#fffdf8;border:2px solid #dfc590;border-radius:20px;padding:24px 24px 26px;
+  box-shadow:0 14px 36px rgba(107,79,34,.12)}
+.picker-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.picker-head h4{margin:0;font-family:var(--serif);font-size:23px;color:var(--navy)}
+.picker-count{font-size:18px;font-weight:700;color:var(--gold-deep)}
+.picker-hint{margin:8px 0 16px;font-size:18px;color:var(--muted)}
+.picker-chips{display:grid;gap:10px;max-height:360px;overflow-y:auto;padding-right:4px}
+.picker-chip{display:flex;align-items:flex-start;gap:12px;text-align:left;width:100%;font-family:var(--serif);font-size:19px;
+  line-height:1.65;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer;transition:all .18s}
+.picker-chip:hover{border-color:#d6b77b;background:#fffcf4}
+.picker-chip.on{border-color:#c99b45;background:linear-gradient(180deg,#fff9ea,#fdf1d2);box-shadow:0 4px 12px rgba(214,167,78,.22)}
+.picker-badge{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid #cbd7e6;display:grid;place-items:center;
+  font-family:var(--sans);font-size:15px;font-weight:700;color:var(--muted);margin-top:2px}
+.picker-chip.on .picker-badge{background:linear-gradient(180deg,#f6d98e,#d89d3e);border-color:#c99232;color:#3d2a07}
+.picker-custom-toggle{margin-top:14px;font-size:17px;color:var(--sky);background:none;border:0;cursor:pointer;padding:0;font-weight:700}
+.picker-custom{margin-top:12px;display:grid;gap:10px}
+.picker-custom input{width:100%;font-family:var(--serif);font-size:18px;color:var(--ink);background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.picker-preview{margin-top:20px}
+.picker-preview-lbl{margin:0 0 10px;font-size:17px;font-weight:700;color:#8a652d}
+.picker-actions{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.picker-msg{margin:10px 0 0;font-size:18px}
+
+/* 轉盤展開全文區 */
+.draw-full-wrap{margin-top:20px;padding-top:18px;border-top:1px dashed #dcc69b}
+
+/* 手機長按存圖預覽彈窗（備援） */
+.png-modal{position:fixed;inset:0;z-index:120;background:rgba(6,17,46,.76);display:grid;place-items:center;padding:20px}
+.png-modal[hidden]{display:none}
+.png-modal-box{background:#fffdf8;border-radius:22px;padding:20px;max-width:min(460px,94vw);max-height:90vh;overflow:auto;text-align:center}
+.png-modal-box img{width:100%;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.png-modal-box p{margin:12px 0 14px;font-size:17px;color:var(--ink)}
+
 /* 頁尾 */
 footer{background:linear-gradient(180deg,var(--deep),var(--night));color:#dbe7fb;text-align:center;padding:56px 24px 48px}
 footer .logo{width:min(320px,70vw);margin:0 auto 26px}
@@ -263,6 +340,11 @@ footer a:hover{text-decoration:underline}
   .toc a{flex-wrap:wrap;gap:10px 18px}
   .toc .dt{margin-left:0}
   .btn.ghost{margin-left:0;margin-top:14px}
+}
+@media (max-width:680px){
+  .dc-grid{grid-template-columns:minmax(0,1fr)}
+  .dc-mini{min-height:auto;padding:24px 18px 20px}
+  .dafa-card-inner{padding:26px 16px 22px}
 }
 @media (max-width:560px){
   body{word-break:normal;overflow-wrap:anywhere}
@@ -774,6 +856,17 @@ footer a:hover{text-decoration:underline}
   </section>
 </main>
 
+<div class="png-modal" id="pngModal" hidden>
+  <div class="png-modal-box">
+    <p>✅ 牌卡圖片已生成！電腦已自動下載，手機可長按下方圖片「加入照片」收藏。</p>
+    <img id="pngModalImg" alt="大樹學法啟示錄牌卡">
+    <div style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <a class="card-tool-btn primary" id="pngModalDl" download style="text-decoration:none">📥 再次下載圖片</a>
+      <button type="button" class="card-tool-btn" id="pngModalClose">關閉</button>
+    </div>
+  </div>
+</div>
+
 <footer>
   <p>本網頁由 MUSE AI 製作</p>
   <p>出品人 <a href="https://www.bymyway.com/">大樹教練</a></p>
@@ -992,7 +1085,7 @@ footer a:hover{text-decoration:underline}
   });
   renderPending();
 })();
-// 隨機轉盤一抽＋即時關鍵字搜尋（自動納管全部 entry，日後新增免改程式）
+// 隨機轉盤一抽＋即時關鍵字搜尋＋米白雙金框三句典雅牌卡引擎（自動納管全部 entry，日後新增免改程式）
 (function(){
   var articles=Array.prototype.slice.call(document.querySelectorAll('article.entry[id^="entry-"]'));
   var entries=articles.map(function(art){
@@ -1016,8 +1109,371 @@ footer a:hover{text-decoration:underline}
       srcText:src?src.textContent.trim():''
     };
   });
+  var entryById={};
+  entries.forEach(function(e){ entryById[e.id]=e; });
+  var cardsMap={};
+  var currentDrawnId='';
 
-  // 1. 隨機轉盤一抽（不連抽重複洗牌池）
+  function escHtml(s){
+    return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});
+  }
+  function liveTitleOf(item){
+    var h3=item.el.querySelector('.entry-head h3');
+    return h3?h3.textContent.trim():item.title;
+  }
+
+  // 把師父原文自然切句（保留原字與標點，只用來讓教練點勾，絕不改字）
+  function splitSentences(rawText){
+    var lines=String(rawText||'').split(/\r?\n+/).map(function(x){return x.trim();}).filter(Boolean);
+    var out=[];
+    lines.forEach(function(ln){
+      var parts=ln.match(/[^。！？；]+[。！？；]?/g)||[ln];
+      parts.forEach(function(p){
+        var s=p.trim();
+        if(s.replace(/[^\u4e00-\u9fff]/g,'').length>=4) out.push(s);
+      });
+    });
+    return out;
+  }
+
+  // 生成米白雙金框典雅牌卡 HTML（無圖標、無 AI 編語、只留師父原文＋底部官方出處）
+  function buildCardHtml(item, quotes){
+    var title=liveTitleOf(item);
+    var maxLen=Math.max.apply(null, quotes.map(function(q){return q.length;}).concat([0]));
+    var cls='dc-grid';
+    if(quotes.length===1) cls+=' cols-1';
+    else if(quotes.length===2 && maxLen<=42) cls+=' cols-2';
+    else if(maxLen>38) cls+=' stacked';
+    var miniCards=quotes.map(function(q){
+      return '<div class="dc-mini"><p>'+escHtml(q)+'</p></div>';
+    }).join('');
+    var footer=item.srcHtml?'<div class="dc-footer">'+item.srcHtml+'</div>':'';
+    return '<div class="dafa-card" data-no-nw>'
+      +'<div class="dafa-card-inner">'
+      +'<p class="dc-ord">'+escHtml(item.no)+'</p>'
+      +'<h3 class="dc-title">'+escHtml(title)+'</h3>'
+      +'<div class="dc-divider"></div>'
+      +'<div class="'+cls+'">'+miniCards+'</div>'
+      +footer
+      +'</div></div>';
+  }
+
+  // 1200x1600 高清 PNG 牌卡圖片繪製（純 Canvas・0 外部依賴・字字還原）
+  function wrapCjkLines(ctx, text, maxW){
+    var lines=[], cur='';
+    for(var i=0;i<text.length;i++){
+      var ch=text[i];
+      if(cur && ctx.measureText(cur+ch).width>maxW){
+        lines.push(cur); cur=ch;
+      }else{ cur+=ch; }
+    }
+    if(cur) lines.push(cur);
+    return lines;
+  }
+  function roundRectPath(ctx, x, y, w, h, r){
+    ctx.beginPath();
+    ctx.moveTo(x+r,y);
+    ctx.arcTo(x+w,y,x+w,y+h,r);
+    ctx.arcTo(x+w,y+h,x,y+h,r);
+    ctx.arcTo(x,y+h,x,y,r);
+    ctx.arcTo(x,y,x+w,y,r);
+    ctx.closePath();
+  }
+  function downloadCardPng(item, quotes){
+    if(!item||!quotes||!quotes.length) return;
+    var render=function(){
+      var W=1200, H=1600;
+      var cvs=document.createElement('canvas'); cvs.width=W; cvs.height=H;
+      var ctx=cvs.getContext('2d');
+      var serif='"Noto Serif TC","Songti TC",PMingLiU,serif';
+
+      var bg=ctx.createRadialGradient(W*0.5,H*0.22,80,W*0.5,H*0.5,H*0.82);
+      bg.addColorStop(0,'#fffef9'); bg.addColorStop(0.55,'#faf3e2'); bg.addColorStop(1,'#f1e3c7');
+      ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
+
+      ctx.strokeStyle='#dfc694'; ctx.lineWidth=3;
+      ctx.strokeRect(42,42,W-84,H-84);
+      ctx.strokeStyle='#d0b074'; ctx.lineWidth=1.8;
+      ctx.strokeRect(60,60,W-120,H-120);
+      ctx.strokeStyle='#c29a52'; ctx.lineWidth=3;
+      var cLen=34;
+      [[78,78,1,1],[W-78,78,-1,1],[78,H-78,1,-1],[W-78,H-78,-1,-1]].forEach(function(c){
+        ctx.beginPath();
+        ctx.moveTo(c[0],c[1]+c[3]*cLen); ctx.lineTo(c[0],c[1]); ctx.lineTo(c[0]+c[2]*cLen,c[1]);
+        ctx.stroke();
+      });
+
+      ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillStyle='#9a7338'; ctx.font='700 30px '+serif;
+      ctx.fillText(item.no.split('').join(' '), W/2, 162);
+
+      var title=liveTitleOf(item);
+      var tSize=title.length<=6?92:(title.length<=10?74:58);
+      ctx.fillStyle='#2f2114'; ctx.font='900 '+tSize+'px '+serif;
+      var tLines=wrapCjkLines(ctx, title, W-220);
+      var ty=264;
+      tLines.forEach(function(ln){ ctx.fillText(ln, W/2, ty); ty+=tSize*1.25; });
+
+      var divY=ty+16;
+      var dg=ctx.createLinearGradient(W*0.24,divY,W*0.76,divY);
+      dg.addColorStop(0,'rgba(207,177,120,0)'); dg.addColorStop(0.25,'#cfb178');
+      dg.addColorStop(0.75,'#cfb178'); dg.addColorStop(1,'rgba(207,177,120,0)');
+      ctx.strokeStyle=dg; ctx.lineWidth=2;
+      ctx.beginPath(); ctx.moveTo(W*0.24,divY); ctx.lineTo(W*0.76,divY); ctx.stroke();
+
+      var areaTop=divY+58, areaBot=H-250, areaH=areaBot-areaTop;
+      var maxLen=Math.max.apply(null, quotes.map(function(q){return q.length;}));
+      var useColumns=(quotes.length>=2 && maxLen<=34);
+
+      if(useColumns){
+        var n=quotes.length, gap=30, padX=104;
+        var cw=(W-padX*2-gap*(n-1))/n;
+        var ch=Math.min(540, areaH-40);
+        var cy=areaTop+(areaH-ch)/2;
+        quotes.forEach(function(q,idx){
+          var cx=padX+idx*(cw+gap);
+          ctx.save();
+          ctx.shadowColor='rgba(128,94,40,0.14)'; ctx.shadowBlur=28; ctx.shadowOffsetY=12;
+          roundRectPath(ctx,cx,cy,cw,ch,28);
+          ctx.fillStyle='#fffef9'; ctx.fill();
+          ctx.restore();
+          ctx.save();
+          roundRectPath(ctx,cx,cy,cw,ch,28); ctx.clip();
+          var topBand=ctx.createLinearGradient(cx,cy,cx,cy+26);
+          topBand.addColorStop(0,'#ead5a8'); topBand.addColorStop(1,'#f8eed6');
+          ctx.fillStyle=topBand; ctx.fillRect(cx,cy,cw,24);
+          ctx.restore();
+          roundRectPath(ctx,cx,cy,cw,ch,28);
+          ctx.strokeStyle='#dbc393'; ctx.lineWidth=2.5; ctx.stroke();
+
+          var fSize=q.length<=16?38:(q.length<=24?33:29);
+          ctx.fillStyle='#332416'; ctx.font='700 '+fSize+'px '+serif;
+          var lines=wrapCjkLines(ctx, q, cw-54);
+          var lh=fSize*1.62;
+          var startY=cy+24+(ch-24)/2 - ((lines.length-1)*lh)/2;
+          lines.forEach(function(ln,li){ ctx.fillText(ln, cx+cw/2, startY+li*lh); });
+        });
+      }else{
+        var n2=quotes.length, gap2=30, padX2=110;
+        var cw2=W-padX2*2;
+        var ch2=Math.min(280, (areaH-gap2*(n2-1))/n2);
+        var totalH=n2*ch2+(n2-1)*gap2;
+        var startCy=areaTop+(areaH-totalH)/2;
+        quotes.forEach(function(q,idx){
+          var cy=startCy+idx*(ch2+gap2);
+          ctx.save();
+          ctx.shadowColor='rgba(128,94,40,0.13)'; ctx.shadowBlur=24; ctx.shadowOffsetY=10;
+          roundRectPath(ctx,padX2,cy,cw2,ch2,24);
+          ctx.fillStyle='#fffef9'; ctx.fill();
+          ctx.restore();
+          ctx.save();
+          roundRectPath(ctx,padX2,cy,cw2,ch2,24); ctx.clip();
+          ctx.fillStyle='#efe0bc'; ctx.fillRect(padX2,cy,cw2,16);
+          ctx.restore();
+          roundRectPath(ctx,padX2,cy,cw2,ch2,24);
+          ctx.strokeStyle='#dbc393'; ctx.lineWidth=2.5; ctx.stroke();
+
+          var fSize=q.length<=28?38:(q.length<=52?32:(q.length<=85?27:23));
+          ctx.fillStyle='#332416'; ctx.font='700 '+fSize+'px '+serif;
+          var lines=wrapCjkLines(ctx, q, cw2-84);
+          var lh=fSize*1.55;
+          var sy=cy+16+(ch2-16)/2 - ((lines.length-1)*lh)/2;
+          lines.forEach(function(ln,li){ ctx.fillText(ln, W/2, sy+li*lh); });
+        });
+      }
+
+      var srcClean=(item.srcText||'法輪大法官方經書').trim();
+      ctx.font='700 28px '+serif;
+      var srcW=Math.min(W-220, Math.max(480, ctx.measureText(srcClean).width+100));
+      var pillH=72, pillX=(W-srcW)/2, pillY=H-206;
+      roundRectPath(ctx,pillX,pillY,srcW,pillH,36);
+      ctx.fillStyle='rgba(255,253,247,0.88)'; ctx.fill();
+      ctx.strokeStyle='#d2b47d'; ctx.lineWidth=2; ctx.stroke();
+      ctx.fillStyle='#6b522c';
+      var srcLines=wrapCjkLines(ctx, srcClean, srcW-60);
+      ctx.fillText(srcLines[0], W/2, pillY+pillH/2);
+
+      ctx.fillStyle='#a68652'; ctx.font='500 22px '+serif;
+      ctx.fillText('大樹學法啟示錄・字字出自師父原文', W/2, H-98);
+
+      var dataUrl=cvs.toDataURL('image/png');
+      var safeName=('大樹學法啟示錄_'+item.no+'_'+title).replace(/[\\/:*?"<>|\s]+/g,'_')+'.png';
+      var a=document.createElement('a'); a.href=dataUrl; a.download=safeName;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+
+      var modal=document.getElementById('pngModal');
+      var mImg=document.getElementById('pngModalImg');
+      var mDl=document.getElementById('pngModalDl');
+      if(modal && mImg){
+        mImg.src=dataUrl;
+        if(mDl){ mDl.href=dataUrl; mDl.download=safeName; }
+        modal.hidden=false;
+      }
+    };
+    if(document.fonts && document.fonts.ready) document.fonts.ready.then(render);
+    else render();
+  }
+  var pngModal=document.getElementById('pngModal');
+  var pngClose=document.getElementById('pngModalClose');
+  if(pngClose && pngModal) pngClose.addEventListener('click',function(){ pngModal.hidden=true; });
+  if(pngModal) pngModal.addEventListener('click',function(e){ if(e.target===pngModal) pngModal.hidden=true; });
+
+  function mountCardZone(item){
+    var body=item.el.querySelector('.entry-body'); if(!body) return;
+    var zone=body.querySelector('.card-zone');
+    if(!zone){
+      zone=document.createElement('div');
+      zone.className='card-zone';
+      zone.setAttribute('data-no-nw','');
+      body.insertBefore(zone, body.firstChild);
+    }
+    var saved=(cardsMap[item.id] && Array.isArray(cardsMap[item.id].quotes)) ? cardsMap[item.id].quotes : [];
+    zone.innerHTML='';
+
+    if(saved.length){
+      zone.innerHTML=buildCardHtml(item, saved)
+        +'<div class="card-tools">'
+        +'<button type="button" class="card-tool-btn primary" data-dl-card>📥 下載高清牌卡圖（PNG）</button>'
+        +'<button type="button" class="card-tool-btn" data-open-picker>✏️ 重選這則的 3 句</button>'
+        +'</div>';
+      var dlBtn=zone.querySelector('[data-dl-card]');
+      if(dlBtn) dlBtn.addEventListener('click',function(){ downloadCardPng(item, saved); });
+      var edBtn=zone.querySelector('[data-open-picker]');
+      if(edBtn) edBtn.addEventListener('click',function(){ openPicker(item, zone, saved); });
+    }else{
+      var bar=document.createElement('div'); bar.className='card-cta-bar';
+      bar.innerHTML='<p class="card-cta-txt">✨ 把這則最有收穫的 1～3 句師父原文做成米白雙金框典雅牌卡，抽轉盤直接亮牌！</p>'
+        +'<button type="button" class="card-cta-btn" data-open-picker>✨ 挑 3 句做典雅牌卡</button>';
+      zone.appendChild(bar);
+      bar.querySelector('[data-open-picker]').addEventListener('click',function(){ openPicker(item, zone, []); });
+    }
+  }
+
+  function openPicker(item, zone, initialQuotes){
+    var old=zone.querySelector('.picker-box'); if(old){ old.remove(); return; }
+    var selected=initialQuotes.slice(0,3);
+    var sentences=splitSentences(item.bodyText);
+
+    var box=document.createElement('div'); box.className='picker-box';
+    box.innerHTML='<div class="picker-head"><h4>✨ 挑選這則最有收穫的 1～3 句師父原文</h4><span class="picker-count"></span></div>'
+      +'<p class="picker-hint">直接點選下方原文句子即可（最多 3 句，每一字都強制驗證出自本則師父原文，零改寫、無花俏圖標）。</p>'
+      +'<div class="picker-chips"></div>'
+      +'<button type="button" class="picker-custom-toggle">▾ 想只取句中一小段？展開手動貼入本則原文片段</button>'
+      +'<div class="picker-custom" hidden></div>'
+      +'<div class="picker-preview"></div>'
+      +'<div class="picker-actions">'
+      +'<button type="button" class="card-tool-btn primary" data-save-card>💾 儲存牌卡（同步全裝置與雲端）</button>'
+      +(initialQuotes.length?'<button type="button" class="card-tool-btn" data-clear-card>清除此則牌卡</button>':'')
+      +'<button type="button" class="card-tool-btn" data-close-picker>取消</button>'
+      +'</div>'
+      +'<p class="picker-msg"></p>';
+    zone.appendChild(box);
+
+    var countEl=box.querySelector('.picker-count');
+    var chipsWrap=box.querySelector('.picker-chips');
+    var customToggle=box.querySelector('.picker-custom-toggle');
+    var customWrap=box.querySelector('.picker-custom');
+    var prevWrap=box.querySelector('.picker-preview');
+    var msgEl=box.querySelector('.picker-msg');
+    var saveBtn=box.querySelector('[data-save-card]');
+
+    var customInputs=[];
+    for(var k=0;k<3;k++){
+      var inp=document.createElement('input');
+      inp.type='text';
+      inp.placeholder='第 '+(k+1)+' 張小卡（直接從本則原文複製貼上想留的那一小句）';
+      inp.value=selected[k]||'';
+      (function(el){
+        el.addEventListener('input',function(){
+          selected=customInputs.map(function(x){return x.value.trim();}).filter(Boolean).slice(0,3);
+          syncUI(true);
+        });
+      })(inp);
+      customWrap.appendChild(inp);
+      customInputs.push(inp);
+    }
+    customToggle.addEventListener('click',function(){
+      customWrap.hidden=!customWrap.hidden;
+      customToggle.textContent=customWrap.hidden?'▾ 想只取句中一小段？展開手動貼入本則原文片段':'▴ 收合手動貼入框';
+    });
+
+    function syncUI(fromCustom){
+      countEl.textContent='已選 '+selected.length+'／3 句';
+      if(!fromCustom){
+        customInputs.forEach(function(inp,idx){ inp.value=selected[idx]||''; });
+      }
+      chipsWrap.querySelectorAll('.picker-chip').forEach(function(btn){
+        var pos=selected.indexOf(btn.dataset.sent);
+        btn.classList.toggle('on', pos!==-1);
+        btn.querySelector('.picker-badge').textContent=pos!==-1?(pos+1):'+';
+      });
+      if(selected.length){
+        prevWrap.innerHTML='<p class="picker-preview-lbl">即時牌卡預覽（無圖標・純師父原文・底部官方出處）：</p>'+buildCardHtml(item, selected);
+      }else{
+        prevWrap.innerHTML='<p class="picker-preview-lbl" style="color:var(--muted)">請先點選 1～3 句原文，這裡就會立刻顯示典雅牌卡預覽。</p>';
+      }
+    }
+
+    sentences.forEach(function(sent){
+      var b=document.createElement('button'); b.type='button'; b.className='picker-chip';
+      b.dataset.sent=sent;
+      b.innerHTML='<span class="picker-badge">+</span><span>'+escHtml(sent)+'</span>';
+      b.addEventListener('click',function(){
+        var idx=selected.indexOf(sent);
+        if(idx!==-1){ selected.splice(idx,1); msgEl.textContent=''; }
+        else if(selected.length>=3){ msgEl.className='picker-msg add-msg-err'; msgEl.textContent='最多選 3 句喔！可先點掉其中一句再換。'; return; }
+        else{ selected.push(sent); msgEl.textContent=''; }
+        syncUI(false);
+      });
+      chipsWrap.appendChild(b);
+    });
+
+    function saveQuotes(qList){
+      saveBtn.disabled=true;
+      msgEl.className='picker-msg'; msgEl.textContent='正在核對原著並同步至伺服器…';
+      fetch('/api/qishilu/cards',{
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({entry_id:item.id, quotes:qList})
+      }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
+      .then(function(pack){
+        saveBtn.disabled=false;
+        if(!pack.ok || !pack.res.ok){
+          msgEl.className='picker-msg add-msg-err';
+          msgEl.textContent='❌ '+((pack.res&&pack.res.error)||'儲存失敗');
+          return;
+        }
+        cardsMap=pack.res.cards||cardsMap;
+        mountCardZone(item);
+        if(currentDrawnId===item.id) renderDrawn(item);
+      }).catch(function(){
+        saveBtn.disabled=false;
+        msgEl.className='picker-msg add-msg-err';
+        msgEl.textContent='連線失敗，請稍後再試。';
+      });
+    }
+
+    saveBtn.addEventListener('click',function(){
+      if(!selected.length){ msgEl.className='picker-msg add-msg-err'; msgEl.textContent='請至少挑選 1 句師父原文。'; return; }
+      saveQuotes(selected);
+    });
+    var clearBtn=box.querySelector('[data-clear-card]');
+    if(clearBtn) clearBtn.addEventListener('click',function(){ saveQuotes([]); });
+    box.querySelector('[data-close-picker]').addEventListener('click',function(){ box.remove(); });
+    syncUI(false);
+  }
+
+  function refreshAllCards(){
+    entries.forEach(mountCardZone);
+  }
+
+  fetch('/api/qishilu/cards?t='+Date.now())
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(res){
+      if(res && res.ok && res.cards){ cardsMap=res.cards; }
+      refreshAllCards();
+    }).catch(function(){ refreshAllCards(); });
+
+  // 1. 隨機轉盤一抽（不連抽重複洗牌池；抽中有做三句牌卡的直接亮典雅牌卡！）
   var drawBtn=document.getElementById('drawBtn');
   var wheel=document.getElementById('wheelDisc');
   var slotNo=document.getElementById('slotNo');
@@ -1044,42 +1500,75 @@ footer a:hover{text-decoration:underline}
     lastId=chosen.id;
     return chosen;
   }
-  function escHtml(s){
-    return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});
+  function jumpToEntry(id, openCardPicker){
+    var si=document.getElementById('searchInput');
+    if(si && si.value.trim()){ si.value=''; si.dispatchEvent(new Event('input')); }
+    var target=document.getElementById(id);
+    if(target){
+      target.scrollIntoView({behavior:'smooth',block:'start'});
+      target.classList.remove('flash-hit');
+      void target.offsetWidth;
+      target.classList.add('flash-hit');
+      setTimeout(function(){ target.classList.remove('flash-hit'); },2400);
+      if(openCardPicker){
+        var item=entryById[id];
+        var zone=target.querySelector('.card-zone');
+        if(item && zone){
+          var saved=(cardsMap[id]&&cardsMap[id].quotes)||[];
+          if(!zone.querySelector('.picker-box')) openPicker(item, zone, saved);
+        }
+      }
+    }
   }
   function renderDrawn(item){
     if(!resBox||!item) return;
+    currentDrawnId=item.id;
     var dateOnly=(item.meta||'').split('・')[0];
-    resBox.innerHTML=''
-      +'<div class="draw-res-head">'
-      +'<span class="draw-res-no">'+escHtml(item.no)+'</span>'
-      +'<h3 class="draw-res-tt">'+escHtml(item.title)+'</h3>'
-      +(dateOnly?'<span class="draw-res-dt">'+escHtml(dateOnly)+'</span>':'')
-      +'</div>'
-      +'<div class="draw-res-body">'+item.bodyHtml+'</div>'
-      +(item.srcHtml?'<p class="draw-res-src">'+item.srcHtml+'</p>':'')
-      +'<div class="draw-res-btns">'
-      +'<button type="button" class="draw-go" data-jump="'+escHtml(item.id)+'">📖 跳到這則（寫下今日點悟）</button>'
-      +'<button type="button" class="draw-again" id="drawAgainBtn">🔄 再轉一則</button>'
-      +'</div>';
+    var saved=(cardsMap[item.id] && Array.isArray(cardsMap[item.id].quotes)) ? cardsMap[item.id].quotes : [];
+
+    if(saved.length){
+      resBox.innerHTML=buildCardHtml(item, saved)
+        +'<div class="draw-full-wrap" id="drawFullWrap" hidden>'
+        +'<div class="draw-res-body">'+item.bodyHtml+'</div>'
+        +'</div>'
+        +'<div class="draw-res-btns">'
+        +'<button type="button" class="draw-go" id="drawToggleFull">📖 展開完整經文</button>'
+        +'<button type="button" class="draw-again" id="drawDlBtn">📥 下載牌卡圖片</button>'
+        +'<button type="button" class="draw-again" data-jump="'+escHtml(item.id)+'">📝 跳到這則寫點悟</button>'
+        +'<button type="button" class="draw-again" id="drawAgainBtn">🔄 再轉一則</button>'
+        +'</div>';
+      var tBtn=resBox.querySelector('#drawToggleFull');
+      var fWrap=resBox.querySelector('#drawFullWrap');
+      if(tBtn && fWrap){
+        tBtn.addEventListener('click',function(){
+          fWrap.hidden=!fWrap.hidden;
+          tBtn.textContent=fWrap.hidden?'📖 展開完整經文':'📖 收合完整經文';
+        });
+      }
+      var dlB=resBox.querySelector('#drawDlBtn');
+      if(dlB) dlB.addEventListener('click',function(){ downloadCardPng(item, saved); });
+    }else{
+      resBox.innerHTML=''
+        +'<div class="draw-res-head">'
+        +'<span class="draw-res-no">'+escHtml(item.no)+'</span>'
+        +'<h3 class="draw-res-tt">'+escHtml(liveTitleOf(item))+'</h3>'
+        +(dateOnly?'<span class="draw-res-dt">'+escHtml(dateOnly)+'</span>':'')
+        +'</div>'
+        +'<div class="draw-res-body">'+item.bodyHtml+'</div>'
+        +(item.srcHtml?'<p class="draw-res-src">'+item.srcHtml+'</p>':'')
+        +'<div class="draw-res-btns">'
+        +'<button type="button" class="draw-go" data-pick-card="'+escHtml(item.id)+'">✨ 為這則挑 3 句做牌卡</button>'
+        +'<button type="button" class="draw-again" data-jump="'+escHtml(item.id)+'">📖 跳到這則寫點悟</button>'
+        +'<button type="button" class="draw-again" id="drawAgainBtn">🔄 再轉一則</button>'
+        +'</div>';
+      var pickBtn=resBox.querySelector('[data-pick-card]');
+      if(pickBtn) pickBtn.addEventListener('click',function(){ jumpToEntry(item.id, true); });
+    }
+
     resBox.hidden=false;
     var jumpBtn=resBox.querySelector('[data-jump]');
-    if(jumpBtn){
-      jumpBtn.addEventListener('click',function(){
-        // 若搜尋列正過濾隱藏了該則，先自動清除搜尋
-        var si=document.getElementById('searchInput');
-        if(si && si.value.trim()){ si.value=''; si.dispatchEvent(new Event('input')); }
-        var target=document.getElementById(item.id);
-        if(target){
-          target.scrollIntoView({behavior:'smooth',block:'start'});
-          target.classList.remove('flash-hit');
-          void target.offsetWidth;
-          target.classList.add('flash-hit');
-          setTimeout(function(){ target.classList.remove('flash-hit'); },2400);
-        }
-      });
-    }
-    var againBtn=document.getElementById('drawAgainBtn');
+    if(jumpBtn) jumpBtn.addEventListener('click',function(){ jumpToEntry(item.id, false); });
+    var againBtn=resBox.querySelector('#drawAgainBtn');
     if(againBtn) againBtn.addEventListener('click',runDraw);
   }
   function runDraw(){
@@ -1087,7 +1576,6 @@ footer a:hover{text-decoration:underline}
     spinning=true;
     if(drawBtn){ drawBtn.disabled=true; drawBtn.textContent='轉盤旋轉中…'; }
     var chosen=pickNext();
-    // 旋轉角度（轉 4~5 圈加上隨機落點）
     spinDeg += 1440 + Math.floor(Math.random()*360);
     if(wheel) wheel.style.transform='rotate('+spinDeg+'deg)';
     var steps=14, cur=0;
@@ -1095,13 +1583,13 @@ footer a:hover{text-decoration:underline}
       if(cur<steps){
         var sample=entries[Math.floor(Math.random()*entries.length)];
         if(slotNo) slotNo.textContent=sample.no;
-        if(slotTitle) slotTitle.textContent=sample.title;
+        if(slotTitle) slotTitle.textContent=liveTitleOf(sample);
         cur++;
         var delay=55 + cur*10;
         setTimeout(tick,delay);
       }else{
         if(slotNo) slotNo.textContent='✨ 今日抽中・'+chosen.no;
-        if(slotTitle) slotTitle.textContent=chosen.title;
+        if(slotTitle) slotTitle.textContent=liveTitleOf(chosen);
         renderDrawn(chosen);
         if(poolNote) poolNote.textContent='本輪已抽 '+(entries.length-deck.length)+'／'+entries.length+' 則（抽完自動重洗）';
         if(drawBtn){ drawBtn.disabled=false; drawBtn.textContent='🎲 再轉一下・抽下一則'; }
