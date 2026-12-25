@@ -95,7 +95,30 @@ section[id]{scroll-margin-top:84px}
 .entry{max-width:920px;margin:52px auto 0;background:var(--paper);border:1px solid #f0dfba;border-radius:30px;
   box-shadow:0 24px 60px rgba(19,48,110,.12);overflow:hidden}
 .entry-head{background:linear-gradient(135deg,var(--deep),var(--navy) 60%,#1b4c9e);color:#fff;padding:40px 48px 34px;position:relative}
+.entry-head-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .entry-head .no{font-size:20px;letter-spacing:.42em;color:#f6e3b8;margin:0;font-weight:700}
+.title-edit-btn{font-family:var(--sans);font-size:18px;font-weight:700;cursor:pointer;border-radius:999px;padding:8px 18px;
+  border:1.5px solid rgba(246,227,184,.55);background:rgba(255,255,255,.1);color:#f6e3b8;transition:all .2s}
+.title-edit-btn:hover{background:rgba(246,227,184,.22);border-color:#f6d98e}
+.title-edit-btn.need-fill{border:0;color:#3d2a07;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 18px rgba(232,169,63,.45)}
+.title-editor{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.title-editor input{flex:1 1 260px;min-width:0;font-family:var(--serif);font-size:24px;font-weight:700;color:var(--ink);
+  background:#fff;border:2px solid var(--gold-hi);border-radius:14px;padding:12px 18px}
+.title-editor .te-save{font-family:var(--sans);font-size:19px;font-weight:700;color:#3d2a07;border:0;border-radius:14px;
+  padding:12px 24px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e)}
+.title-editor .te-cancel{font-family:var(--sans);font-size:19px;font-weight:700;color:#dbe7fb;background:transparent;
+  border:1.5px solid rgba(219,231,251,.5);border-radius:14px;padding:11px 20px;cursor:pointer}
+.title-editor-msg{width:100%;margin:4px 0 0;font-size:18px;color:#f6e3b8}
+.rescue-banner{max-width:920px;margin:0 auto 40px;background:linear-gradient(180deg,#fff9ec,#fff3d6);border:2px solid var(--gold);
+  border-radius:24px;padding:28px 34px;box-shadow:0 16px 40px rgba(232,169,63,.2)}
+.rescue-banner h3{margin:0;font-family:var(--serif);font-size:28px;color:var(--navy)}
+.rescue-banner p{margin:10px 0 0;font-size:20px;color:var(--ink)}
+.rescue-actions{margin-top:18px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.rescue-btn{font-family:var(--sans);font-size:21px;font-weight:700;color:#3d2a07;border:0;border-radius:999px;
+  padding:14px 32px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 8px 22px rgba(232,169,63,.4)}
+.rescue-btn:disabled{opacity:.6;cursor:wait}
+.add-msg-ok{color:#0f6b3d;font-weight:700}
+.add-msg-err{color:#b42318;font-weight:700}
 .entry-head h3{font-family:var(--serif);font-weight:900;font-size:clamp(36px,5vw,52px);margin:12px 0 0;line-height:1.3}
 .entry-head .meta{margin:14px 0 0;font-size:20px;color:#cfe0fa}
 .entry-body{padding:44px 52px 48px}
@@ -204,6 +227,7 @@ footer a:hover{text-decoration:underline}
 
   <section class="section" id="toc">
     <div class="wrap">
+      <div id="rescueTop"></div>
       <p class="sec-kicker">啟示錄目錄</p>
       <h2 class="sec-title">一則一則，<em>慢慢讀</em></h2>
       <p class="sec-lead">每一則都是學法當下被點醒的一段。新的啟示會一則一則往下加，點目錄就能跳到那一則。</p>
@@ -241,7 +265,10 @@ footer a:hover{text-decoration:underline}
     <div class="wrap">
       <article class="entry" id="entry-001">
         <div class="entry-head">
-          <p class="no">第一則</p>
+          <div class="entry-head-top">
+            <p class="no">第一則</p>
+            <button type="button" class="title-edit-btn" data-edit-title="entry-001">✏️ 改標題</button>
+          </div>
           <h3>正念闖關</h3>
           <p class="meta">2026 年 12 月 24 日・大樹學法啟示錄</p>
         </div>
@@ -265,7 +292,10 @@ footer a:hover{text-decoration:underline}
 
       <article class="entry" id="entry-002">
         <div class="entry-head">
-          <p class="no">第二則</p>
+          <div class="entry-head-top">
+            <p class="no">第二則</p>
+            <button type="button" class="title-edit-btn" data-edit-title="entry-002">✏️ 改標題</button>
+          </div>
           <h3>都是好事</h3>
           <p class="meta">2026 年 12 月 24 日・大樹學法啟示錄</p>
         </div>
@@ -289,7 +319,10 @@ footer a:hover{text-decoration:underline}
 
       <article class="entry" id="entry-003">
         <div class="entry-head">
-          <p class="no">第三則</p>
+          <div class="entry-head-top">
+            <p class="no">第三則</p>
+            <button type="button" class="title-edit-btn" data-edit-title="entry-003">✏️ 改標題</button>
+          </div>
           <h3>這就是正悟</h3>
           <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
         </div>
@@ -313,7 +346,10 @@ footer a:hover{text-decoration:underline}
 
       <article class="entry" id="entry-004">
         <div class="entry-head">
-          <p class="no">第四則</p>
+          <div class="entry-head-top">
+            <p class="no">第四則</p>
+            <button type="button" class="title-edit-btn" data-edit-title="entry-004">✏️ 改標題</button>
+          </div>
           <h3>只差那麼一步就完事</h3>
           <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
         </div>
@@ -337,7 +373,10 @@ footer a:hover{text-decoration:underline}
 
       <article class="entry" id="entry-005">
         <div class="entry-head">
-          <p class="no">第五則</p>
+          <div class="entry-head-top">
+            <p class="no">第五則</p>
+            <button type="button" class="title-edit-btn need-fill" data-edit-title="entry-005">✏️ 填寫標題</button>
+          </div>
           <h3>（待教練填寫標題）</h3>
           <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
         </div>
@@ -365,12 +404,12 @@ footer a:hover{text-decoration:underline}
     <div class="wrap">
       <p class="sec-kicker">新增一則</p>
       <h2 class="sec-title">學到一段，<em>就貼上來</em></h2>
-      <p class="sec-lead">把經文段落貼進來送出，我會查好出處、標上註釋，再正式加進啟示錄。</p>
+      <p class="sec-lead">把經文段落貼進來送出，系統自動核對法輪大法官方出處並正式寫入啟示錄（查無出處則不收錄，免暗號、免電話 Email）。</p>
       <form class="add-card" id="addForm">
         <div class="add-row">
           <div>
             <label for="addTitle">這一則的標題（由教練親填，AI 不代寫）</label>
-            <input type="text" id="addTitle" name="item" placeholder="由教練親自定題，例如：都是好事">
+            <input type="text" id="addTitle" name="item" placeholder="由教練親自定題，也可上架後再補填">
           </div>
           <div>
             <label for="addDate">日期</label>
@@ -379,8 +418,8 @@ footer a:hover{text-decoration:underline}
         </div>
         <label for="addText">經文段落</label>
         <textarea id="addText" name="message" required placeholder="把學到的那一段法貼在這裡"></textarea>
-        <button type="submit" class="add-submit">送出這一則</button>
-        <p class="add-note">送出後這一則會先出現在下面。你貼新一則，就是觸發我去把前面幾則的出處查好標上。</p>
+        <button type="submit" class="add-submit" id="addBtn">送出這一則（自動核對出處上頁）</button>
+        <p class="add-note">核對到大法出處會直接正式上架並自動比對「比學比修」補齊；不會發到活動報名通知群。</p>
         <p class="add-note" id="addMsg" role="status"></p>
       </form>
       <div id="pendingList"></div>
@@ -461,48 +500,171 @@ footer a:hover{text-decoration:underline}
   }
   requestAnimationFrame(frame);
 })();
-// 新增一則：貼上送出，先出現在頁面上；新貼一則＝觸發 COACH 查前面幾則的出處
+// 原地填寫／修改標題（直接同步網頁、目錄與伺服器，免暗號）
+(function(){
+  var PLACEHOLDER='（待教練填寫標題）';
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('[data-edit-title]'); if(!btn) return;
+    var eid=btn.getAttribute('data-edit-title');
+    var art=document.getElementById(eid); if(!art) return;
+    var head=art.querySelector('.entry-head');
+    if(head.querySelector('.title-editor')){ head.querySelector('.title-editor input').focus(); return; }
+    var h3=head.querySelector('h3');
+    var cur=(h3.textContent||'').trim();
+    var box=document.createElement('div'); box.className='title-editor';
+    var inp=document.createElement('input'); inp.type='text'; inp.maxLength=30;
+    inp.placeholder='請輸入這一則的標題（由教練親填）';
+    inp.value=(cur===PLACEHOLDER)?'':cur;
+    var save=document.createElement('button'); save.type='button'; save.className='te-save'; save.textContent='儲存標題';
+    var cancel=document.createElement('button'); cancel.type='button'; cancel.className='te-cancel'; cancel.textContent='取消';
+    var st=document.createElement('p'); st.className='title-editor-msg';
+    box.appendChild(inp); box.appendChild(save); box.appendChild(cancel); box.appendChild(st);
+    h3.insertAdjacentElement('afterend',box);
+    inp.focus();
+    function close(){ box.remove(); }
+    cancel.addEventListener('click',close);
+    function doSave(){
+      var val=inp.value.trim();
+      if(!val){ st.textContent='請先輸入標題再儲存。'; inp.focus(); return; }
+      save.disabled=true; save.textContent='儲存中…'; st.textContent='';
+      fetch('/api/qishilu/title',{
+        method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({entry_id:eid,title:val})
+      }).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+      .then(function(res){
+        if(!res.ok||!res.d.ok){
+          st.textContent=(res.d&&res.d.error)||'儲存失敗，請稍後再試。';
+          save.disabled=false; save.textContent='儲存標題'; return;
+        }
+        h3.textContent=res.d.title;
+        var tocLink=document.querySelector('.toc a[href="#'+eid+'"] .tt');
+        if(tocLink) tocLink.textContent=res.d.title;
+        btn.classList.remove('need-fill');
+        btn.textContent='✏️ 改標題';
+        close();
+      }).catch(function(){
+        st.textContent='連線失敗，請確認網路後再試。';
+        save.disabled=false; save.textContent='儲存標題';
+      });
+    }
+    save.addEventListener('click',doSave);
+    inp.addEventListener('keydown',function(ev){ if(ev.key==='Enter'){ ev.preventDefault(); doSave(); } if(ev.key==='Escape') close(); });
+  });
+})();
+// 新增一則（真後端核對官網出處上頁＋自動救回先前卡在瀏覽器本機暫存的條目）
 (function(){
   var form=document.getElementById('addForm'); if(!form) return;
   var d=document.getElementById('addDate'), title=document.getElementById('addTitle'),
       text=document.getElementById('addText'), msg=document.getElementById('addMsg'),
-      list=document.getElementById('pendingList');
+      btn=document.getElementById('addBtn'), list=document.getElementById('pendingList'),
+      rescueTop=document.getElementById('rescueTop');
   var t=new Date(),pad=function(n){return (n<10?'0':'')+n;};
   d.value=t.getFullYear()+'-'+pad(t.getMonth()+1)+'-'+pad(t.getDate());
-  function load(){ try{return JSON.parse(localStorage.getItem('qishilu-pending')||'[]');}catch(e){return[];} }
-  function render(){
+  function loadPending(){ try{return JSON.parse(localStorage.getItem('qishilu-pending')||'[]');}catch(e){return[];} }
+  function savePending(a){ localStorage.setItem('qishilu-pending',JSON.stringify(a)); }
+
+  function rescueAll(statusEl, triggerBtn){
+    var items=loadPending(); if(!items.length) return;
+    if(triggerBtn){ triggerBtn.disabled=true; triggerBtn.textContent='正在核對出處並救回上架…'; }
+    if(statusEl) statusEl.textContent='正在比對法輪大法官方出處，請稍候幾秒…';
+    fetch('/api/qishilu/add',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({items:items})
+    }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
+    .then(function(pack){
+      var res=pack.res||{};
+      var arr=res.results||[];
+      var remaining=[], okCount=0, errs=[];
+      items.forEach(function(it,i){
+        var r=arr[i];
+        if(r&&r.ok){ okCount++; }
+        else{ remaining.push(it); errs.push('第'+(i+1)+'則：'+((r&&r.error)||'查無出處')); }
+      });
+      savePending(remaining);
+      if(okCount>0){
+        if(statusEl) statusEl.textContent='✅ 已救回並正式上架 '+okCount+' 則！即將更新畫面…'+(errs.length?('（另有 '+errs.length+' 則待查：'+errs.join('；')+'）'):'');
+        setTimeout(function(){ window.location.reload(); },1500);
+      }else{
+        if(statusEl) statusEl.textContent='未自動上架：'+(errs.join('；')||res.error||'請檢查內容');
+        if(triggerBtn){ triggerBtn.disabled=false; triggerBtn.textContent='🚀 一鍵全部核對出處並救回上架'; }
+      }
+    }).catch(function(){
+      if(statusEl) statusEl.textContent='連線失敗，請確認網路後再按一次。';
+      if(triggerBtn){ triggerBtn.disabled=false; triggerBtn.textContent='🚀 一鍵全部核對出處並救回上架'; }
+    });
+  }
+
+  function renderPending(){
+    var items=loadPending();
     list.innerHTML='';
-    load().forEach(function(it,idx){
+    if(rescueTop) rescueTop.innerHTML='';
+    if(!items.length) return;
+    if(rescueTop){
+      var ban=document.createElement('div'); ban.className='rescue-banner';
+      ban.innerHTML='<h3>發現您這台裝置還有 '+items.length+' 則之前未送出到伺服器的學法筆記</h3>'
+        +'<p>之前表單只暫存在瀏覽器裡；現在後端已經接通，按一下按鈕就能自動核對官網出處並全部正式上架，免重貼！</p>';
+      var acts=document.createElement('div'); acts.className='rescue-actions';
+      var rbtn=document.createElement('button'); rbtn.type='button'; rbtn.className='rescue-btn';
+      rbtn.textContent='🚀 一鍵全部核對出處並救回上架';
+      var rmsg=document.createElement('p'); rmsg.className='add-note'; rmsg.style.margin='0';
+      rbtn.addEventListener('click',function(){ rescueAll(rmsg,rbtn); });
+      acts.appendChild(rbtn); ban.appendChild(acts); ban.appendChild(rmsg);
+      rescueTop.appendChild(ban);
+    }
+    items.forEach(function(it,idx){
       var card=document.createElement('article'); card.className='entry';
       var head=document.createElement('div'); head.className='entry-head';
-      var no=document.createElement('p'); no.className='no'; no.textContent='新貼的一則';
+      var no=document.createElement('p'); no.className='no'; no.textContent='本機待送出（第 '+(idx+1)+' 則）';
       var h3=document.createElement('h3'); h3.textContent=it.title||'（待教練填寫標題）';
-      var meta=document.createElement('p'); meta.className='meta'; meta.textContent=it.date+'・大樹學法啟示錄';
+      var meta=document.createElement('p'); meta.className='meta'; meta.textContent=(it.date||d.value)+'・尚未同步至伺服器';
       head.appendChild(no); head.appendChild(h3); head.appendChild(meta);
       var body=document.createElement('div'); body.className='entry-body';
       var bq=document.createElement('blockquote'); var p=document.createElement('p'); p.textContent=it.text;
       bq.appendChild(p); body.appendChild(bq);
-      var src=document.createElement('p'); src.className='source';
-      src.textContent='出處：COACH 查證後補上（你再貼下一則，就觸發我查這一則）';
-      body.appendChild(src);
       var del=document.createElement('button'); del.type='button'; del.className='insight-save';
-      del.style.marginTop='22px'; del.textContent='刪除這一則';
-      del.addEventListener('click',function(){ var a=load(); a.splice(idx,1);
-        localStorage.setItem('qishilu-pending',JSON.stringify(a)); render(); });
+      del.style.marginTop='22px'; del.textContent='刪除這則暫存';
+      del.addEventListener('click',function(){ var a=loadPending(); a.splice(idx,1); savePending(a); renderPending(); });
       body.appendChild(del);
       card.appendChild(head); card.appendChild(body); list.appendChild(card);
     });
   }
+
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var v=text.value.trim(); if(!v){ text.focus(); return; }
-    var a=load(); a.push({title:title.value.trim(),date:d.value,text:v});
-    localStorage.setItem('qishilu-pending',JSON.stringify(a));
-    title.value=''; text.value=''; render();
-    msg.textContent='收到了，這一則先出現在下面了。';
-    list.scrollIntoView({behavior:'smooth',block:'start'});
+    msg.className='add-note'; msg.textContent='正在核對法輪大法官方出處並寫入啟示錄，請稍候…';
+    if(btn){ btn.disabled=true; btn.textContent='核對出處中…'; }
+    fetch('/api/qishilu/add',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({title:title.value.trim(),date:d.value,text:v})
+    }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
+    .then(function(pack){
+      var res=pack.res||{};
+      if(!pack.ok||!res.ok){
+        msg.className='add-note add-msg-err';
+        msg.textContent='❌ '+(res.error||'查無出處，未收錄。');
+        if(btn){ btn.disabled=false; btn.textContent='送出這一則（自動核對出處上頁）'; }
+        return;
+      }
+      if(res.already_exists){
+        msg.className='add-note add-msg-ok';
+        msg.textContent='ℹ️ 這段經文原本已經在啟示錄裡了（'+res.title+'），為您跳轉過去。';
+        if(btn){ btn.disabled=false; btn.textContent='送出這一則（自動核對出處上頁）'; }
+        var el=document.getElementById(res.entry_id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+        return;
+      }
+      title.value=''; text.value='';
+      msg.className='add-note add-msg-ok';
+      msg.textContent='✅ 已正式上架成為'+res.ordinal+'！出處：'+res.source_display+'｜'+res.bxbx_status+'（即將重新載入）';
+      setTimeout(function(){ window.location.hash='#'+res.entry_id; window.location.reload(); },1400);
+    }).catch(function(){
+      msg.className='add-note add-msg-err';
+      msg.textContent='連線失敗，請稍後再試。';
+      if(btn){ btn.disabled=false; btn.textContent='送出這一則（自動核對出處上頁）'; }
+    });
   });
-  render();
+  renderPending();
 })();
 // 點悟填空：教練自己填、自己記（存在這台裝置的瀏覽器裡，依日期一則一則留）
 (function(){
