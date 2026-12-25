@@ -345,6 +345,7 @@ footer a:hover{text-decoration:underline}
   .dc-grid{grid-template-columns:minmax(0,1fr)}
   .dc-mini{min-height:auto;padding:24px 18px 20px}
   .dafa-card-inner{padding:26px 16px 22px}
+  .dc-footer{border-radius:16px;padding:10px 18px;font-size:16px}
 }
 @media (max-width:560px){
   body{word-break:normal;overflow-wrap:anywhere}
@@ -1160,11 +1161,13 @@ footer a:hover{text-decoration:underline}
 
   // 1200x1600 高清 PNG 牌卡圖片繪製（純 Canvas・0 外部依賴・字字還原）
   function wrapCjkLines(ctx, text, maxW){
+    var noStart=/^[，。、；：！？』」》）】）,.!?;:]/;
     var lines=[], cur='';
     for(var i=0;i<text.length;i++){
       var ch=text[i];
       if(cur && ctx.measureText(cur+ch).width>maxW){
-        lines.push(cur); cur=ch;
+        if(noStart.test(ch)){ cur+=ch; lines.push(cur); cur=''; }
+        else{ lines.push(cur); cur=ch; }
       }else{ cur+=ch; }
     }
     if(cur) lines.push(cur);
