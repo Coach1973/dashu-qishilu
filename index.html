@@ -172,6 +172,81 @@ section[id]{scroll-margin-top:84px}
 .btn:hover{transform:translateY(-3px)}
 .btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--sky2);box-shadow:none;margin-left:14px}
 
+/* 隨機轉盤一抽＆即時搜尋 */
+.hero-quick{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:28px}
+.hero-quick a{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:999px;font-size:20px;font-weight:700;text-decoration:none;transition:transform .25s var(--ease),background .25s}
+.hero-quick a.hq-main{background:linear-gradient(180deg,#f6d98e,#e1b25e);color:#3d2a07;box-shadow:0 10px 26px rgba(232,169,63,.42)}
+.hero-quick a.hq-ghost{background:rgba(255,253,248,.12);color:#f6e3b8;border:1.5px solid rgba(243,207,122,.55)}
+.hero-quick a:hover{transform:translateY(-3px)}
+
+.draw-sec{padding:64px 0 24px}
+.draw-card{max-width:920px;margin:0 auto;background:linear-gradient(150deg,var(--deep) 0%,var(--navy) 58%,#1b4c9e 100%);
+  color:#fff;border:1.5px solid rgba(243,207,122,.45);border-radius:30px;padding:40px 44px 42px;
+  box-shadow:0 24px 60px rgba(11,29,71,.22);position:relative;overflow:hidden}
+.draw-top{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
+.wheel-wrap{position:relative;width:136px;height:136px;flex:none;display:grid;place-items:center}
+.wheel-ptr{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:0;height:0;
+  border-left:10px solid transparent;border-right:10px solid transparent;border-top:16px solid #f6d98e;
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,.4));z-index:3}
+.wheel-disc{width:128px;height:128px;border-radius:50%;
+  background:conic-gradient(from 0deg,#1a4088 0 30deg,#2453a8 30deg 60deg,#163675 60deg 90deg,#2a5eb8 90deg 120deg,#1a4088 120deg 150deg,#2453a8 150deg 180deg,#163675 180deg 210deg,#2a5eb8 210deg 240deg,#1a4088 240deg 270deg,#2453a8 270deg 300deg,#163675 300deg 330deg,#2a5eb8 330deg 360deg);
+  border:4px solid #f3cf7a;box-shadow:0 0 26px rgba(243,207,122,.35),inset 0 0 18px rgba(6,17,46,.55);
+  display:grid;place-items:center;transition:transform 1.35s cubic-bezier(.12,.82,.18,1)}
+.wheel-core{width:54px;height:54px;border-radius:50%;background:linear-gradient(180deg,#fff3cc,#e1b25e);
+  color:#3d2a07;font-family:var(--serif);font-weight:900;font-size:24px;display:grid;place-items:center;
+  box-shadow:0 4px 12px rgba(0,0,0,.35);position:absolute;z-index:2;pointer-events:none}
+.draw-info{flex:1 1 320px;min-width:0}
+.draw-kicker{margin:0;font-size:18px;letter-spacing:.34em;color:#f6e3b8;font-weight:700}
+.draw-title{margin:8px 0 0;font-family:var(--serif);font-weight:900;font-size:clamp(30px,4vw,40px);line-height:1.3;color:#fff}
+.draw-desc{margin:10px 0 0;font-size:19px;color:#dbe7fb;line-height:1.65}
+.draw-slot{margin-top:22px;background:rgba(6,17,46,.42);border:1px solid rgba(243,207,122,.38);border-radius:18px;
+  padding:16px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;min-height:68px}
+.draw-slot .slot-no{font-family:var(--serif);font-weight:900;font-size:21px;color:#f6d98e;white-space:nowrap}
+.draw-slot .slot-tt{font-family:var(--serif);font-weight:700;font-size:25px;color:#fff;flex:1 1 200px}
+.draw-actions{margin-top:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.draw-btn{font-family:var(--sans);font-size:22px;font-weight:700;color:#3d2a07;border:0;border-radius:999px;
+  padding:15px 34px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e);
+  box-shadow:0 10px 26px rgba(232,169,63,.45);transition:transform .2s}
+.draw-btn:hover{transform:translateY(-2px)}
+.draw-btn:disabled{opacity:.7;cursor:wait;transform:none}
+.draw-pool-note{font-size:18px;color:#cfe0fa}
+.draw-result{margin-top:28px;background:var(--paper);color:var(--ink);border:2px solid #f3cf7a;border-radius:24px;
+  padding:30px 34px;box-shadow:0 18px 44px rgba(6,17,46,.28);animation:drawFade .38s var(--ease)}
+@keyframes drawFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.draw-res-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
+.draw-res-no{font-family:var(--serif);font-weight:900;font-size:22px;color:var(--gold-deep)}
+.draw-res-tt{font-family:var(--serif);font-weight:900;font-size:clamp(26px,3.6vw,34px);color:var(--navy);margin:0;line-height:1.35}
+.draw-res-dt{margin-left:auto;font-size:18px;color:var(--muted);white-space:nowrap}
+.draw-res-body{margin:20px 0 0;font-family:var(--serif);font-size:23px;line-height:1.95;color:var(--ink)}
+.draw-res-body p{margin:0 0 12px}
+.draw-res-body p:last-child{margin-bottom:0}
+.draw-res-src{margin:18px 0 0;font-size:19px;color:var(--muted)}
+.draw-res-src a{color:var(--sky);font-weight:700;text-decoration:none}
+.draw-res-src a:hover{text-decoration:underline}
+.draw-res-btns{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.draw-go{display:inline-flex;align-items:center;gap:6px;padding:12px 26px;border-radius:999px;font-size:19px;font-weight:700;
+  text-decoration:none;background:var(--navy);color:#fff;border:0;cursor:pointer}
+.draw-go:hover{background:#1b4c9e}
+.draw-again{display:inline-flex;align-items:center;gap:6px;padding:11px 24px;border-radius:999px;font-size:19px;font-weight:700;
+  background:#fff;color:var(--navy);border:2px solid var(--sky2);cursor:pointer}
+
+.entry.flash-hit{box-shadow:0 0 0 4px var(--gold-hi),0 24px 60px rgba(232,169,63,.32);transition:box-shadow .4s}
+
+.search-wrap{max-width:880px;margin:34px auto 0;background:var(--paper);border:2px solid var(--line);border-radius:22px;
+  padding:20px 24px;box-shadow:0 12px 30px rgba(19,48,110,.07)}
+.search-bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.search-input{flex:1 1 260px;min-width:0;font-family:var(--sans);font-size:21px;color:var(--ink);background:#fff;
+  border:2px solid var(--line);border-radius:14px;padding:13px 18px}
+.search-input:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
+.search-clear{font-family:var(--sans);font-size:19px;font-weight:700;color:var(--navy);background:var(--mist);
+  border:1.5px solid var(--line);border-radius:14px;padding:13px 22px;cursor:pointer;display:none}
+.search-clear.show{display:inline-block}
+.search-meta{margin:12px 2px 0;font-size:19px;color:var(--muted)}
+.search-empty{max-width:880px;margin:24px auto 0;background:#fff9ec;border:1.5px solid var(--gold);border-radius:20px;
+  padding:24px 28px;text-align:center;color:var(--ink);font-size:20px;display:none}
+.search-empty button{margin-top:12px;font-family:var(--sans);font-size:19px;font-weight:700;color:#3d2a07;border:0;
+  border-radius:999px;padding:10px 24px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e)}
+
 /* 頁尾 */
 footer{background:linear-gradient(180deg,var(--deep),var(--night));color:#dbe7fb;text-align:center;padding:56px 24px 48px}
 footer .logo{width:min(320px,70vw);margin:0 auto 26px}
@@ -194,6 +269,12 @@ footer a:hover{text-decoration:underline}
   .hero h1{font-size:clamp(36px,9.5vw,52px)}
   .insight-text,.title-editor input{flex:1 1 100%}
   .rescue-banner{padding:22px 20px}
+  .draw-card{padding:28px 20px 30px}
+  .draw-top{justify-content:center;text-align:center}
+  .draw-actions{justify-content:center}
+  .draw-result{padding:22px 18px}
+  .draw-res-dt{margin-left:0}
+  .search-wrap{padding:16px 16px}
 }
 </style>
 </head>
@@ -203,7 +284,8 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <a class="brand" id="brandTop" href="#"><i></i>大樹學法啟示錄</a>
     <ul class="menu">
-      <li><a href="#toc">啟示錄目錄</a></li>
+      <li><a href="#draw">🎲 隨機一抽</a></li>
+      <li><a href="#toc">目錄搜尋</a></li>
       <li><a href="#add">新增一則</a></li>
       <li><a class="cta" href="https://event.bymyway.com/curated/falun-dafa-books/">比學比修</a></li>
     </ul>
@@ -225,15 +307,58 @@ footer a:hover{text-decoration:underline}
         <li><b>11</b>則啟示</li>
         <li>持續更新中</li>
       </ul>
+      <div class="hero-quick" data-no-nw>
+        <a class="hq-main" href="#draw">🎲 隨機抽一則今日啟示</a>
+        <a class="hq-ghost" href="#searchWrap">🔍 關鍵字搜尋</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="draw-sec" id="draw" data-no-nw>
+    <div class="wrap">
+      <div id="rescueTop"></div>
+      <div class="draw-card">
+        <div class="draw-top">
+          <div class="wheel-wrap" aria-hidden="true">
+            <div class="wheel-ptr"></div>
+            <div class="wheel-disc" id="wheelDisc"></div>
+            <div class="wheel-core">悟</div>
+          </div>
+          <div class="draw-info">
+            <p class="draw-kicker">今日學法提醒・隨機轉盤</p>
+            <h2 class="draw-title">轉一下，抽一則提醒自己</h2>
+            <p class="draw-desc">則數越來越多時不用一則一則翻——按一下轉盤，隨機抽一則您親手記下的啟示；每輪全數洗牌不連抽重複，日後新增的條目也會自動加入。</p>
+          </div>
+        </div>
+        <div class="draw-slot" id="drawSlot" aria-live="polite">
+          <span class="slot-no" id="slotNo">準備就緒</span>
+          <span class="slot-tt" id="slotTitle">按下下方按鈕，轉出今天的學法提醒</span>
+        </div>
+        <div class="draw-actions">
+          <button type="button" class="draw-btn" id="drawBtn">🎲 轉一下・隨機抽一則</button>
+          <span class="draw-pool-note" id="drawPoolNote">目前共 11 則納入轉盤</span>
+        </div>
+        <div class="draw-result" id="drawResult" hidden></div>
+      </div>
     </div>
   </section>
 
   <section class="section" id="toc">
     <div class="wrap">
-      <div id="rescueTop"></div>
-      <p class="sec-kicker">啟示錄目錄</p>
-      <h2 class="sec-title">一則一則，<em>慢慢讀</em></h2>
-      <p class="sec-lead">每一則都是學法當下被點醒的一段。新的啟示會一則一則往下加，點目錄就能跳到那一則。</p>
+      <p class="sec-kicker">啟示錄目錄與搜尋</p>
+      <h2 class="sec-title">快速搜尋，或<em>一則一則讀</em></h2>
+      <p class="sec-lead">輸入任何關鍵字就能從標題、經文、出處與您的點悟中即時篩選；清空即可瀏覽全部目錄。</p>
+      <div class="search-wrap" id="searchWrap" data-no-nw>
+        <div class="search-bar">
+          <input type="search" class="search-input" id="searchInput" placeholder="🔍 搜尋標題、經文關鍵字、出處或點悟筆記（例如：正念、考驗、慈悲）…" aria-label="搜尋大樹學法啟示錄">
+          <button type="button" class="search-clear" id="searchClear">清除</button>
+        </div>
+        <p class="search-meta" id="searchMeta">顯示全部啟示錄</p>
+      </div>
+      <div class="search-empty" id="searchEmpty" data-no-nw>
+        <p style="margin:0">找不到符合「<strong id="searchEmptyKey"></strong>」的啟示錄。</p>
+        <button type="button" id="searchResetBtn">顯示全部啟示錄</button>
+      </div>
       <nav class="toc" aria-label="啟示錄目錄">
         <a href="#entry-001">
           <span class="no">第一則</span>
@@ -866,6 +991,174 @@ footer a:hover{text-decoration:underline}
     });
   });
   renderPending();
+})();
+// 隨機轉盤一抽＋即時關鍵字搜尋（自動納管全部 entry，日後新增免改程式）
+(function(){
+  var articles=Array.prototype.slice.call(document.querySelectorAll('article.entry[id^="entry-"]'));
+  var entries=articles.map(function(art){
+    var id=art.id;
+    var noEl=art.querySelector('.entry-head .no');
+    var h3=art.querySelector('.entry-head h3');
+    var meta=art.querySelector('.entry-head .meta');
+    var bq=art.querySelector('.entry-body blockquote');
+    var src=art.querySelector('.entry-body .source');
+    var tocLink=document.querySelector('.toc a[href="#'+id+'"]');
+    return {
+      id:id,
+      el:art,
+      toc:tocLink,
+      no:noEl?noEl.textContent.trim():'',
+      title:h3?h3.textContent.trim():'',
+      meta:meta?meta.textContent.trim():'',
+      bodyHtml:bq?bq.innerHTML:'',
+      bodyText:bq?bq.textContent.trim():'',
+      srcHtml:src?src.innerHTML:'',
+      srcText:src?src.textContent.trim():''
+    };
+  });
+
+  // 1. 隨機轉盤一抽（不連抽重複洗牌池）
+  var drawBtn=document.getElementById('drawBtn');
+  var wheel=document.getElementById('wheelDisc');
+  var slotNo=document.getElementById('slotNo');
+  var slotTitle=document.getElementById('slotTitle');
+  var poolNote=document.getElementById('drawPoolNote');
+  var resBox=document.getElementById('drawResult');
+  if(poolNote) poolNote.textContent='目前共 '+entries.length+' 則納入轉盤・全部抽完一輪自動重洗';
+
+  var deck=[], lastId='', spinDeg=0, spinning=false;
+  function refillDeck(){
+    deck=entries.slice();
+    for(var i=deck.length-1;i>0;i--){
+      var j=Math.floor(Math.random()*(i+1));
+      var tmp=deck[i]; deck[i]=deck[j]; deck[j]=tmp;
+    }
+    if(deck.length>1 && deck[deck.length-1].id===lastId){
+      var swap=deck[0]; deck[0]=deck[deck.length-1]; deck[deck.length-1]=swap;
+    }
+  }
+  function pickNext(){
+    if(!entries.length) return null;
+    if(!deck.length) refillDeck();
+    var chosen=deck.pop();
+    lastId=chosen.id;
+    return chosen;
+  }
+  function escHtml(s){
+    return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});
+  }
+  function renderDrawn(item){
+    if(!resBox||!item) return;
+    var dateOnly=(item.meta||'').split('・')[0];
+    resBox.innerHTML=''
+      +'<div class="draw-res-head">'
+      +'<span class="draw-res-no">'+escHtml(item.no)+'</span>'
+      +'<h3 class="draw-res-tt">'+escHtml(item.title)+'</h3>'
+      +(dateOnly?'<span class="draw-res-dt">'+escHtml(dateOnly)+'</span>':'')
+      +'</div>'
+      +'<div class="draw-res-body">'+item.bodyHtml+'</div>'
+      +(item.srcHtml?'<p class="draw-res-src">'+item.srcHtml+'</p>':'')
+      +'<div class="draw-res-btns">'
+      +'<button type="button" class="draw-go" data-jump="'+escHtml(item.id)+'">📖 跳到這則（寫下今日點悟）</button>'
+      +'<button type="button" class="draw-again" id="drawAgainBtn">🔄 再轉一則</button>'
+      +'</div>';
+    resBox.hidden=false;
+    var jumpBtn=resBox.querySelector('[data-jump]');
+    if(jumpBtn){
+      jumpBtn.addEventListener('click',function(){
+        // 若搜尋列正過濾隱藏了該則，先自動清除搜尋
+        var si=document.getElementById('searchInput');
+        if(si && si.value.trim()){ si.value=''; si.dispatchEvent(new Event('input')); }
+        var target=document.getElementById(item.id);
+        if(target){
+          target.scrollIntoView({behavior:'smooth',block:'start'});
+          target.classList.remove('flash-hit');
+          void target.offsetWidth;
+          target.classList.add('flash-hit');
+          setTimeout(function(){ target.classList.remove('flash-hit'); },2400);
+        }
+      });
+    }
+    var againBtn=document.getElementById('drawAgainBtn');
+    if(againBtn) againBtn.addEventListener('click',runDraw);
+  }
+  function runDraw(){
+    if(spinning||!entries.length) return;
+    spinning=true;
+    if(drawBtn){ drawBtn.disabled=true; drawBtn.textContent='轉盤旋轉中…'; }
+    var chosen=pickNext();
+    // 旋轉角度（轉 4~5 圈加上隨機落點）
+    spinDeg += 1440 + Math.floor(Math.random()*360);
+    if(wheel) wheel.style.transform='rotate('+spinDeg+'deg)';
+    var steps=14, cur=0;
+    function tick(){
+      if(cur<steps){
+        var sample=entries[Math.floor(Math.random()*entries.length)];
+        if(slotNo) slotNo.textContent=sample.no;
+        if(slotTitle) slotTitle.textContent=sample.title;
+        cur++;
+        var delay=55 + cur*10;
+        setTimeout(tick,delay);
+      }else{
+        if(slotNo) slotNo.textContent='✨ 今日抽中・'+chosen.no;
+        if(slotTitle) slotTitle.textContent=chosen.title;
+        renderDrawn(chosen);
+        if(poolNote) poolNote.textContent='本輪已抽 '+(entries.length-deck.length)+'／'+entries.length+' 則（抽完自動重洗）';
+        if(drawBtn){ drawBtn.disabled=false; drawBtn.textContent='🎲 再轉一下・抽下一則'; }
+        spinning=false;
+      }
+    }
+    tick();
+  }
+  if(drawBtn) drawBtn.addEventListener('click',runDraw);
+
+  // 2. 即時關鍵字搜尋（標題＋經文＋出處＋本機點悟筆記，支援常見異體字）
+  var sInput=document.getElementById('searchInput');
+  var sClear=document.getElementById('searchClear');
+  var sMeta=document.getElementById('searchMeta');
+  var sEmpty=document.getElementById('searchEmpty');
+  var sEmptyKey=document.getElementById('searchEmptyKey');
+  var sReset=document.getElementById('searchResetBtn');
+  var vMap={'裏':'裡','爲':'為','臺':'台','説':'說','眞':'真','衆':'眾','却':'卻','着':'著','麽':'麼','甚':'什','么':'麼','这':'這','师':'師','炼':'煉','法':'法','学':'學','修':'修','记':'記','经':'經','讲':'講','会':'會','难':'難','关':'關','执':'執','发':'發','正':'正'};
+  function normSearch(s){
+    return String(s||'').toLowerCase().replace(/[^\u4e00-\u9fffa-z0-9\s]/g,'').replace(/./g,function(ch){return vMap[ch]||ch;});
+  }
+  function getInsightText(id){
+    try{
+      var arr=JSON.parse(localStorage.getItem('qishilu-'+id)||'[]');
+      return arr.map(function(x){return (x.date||'')+' '+(x.text||'');}).join(' ');
+    }catch(e){return '';}
+  }
+  function applySearch(){
+    if(!sInput) return;
+    var raw=sInput.value.trim();
+    if(sClear) sClear.classList.toggle('show',!!raw);
+    var terms=raw?normSearch(raw).split(/\s+/).filter(Boolean):[];
+    var hitCount=0;
+    entries.forEach(function(item){
+      var liveTitle=(item.el.querySelector('.entry-head h3')||{}).textContent||item.title;
+      var hay=normSearch(item.no+' '+liveTitle+' '+item.meta+' '+item.bodyText+' '+item.srcText+' '+getInsightText(item.id));
+      var ok=!terms.length || terms.every(function(t){return hay.indexOf(t)!==-1;});
+      item.el.style.display=ok?'':'none';
+      if(item.toc) item.toc.style.display=ok?'':'none';
+      if(ok) hitCount++;
+    });
+    if(!terms.length){
+      if(sMeta) sMeta.textContent='目前共 '+entries.length+' 則啟示錄（輸入關鍵字即可即時篩選）';
+      if(sEmpty) sEmpty.style.display='none';
+    }else if(hitCount>0){
+      if(sMeta) sMeta.textContent='找到 '+hitCount+' 則符合「'+raw+'」（點下方目錄或直接往下滑閱讀）';
+      if(sEmpty) sEmpty.style.display='none';
+    }else{
+      if(sMeta) sMeta.textContent='共 0 則符合「'+raw+'」';
+      if(sEmptyKey) sEmptyKey.textContent=raw;
+      if(sEmpty) sEmpty.style.display='block';
+    }
+  }
+  if(sInput) sInput.addEventListener('input',applySearch);
+  if(sClear) sClear.addEventListener('click',function(){ sInput.value=''; applySearch(); sInput.focus(); });
+  if(sReset) sReset.addEventListener('click',function(){ sInput.value=''; applySearch(); sInput.focus(); });
+  applySearch();
 })();
 // 點悟填空：教練自己填、自己記（存在這台裝置的瀏覽器裡，依日期一則一則留）
 (function(){
