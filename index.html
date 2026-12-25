@@ -340,8 +340,8 @@ footer a:hover{text-decoration:underline}
       <form class="add-card" id="addForm">
         <div class="add-row">
           <div>
-            <label for="addTitle">這一則的標題（可以不填）</label>
-            <input type="text" id="addTitle" name="item" placeholder="例如：都是好事">
+            <label for="addTitle">這一則的標題（由教練親填，AI 不代寫）</label>
+            <input type="text" id="addTitle" name="item" placeholder="由教練親自定題，例如：都是好事">
           </div>
           <div>
             <label for="addDate">日期</label>
@@ -447,7 +447,7 @@ footer a:hover{text-decoration:underline}
       var card=document.createElement('article'); card.className='entry';
       var head=document.createElement('div'); head.className='entry-head';
       var no=document.createElement('p'); no.className='no'; no.textContent='新貼的一則';
-      var h3=document.createElement('h3'); h3.textContent=it.title||'未命名';
+      var h3=document.createElement('h3'); h3.textContent=it.title||'（待教練填寫標題）';
       var meta=document.createElement('p'); meta.className='meta'; meta.textContent=it.date+'・大樹學法啟示錄';
       head.appendChild(no); head.appendChild(h3); head.appendChild(meta);
       var body=document.createElement('div'); body.className='entry-body';
