@@ -400,6 +400,7 @@ footer a:hover{text-decoration:underline}
   <section class="draw-sec" id="draw" data-no-nw>
     <div class="wrap">
       <div id="rescueTop"></div>
+      <div id="insightSyncTop"></div>
       <div class="draw-card">
         <div class="draw-top">
           <div class="wheel-wrap" aria-hidden="true">
@@ -1615,10 +1616,14 @@ footer a:hover{text-decoration:underline}
     return String(s||'').toLowerCase().replace(/[^\u4e00-\u9fffa-z0-9\s]/g,'').replace(/./g,function(ch){return vMap[ch]||ch;});
   }
   function getInsightText(id){
+    var parts=[];
     try{
+      var cloud=(window.__qishiluCloudInsights && window.__qishiluCloudInsights[id])||[];
+      cloud.forEach(function(x){ parts.push((x.date||'')+' '+(x.text||'')); });
       var arr=JSON.parse(localStorage.getItem('qishilu-'+id)||'[]');
-      return arr.map(function(x){return (x.date||'')+' '+(x.text||'');}).join(' ');
-    }catch(e){return '';}
+      arr.forEach(function(x){ parts.push((x.date||'')+' '+(x.text||'')); });
+    }catch(e){}
+    return parts.join(' ');
   }
   function applySearch(){
     if(!sInput) return;
@@ -1651,34 +1656,178 @@ footer a:hover{text-decoration:underline}
   if(sReset) sReset.addEventListener('click',function(){ sInput.value=''; applySearch(); sInput.focus(); });
   applySearch();
 })();
-// 點悟填空：教練自己填、自己記（存在這台裝置的瀏覽器裡，依日期一則一則留）
+// 點悟筆記：全自動雲端同步（跨瀏覽器／跨裝置共用）＋舊瀏覽器本機點悟一鍵整批同步上雲端
 (function(){
-  document.querySelectorAll('.insight').forEach(function(box){
-    var key='qishilu-'+box.dataset.insight;
-    var dateEl=box.querySelector('.insight-date'), textEl=box.querySelector('.insight-text'),
-        btn=box.querySelector('.insight-save'), list=box.querySelector('.insight-list');
-    var today=new Date(), pad=function(n){return (n<10?'0':'')+n;};
-    dateEl.value=today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
-    function load(){ try{return JSON.parse(localStorage.getItem(key)||'[]');}catch(e){return[];} }
-    function render(){
-      var items=load(); list.innerHTML='';
-      items.forEach(function(it,idx){
-        var li=document.createElement('li');
-        var d=document.createElement('span'); d.className='d'; d.textContent=it.date;
-        var s=document.createElement('span'); s.className='s'; s.textContent=it.text;
-        var del=document.createElement('button'); del.className='del'; del.type='button'; del.textContent='刪除';
-        del.addEventListener('click',function(){ var a=load(); a.splice(idx,1); localStorage.setItem(key,JSON.stringify(a)); render(); });
-        li.appendChild(d); li.appendChild(s); li.appendChild(del); list.appendChild(li);
+  var syncTop=document.getElementById('insightSyncTop');
+  var boxes=Array.prototype.slice.call(document.querySelectorAll('.insight'));
+  var today=new Date(), pad=function(n){return (n<10?'0':'')+n;};
+  var todayStr=today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
+  var cloudMap={};
+  window.__qishiluCloudInsights=cloudMap;
+
+  function normTxt(s){ return String(s||'').replace(/\s+/g,' ').trim(); }
+  function loadLocal(eid){
+    try{ return JSON.parse(localStorage.getItem('qishilu-'+eid)||'[]'); }catch(e){ return []; }
+  }
+  function saveLocal(eid, arr){
+    if(arr && arr.length) localStorage.setItem('qishilu-'+eid, JSON.stringify(arr));
+    else localStorage.removeItem('qishilu-'+eid);
+  }
+  function collectUnsyncedLocal(){
+    var unsynced=[];
+    for(var i=0;i<localStorage.length;i++){
+      var k=localStorage.key(i);
+      if(!k || !/^qishilu-entry-\d+$/.test(k)) continue;
+      var eid=k.slice('qishilu-'.length);
+      var arr=loadLocal(eid);
+      var cArr=cloudMap[eid]||[];
+      arr.forEach(function(it){
+        var txt=normTxt(it && it.text);
+        if(!txt) return;
+        var dup=cArr.some(function(c){ return normTxt(c.text)===txt; });
+        if(!dup) unsynced.push({entry_id:eid, date:(it.date||todayStr), text:txt});
       });
     }
+    return unsynced;
+  }
+
+  function renderSyncBanner(){
+    if(!syncTop) return;
+    var unsynced=collectUnsyncedLocal();
+    syncTop.innerHTML='';
+    if(!unsynced.length) return;
+    var ban=document.createElement('div'); ban.className='rescue-banner';
+    ban.innerHTML='<h3>☁️ 發現這台瀏覽器裡還有 '+unsynced.length+' 則尚未同步上雲端的點悟筆記</h3>'
+      +'<p>您先前在這台瀏覽器記下的點悟已經偵測到了！按一下下方按鈕就會整批合併到雲端（自動去重），之後開 COMET、乾淨世界或手機全部自動同步！</p>';
+    var acts=document.createElement('div'); acts.className='rescue-actions';
+    var sbtn=document.createElement('button'); sbtn.type='button'; sbtn.className='rescue-btn';
+    sbtn.textContent='☁️ 一鍵把這 '+unsynced.length+' 則點悟全部同步上雲端';
+    var smsg=document.createElement('p'); smsg.className='add-note'; smsg.style.margin='0';
+    sbtn.addEventListener('click',function(){
+      sbtn.disabled=true; sbtn.textContent='正在整批同步上雲端…';
+      smsg.textContent='請稍候一秒…';
+      fetch('/api/qishilu/insights/sync',{
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({items:unsynced})
+      }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
+      .then(function(pack){
+        if(!pack.ok || !pack.res.ok){
+          sbtn.disabled=false; sbtn.textContent='☁️ 一鍵把這 '+unsynced.length+' 則點悟全部同步上雲端';
+          smsg.className='add-note add-msg-err';
+          smsg.textContent='❌ '+((pack.res&&pack.res.error)||'同步失敗，請重試');
+          return;
+        }
+        cloudMap=pack.res.insights||cloudMap;
+        window.__qishiluCloudInsights=cloudMap;
+        // 清除這台瀏覽器已同步上去的舊 localStorage
+        var touched={};
+        unsynced.forEach(function(u){ touched[u.entry_id]=true; });
+        Object.keys(touched).forEach(function(eid){ saveLocal(eid, []); });
+        renderAllBoxes();
+        sbtn.style.display='none';
+        smsg.className='add-note add-msg-ok';
+        smsg.textContent='✅ 已成功同步 '+unsynced.length+' 則點悟到雲端！現在切去 COMET 或手機重新整理，全部都會自動出現！';
+      }).catch(function(){
+        sbtn.disabled=false; sbtn.textContent='☁️ 一鍵把這 '+unsynced.length+' 則點悟全部同步上雲端';
+        smsg.className='add-note add-msg-err';
+        smsg.textContent='連線失敗，請稍後再按一次。';
+      });
+    });
+    acts.appendChild(sbtn); ban.appendChild(acts); ban.appendChild(smsg);
+    syncTop.appendChild(ban);
+  }
+
+  function renderBox(box){
+    var eid=box.dataset.insight;
+    var list=box.querySelector('.insight-list');
+    var cItems=(cloudMap[eid]||[]).slice();
+    var lItems=loadLocal(eid).filter(function(x){
+      var t=normTxt(x && x.text);
+      return t && !cItems.some(function(c){ return normTxt(c.text)===t; });
+    });
+    list.innerHTML='';
+    cItems.forEach(function(it){
+      var li=document.createElement('li');
+      var d=document.createElement('span'); d.className='d'; d.textContent=it.date||todayStr;
+      var s=document.createElement('span'); s.className='s'; s.textContent=it.text;
+      var del=document.createElement('button'); del.className='del'; del.type='button'; del.textContent='刪除';
+      del.addEventListener('click',function(){
+        del.disabled=true;
+        fetch('/api/qishilu/insights/delete',{
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({entry_id:eid, id:it.id||'', text:it.text||''})
+        }).then(function(r){return r.json();})
+        .then(function(res){
+          if(res && res.ok && res.insights){ cloudMap=res.insights; window.__qishiluCloudInsights=cloudMap; }
+          renderBox(box);
+        }).catch(function(){ del.disabled=false; });
+      });
+      li.appendChild(d); li.appendChild(s); li.appendChild(del); list.appendChild(li);
+    });
+    lItems.forEach(function(it){
+      var li=document.createElement('li');
+      var d=document.createElement('span'); d.className='d'; d.textContent=(it.date||todayStr)+'（本機待同步）';
+      var s=document.createElement('span'); s.className='s'; s.textContent=it.text;
+      var del=document.createElement('button'); del.className='del'; del.type='button'; del.textContent='刪除';
+      del.addEventListener('click',function(){
+        var a=loadLocal(eid).filter(function(x){ return normTxt(x.text)!==normTxt(it.text); });
+        saveLocal(eid, a); renderBox(box); renderSyncBanner();
+      });
+      li.appendChild(d); li.appendChild(s); li.appendChild(del); list.appendChild(li);
+    });
+  }
+
+  function renderAllBoxes(){
+    boxes.forEach(renderBox);
+  }
+
+  boxes.forEach(function(box){
+    var eid=box.dataset.insight;
+    var dateEl=box.querySelector('.insight-date'), textEl=box.querySelector('.insight-text'),
+        btn=box.querySelector('.insight-save');
+    dateEl.value=todayStr;
     btn.addEventListener('click',function(){
       var text=textEl.value.trim(); if(!text){ textEl.focus(); return; }
-      var a=load(); a.push({date:dateEl.value||dateEl.defaultValue,text:text});
-      localStorage.setItem(key,JSON.stringify(a)); textEl.value=''; render();
+      var dt=dateEl.value||todayStr;
+      btn.disabled=true; btn.textContent='同步雲端中…';
+      fetch('/api/qishilu/insights/add',{
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({entry_id:eid, date:dt, text:text})
+      }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
+      .then(function(pack){
+        btn.disabled=false; btn.textContent='記下這一句';
+        if(!pack.ok || !pack.res.ok){
+          alert((pack.res&&pack.res.error)||'儲存失敗，請稍後再試。');
+          return;
+        }
+        cloudMap=pack.res.insights||cloudMap;
+        window.__qishiluCloudInsights=cloudMap;
+        textEl.value='';
+        renderBox(box);
+      }).catch(function(){
+        btn.disabled=false; btn.textContent='記下這一句';
+        // 離線備援：先存本機，有網路時上方會自動跳出「一鍵同步上雲端」
+        var a=loadLocal(eid); a.push({date:dt, text:text});
+        saveLocal(eid, a); textEl.value='';
+        renderBox(box); renderSyncBanner();
+      });
     });
     textEl.addEventListener('keydown',function(e){ if(e.key==='Enter') btn.click(); });
-    render();
   });
+
+  fetch('/api/qishilu/insights?t='+Date.now())
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(res){
+      if(res && res.ok && res.insights){
+        cloudMap=res.insights;
+        window.__qishiluCloudInsights=cloudMap;
+      }
+      renderAllBoxes();
+      renderSyncBanner();
+    }).catch(function(){
+      renderAllBoxes();
+      renderSyncBanner();
+    });
 })();
 </script>
 <script>
