@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>大樹學法啟示錄｜學到哪一段，就記下哪一段</title>
-<meta name="description" content="大樹教練的學法筆記：學到哪一段法，就記下哪一段。第一則「正念闖關」——正法是絕對嚴肅的，現在就得靠你正念闖關了。">
+<title>學法啟示錄｜學到哪一段，就記下哪一段</title>
+<meta name="description" content="每一位同修專屬的私密學法筆記：學到哪一段法，就記下哪一段。自動核對法輪大法官方出處、親筆定題與點悟、製作三句典雅牌卡，免註冊掃 QR Code 跨手機電腦永久同步。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
@@ -35,18 +35,21 @@ section[id]{scroll-margin-top:84px}
 /* 表頭（沿用比學比修） */
 .site-head{position:fixed;inset:0 0 auto;z-index:60;height:var(--head);display:flex;align-items:center;
   transition:background .3s,box-shadow .3s,color .3s;color:#fff}
-.site-head.solid{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+.site-head.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   box-shadow:0 1px 0 var(--line);color:var(--ink)}
-.site-head .wrap{display:flex;align-items:center;gap:24px}
+.site-head .wrap{display:flex;align-items:center;gap:20px}
 .brand{font-family:var(--serif);font-weight:900;font-size:30px;letter-spacing:.14em;text-decoration:none;display:flex;align-items:center;gap:12px;white-space:nowrap}
 .brand i{width:12px;height:12px;border-radius:50%;background:var(--gold-hi);box-shadow:0 0 14px var(--gold-hi);flex:none}
-.menu{margin-left:auto;display:flex;align-items:center;gap:6px;list-style:none;padding:0;margin-block:0}
-.menu a{display:block;padding:8px 14px;border-radius:999px;font-size:20px;text-decoration:none;white-space:nowrap;font-weight:500}
+.menu{margin-left:auto;display:flex;align-items:center;gap:4px;list-style:none;padding:0;margin-block:0}
+.menu a{display:block;padding:8px 13px;border-radius:999px;font-size:19px;text-decoration:none;white-space:nowrap;font-weight:500}
 .menu a:hover{background:rgba(209,165,119,.18)}
-.menu .cta{background:linear-gradient(180deg,#f6d98e,#e1b25e);color:#3d2a07;font-weight:700;margin-left:8px;box-shadow:0 6px 18px rgba(232,169,63,.35)}
+.menu .cta{background:linear-gradient(180deg,#f6d98e,#e1b25e);color:#3d2a07;font-weight:700;margin-left:6px;box-shadow:0 6px 18px rgba(232,169,63,.35)}
+.mob-key-btn{display:none;margin-left:auto;padding:7px 14px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;
+  background:rgba(255,253,248,.16);border:1.5px solid rgba(243,207,122,.6);color:#f6e3b8;white-space:nowrap}
+.site-head.solid .mob-key-btn{background:#fff8e8;border-color:#dfb767;color:#7a5315}
 
-/* 首屏：深藍夜空＋金字（沿用比學比修） */
-.hero{position:relative;padding:calc(var(--head) + 56px) 0 72px;color:#fff;isolation:isolate;text-align:center;overflow:hidden;
+/* 首屏：深藍夜空＋金字 */
+.hero{position:relative;padding:calc(var(--head) + 54px) 0 70px;color:#fff;isolation:isolate;text-align:center;overflow:hidden;
   background:
     radial-gradient(60% 55% at 50% 38%,rgba(95,160,234,.36),transparent 70%),
     linear-gradient(180deg,var(--night) 0%,var(--deep) 46%,#1b4c9e 82%,#3f86dc 100%)}
@@ -66,122 +69,44 @@ section[id]{scroll-margin-top:84px}
 @keyframes shimmer{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
 .hero-in{position:relative;display:flex;flex-direction:column;align-items:center}
 .kicker{font-size:20px;letter-spacing:.42em;text-indent:.42em;color:#f6e3b8;margin:0;font-weight:500}
-.hero h1{margin:18px 0 0;font-family:var(--serif);font-weight:900;font-size:clamp(52px,9vw,104px);line-height:1.12;letter-spacing:.06em;
+.hero h1{margin:18px 0 0;font-family:var(--serif);font-weight:900;font-size:clamp(52px,9vw,104px);line-height:1.12;letter-spacing:.08em;
   background:linear-gradient(180deg,#fff7dc 8%,#f3cf7a 52%,#d39a3c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 0 18px rgba(243,207,122,.45)) drop-shadow(0 3px 0 rgba(6,17,46,.6))}
-.hero .sub{margin:22px 0 0;font-size:24px;color:#e8f1fd;max-width:760px}
-.hero .logo{width:min(370px,72vw);margin:34px auto 0;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))}
-.hero-stats{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin:38px 0 0;padding:0;list-style:none}
-.hero-stats li{background:rgba(255,253,248,.1);border:1px solid rgba(243,207,122,.45);border-radius:18px;padding:14px 30px;font-size:20px;color:#f6e3b8}
-.hero-stats b{font-family:var(--serif);font-size:40px;color:#fff;margin-right:8px}
-
-/* 區段 */
-.section{padding:84px 0}
-.sec-kicker{font-size:20px;letter-spacing:.42em;text-indent:.42em;color:var(--gold-deep);margin:0;text-align:center;font-weight:700}
-.sec-title{font-family:var(--serif);font-weight:900;font-size:clamp(38px,5.4vw,58px);color:var(--ink);text-align:center;margin:14px 0 0;line-height:1.3}
-.sec-title em{font-style:normal;color:var(--sky)}
-.sec-lead{text-align:center;max-width:820px;margin:18px auto 0}
-
-/* 目錄 */
-.toc{max-width:880px;margin:48px auto 0;display:grid;gap:18px}
-.toc a{display:flex;align-items:center;gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:22px;
-  padding:24px 30px;text-decoration:none;box-shadow:0 10px 30px rgba(19,48,110,.07);transition:transform .35s var(--ease),box-shadow .35s}
-.toc a:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(19,48,110,.13)}
-.toc .no{font-family:var(--serif);font-weight:900;font-size:34px;color:var(--gold-deep);flex:none}
-.toc .tt{font-family:var(--serif);font-weight:700;font-size:28px;color:var(--ink);line-height:1.45}
-.toc .dt{margin-left:auto;font-size:20px;color:var(--muted);white-space:nowrap;flex:none}
-
-/* 經文卡 */
-.entry{max-width:920px;margin:52px auto 0;background:var(--paper);border:1px solid #f0dfba;border-radius:30px;
-  box-shadow:0 24px 60px rgba(19,48,110,.12);overflow:hidden}
-.entry-head{background:linear-gradient(135deg,var(--deep),var(--navy) 60%,#1b4c9e);color:#fff;padding:40px 48px 34px;position:relative}
-.entry-head-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.entry-head .no{font-size:20px;letter-spacing:.42em;color:#f6e3b8;margin:0;font-weight:700}
-.title-edit-btn{font-family:var(--sans);font-size:18px;font-weight:700;cursor:pointer;border-radius:999px;padding:8px 18px;
-  border:1.5px solid rgba(246,227,184,.55);background:rgba(255,255,255,.1);color:#f6e3b8;transition:all .2s}
-.title-edit-btn:hover{background:rgba(246,227,184,.22);border-color:#f6d98e}
-.title-edit-btn.need-fill{border:0;color:#3d2a07;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 18px rgba(232,169,63,.45)}
-.title-editor{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;align-items:center}
-.title-editor input{flex:1 1 260px;min-width:0;font-family:var(--serif);font-size:24px;font-weight:700;color:var(--ink);
-  background:#fff;border:2px solid var(--gold-hi);border-radius:14px;padding:12px 18px}
-.title-editor .te-save{font-family:var(--sans);font-size:19px;font-weight:700;color:#3d2a07;border:0;border-radius:14px;
-  padding:12px 24px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e)}
-.title-editor .te-cancel{font-family:var(--sans);font-size:19px;font-weight:700;color:#dbe7fb;background:transparent;
-  border:1.5px solid rgba(219,231,251,.5);border-radius:14px;padding:11px 20px;cursor:pointer}
-.title-editor-msg{width:100%;margin:4px 0 0;font-size:18px;color:#f6e3b8}
-.rescue-banner{max-width:920px;margin:0 auto 40px;background:linear-gradient(180deg,#fff9ec,#fff3d6);border:2px solid var(--gold);
-  border-radius:24px;padding:28px 34px;box-shadow:0 16px 40px rgba(232,169,63,.2)}
-.rescue-banner h3{margin:0;font-family:var(--serif);font-size:28px;color:var(--navy)}
-.rescue-banner p{margin:10px 0 0;font-size:20px;color:var(--ink)}
-.rescue-actions{margin-top:18px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.rescue-btn{font-family:var(--sans);font-size:21px;font-weight:700;color:#3d2a07;border:0;border-radius:999px;
-  padding:14px 32px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 8px 22px rgba(232,169,63,.4)}
-.rescue-btn:disabled{opacity:.6;cursor:wait}
-.add-msg-ok{color:#0f6b3d;font-weight:700}
-.add-msg-err{color:#b42318;font-weight:700}
-.entry-head h3{font-family:var(--serif);font-weight:900;font-size:clamp(36px,5vw,52px);margin:12px 0 0;line-height:1.3}
-.entry-head .meta{margin:14px 0 0;font-size:20px;color:#cfe0fa}
-.entry-body{padding:44px 52px 48px}
-.entry-body blockquote{margin:0;font-family:var(--serif);font-size:25px;line-height:2.05;color:var(--ink)}
-.entry-body blockquote p{margin:0}
-.source{margin:30px 0 0;font-size:20px;color:var(--muted)}
-.source a{color:var(--sky);font-weight:700;text-decoration:none}
-.source a:hover{text-decoration:underline}
-.insight{margin:38px 0 0;padding:30px 32px;background:linear-gradient(180deg,#fff8ec,var(--mist));border:1px solid #f0dfba;border-radius:22px}
-.insight-q{font-family:var(--serif);font-weight:900;font-size:28px;color:var(--navy);margin:0;line-height:1.5}
-.insight-hint{margin:10px 0 0;font-size:20px;color:var(--muted)}
-.insight-form{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
-.insight-form input{font-family:var(--sans);font-size:21px;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 18px;min-width:0}
-.insight-date{flex:0 1 210px}
-.insight-text{flex:1 1 300px}
-.insight-form input:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
-.insight-save{font-family:var(--sans);font-size:21px;font-weight:700;color:#3d2a07;cursor:pointer;border:0;border-radius:14px;
-  padding:14px 30px;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 8px 22px rgba(232,169,63,.4)}
-.insight-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
-.insight-list li{display:flex;gap:18px;align-items:baseline;background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);
-  border-radius:0 16px 16px 0;padding:16px 22px}
-.insight-list .d{font-size:20px;color:var(--gold-deep);font-weight:700;white-space:nowrap}
-.insight-list .s{font-family:var(--serif);font-size:24px;color:var(--ink);line-height:1.7}
-.insight-list .del{margin-left:auto;flex:none;font-size:20px;color:var(--muted);background:none;border:0;cursor:pointer;padding:4px 8px}
-
-
-/* 新增一則 */
-.add-card{max-width:920px;margin:52px auto 0;background:var(--paper);border:1px solid #f0dfba;border-radius:30px;
-  box-shadow:0 24px 60px rgba(19,48,110,.12);padding:44px 52px 48px}
-.add-card label{display:block;font-weight:700;color:var(--ink);font-size:21px;margin:26px 0 10px}
-.add-card label:first-child{margin-top:0}
-.add-card input[type=text],.add-card input[type=date],.add-card textarea{width:100%;font-family:var(--sans);font-size:21px;
-  color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 20px;line-height:1.7}
-.add-card textarea{min-height:220px;resize:vertical}
-.add-card input:focus,.add-card textarea:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
-.add-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
-.add-submit{margin-top:34px;font-family:var(--sans);font-size:23px;font-weight:700;color:#3d2a07;cursor:pointer;border:0;
-  border-radius:999px;padding:18px 48px;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 10px 26px rgba(232,169,63,.4)}
-.add-note{margin:20px 0 0;font-size:20px;color:var(--muted)}
-@media (max-width:860px){.add-card{padding:34px 26px 38px}.add-row{grid-template-columns:minmax(0,1fr)}}
-
-/* 學法同行 */
-.together{background:linear-gradient(180deg,var(--mist),var(--cloud))}
-.together-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center;margin-top:52px}
-.together figure{margin:0}
-.together figure img{border-radius:26px;box-shadow:0 24px 55px rgba(19,48,110,.2);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
-.together figcaption{font-size:20px;color:var(--muted);text-align:center;margin-top:16px}
-.together .txt p{margin:0 0 20px}
-.btn{display:inline-block;background:linear-gradient(180deg,#f6d98e,#e1b25e);color:#3d2a07;font-weight:700;font-size:22px;
-  padding:16px 36px;border-radius:999px;text-decoration:none;box-shadow:0 10px 26px rgba(232,169,63,.4);transition:transform .3s var(--ease)}
-.btn:hover{transform:translateY(-3px)}
-.btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--sky2);box-shadow:none;margin-left:14px}
-
-/* 隨機轉盤一抽＆即時搜尋 */
-.hero-quick{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:28px}
-.hero-quick a{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:999px;font-size:20px;font-weight:700;text-decoration:none;transition:transform .25s var(--ease),background .25s}
+.hero .sub{margin:22px 0 0;font-size:24px;color:#e8f1fd;max-width:780px}
+.hero .logo{width:min(350px,70vw);margin:32px auto 0;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin:34px 0 0;padding:0;list-style:none}
+.hero-stats li{background:rgba(255,253,248,.11);border:1px solid rgba(243,207,122,.45);border-radius:18px;padding:12px 26px;font-size:20px;color:#f6e3b8;display:flex;align-items:center;gap:6px}
+.hero-stats b{font-family:var(--serif);font-size:38px;color:#fff;margin-right:4px}
+.hero-quick{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.hero-quick a{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-size:20px;font-weight:700;text-decoration:none;transition:transform .25s var(--ease),background .25s}
 .hero-quick a.hq-main{background:linear-gradient(180deg,#f6d98e,#e1b25e);color:#3d2a07;box-shadow:0 10px 26px rgba(232,169,63,.42)}
 .hero-quick a.hq-ghost{background:rgba(255,253,248,.12);color:#f6e3b8;border:1.5px solid rgba(243,207,122,.55)}
 .hero-quick a:hover{transform:translateY(-3px)}
 
-.draw-sec{padding:64px 0 24px}
+/* 區段 */
+.section{padding:76px 0}
+.sec-kicker{font-size:20px;letter-spacing:.42em;text-indent:.42em;color:var(--gold-deep);margin:0;text-align:center;font-weight:700}
+.sec-title{font-family:var(--serif);font-weight:900;font-size:clamp(36px,5.2vw,56px);color:var(--ink);text-align:center;margin:14px 0 0;line-height:1.3}
+.sec-title em{font-style:normal;color:var(--sky)}
+.sec-lead{text-align:center;max-width:820px;margin:16px auto 0}
+
+/* 新同修空白導引卡 */
+.welcome-card{max-width:920px;margin:34px auto 0;background:linear-gradient(180deg,#fffdf8,#fff7e6);border:2px solid #e6c98e;
+  border-radius:28px;padding:40px 44px;box-shadow:0 20px 50px rgba(19,48,110,.1);text-align:center}
+.welcome-card h3{margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(28px,4vw,38px);color:var(--navy)}
+.welcome-card .wc-sub{margin:14px auto 0;max-width:720px;font-size:21px;color:var(--ink)}
+.wc-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0 30px;text-align:left}
+.wc-step{background:#fff;border:1px solid #ead8b2;border-radius:18px;padding:20px 22px;box-shadow:0 8px 20px rgba(138,104,48,.07)}
+.wc-step .num{display:inline-block;font-family:var(--serif);font-weight:900;font-size:18px;color:#7a5315;background:#fdf0cf;
+  padding:2px 12px;border-radius:999px;margin-bottom:8px}
+.wc-step h4{margin:0 0 6px;font-family:var(--serif);font-size:22px;color:var(--navy)}
+.wc-step p{margin:0;font-size:18px;color:var(--muted);line-height:1.6}
+.wc-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+
+/* 轉盤 */
+.draw-sec{padding:56px 0 20px}
 .draw-card{max-width:920px;margin:0 auto;background:linear-gradient(150deg,var(--deep) 0%,var(--navy) 58%,#1b4c9e 100%);
-  color:#fff;border:1.5px solid rgba(243,207,122,.45);border-radius:30px;padding:40px 44px 42px;
+  color:#fff;border:1.5px solid rgba(243,207,122,.45);border-radius:30px;padding:38px 44px 40px;
   box-shadow:0 24px 60px rgba(11,29,71,.22);position:relative;overflow:hidden}
 .draw-top{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
 .wheel-wrap{position:relative;width:136px;height:136px;flex:none;display:grid;place-items:center}
@@ -208,7 +133,7 @@ section[id]{scroll-margin-top:84px}
   padding:15px 34px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e);
   box-shadow:0 10px 26px rgba(232,169,63,.45);transition:transform .2s}
 .draw-btn:hover{transform:translateY(-2px)}
-.draw-btn:disabled{opacity:.7;cursor:wait;transform:none}
+.draw-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .draw-pool-note{font-size:18px;color:#cfe0fa}
 .draw-result{margin-top:28px;background:var(--paper);color:var(--ink);border:2px solid #f3cf7a;border-radius:24px;
   padding:30px 34px;box-shadow:0 18px 44px rgba(6,17,46,.28);animation:drawFade .38s var(--ease)}
@@ -229,9 +154,9 @@ section[id]{scroll-margin-top:84px}
 .draw-go:hover{background:#1b4c9e}
 .draw-again{display:inline-flex;align-items:center;gap:6px;padding:11px 24px;border-radius:999px;font-size:19px;font-weight:700;
   background:#fff;color:var(--navy);border:2px solid var(--sky2);cursor:pointer}
+.draw-full-wrap{margin-top:20px;padding-top:18px;border-top:1px dashed #dcc69b}
 
-.entry.flash-hit{box-shadow:0 0 0 4px var(--gold-hi),0 24px 60px rgba(232,169,63,.32);transition:box-shadow .4s}
-
+/* 目錄＆搜尋 */
 .search-wrap{max-width:880px;margin:34px auto 0;background:var(--paper);border:2px solid var(--line);border-radius:22px;
   padding:20px 24px;box-shadow:0 12px 30px rgba(19,48,110,.07)}
 .search-bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -247,47 +172,114 @@ section[id]{scroll-margin-top:84px}
 .search-empty button{margin-top:12px;font-family:var(--sans);font-size:19px;font-weight:700;color:#3d2a07;border:0;
   border-radius:999px;padding:10px 24px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e)}
 
-/* 典雅宣紙雙金框三句牌卡（忠於原著・無圖標・底部官方出處） */
-.card-zone{margin:0 0 32px}
+.toc{max-width:880px;margin:38px auto 0;display:grid;gap:16px}
+.toc a{display:flex;align-items:center;gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:22px;
+  padding:22px 28px;text-decoration:none;box-shadow:0 10px 30px rgba(19,48,110,.07);transition:transform .35s var(--ease),box-shadow .35s}
+.toc a:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(19,48,110,.13)}
+.toc .no{font-family:var(--serif);font-weight:900;font-size:30px;color:var(--gold-deep);flex:none}
+.toc .tt{font-family:var(--serif);font-weight:700;font-size:26px;color:var(--ink);line-height:1.45}
+.toc .dt{margin-left:auto;font-size:19px;color:var(--muted);white-space:nowrap;flex:none}
+
+/* 經文卡 */
+.entry{max-width:920px;margin:48px auto 0;background:var(--paper);border:1px solid #f0dfba;border-radius:30px;
+  box-shadow:0 24px 60px rgba(19,48,110,.12);overflow:hidden}
+.entry.flash-hit{box-shadow:0 0 0 4px var(--gold-hi),0 24px 60px rgba(232,169,63,.32);transition:box-shadow .4s}
+.entry-head{background:linear-gradient(135deg,var(--deep),var(--navy) 60%,#1b4c9e);color:#fff;padding:38px 46px 32px;position:relative}
+.entry-head-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.entry-head .no{font-size:20px;letter-spacing:.42em;color:#f6e3b8;margin:0;font-weight:700}
+.entry-head-acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.title-edit-btn{font-family:var(--sans);font-size:17px;font-weight:700;cursor:pointer;border-radius:999px;padding:7px 16px;
+  border:1.5px solid rgba(246,227,184,.55);background:rgba(255,255,255,.1);color:#f6e3b8;transition:all .2s}
+.title-edit-btn:hover{background:rgba(246,227,184,.22);border-color:#f6d98e}
+.title-edit-btn.need-fill{border:0;color:#3d2a07;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 18px rgba(232,169,63,.45)}
+.entry-del-btn{font-family:var(--sans);font-size:16px;font-weight:500;cursor:pointer;border-radius:999px;padding:7px 13px;
+  border:1px solid rgba(255,255,255,.28);background:transparent;color:#cfe0fa;transition:all .2s}
+.entry-del-btn:hover{background:rgba(220,60,60,.28);border-color:#ff9e9e;color:#fff}
+.title-editor{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.title-editor input{flex:1 1 260px;min-width:0;font-family:var(--serif);font-size:24px;font-weight:700;color:var(--ink);
+  background:#fff;border:2px solid var(--gold-hi);border-radius:14px;padding:12px 18px}
+.title-editor .te-save{font-family:var(--sans);font-size:19px;font-weight:700;color:#3d2a07;border:0;border-radius:14px;
+  padding:12px 24px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e)}
+.title-editor .te-cancel{font-family:var(--sans);font-size:19px;font-weight:700;color:#dbe7fb;background:transparent;
+  border:1.5px solid rgba(219,231,251,.5);border-radius:14px;padding:11px 20px;cursor:pointer}
+.title-editor-msg{width:100%;margin:4px 0 0;font-size:18px;color:#f6e3b8}
+.entry-head h3{font-family:var(--serif);font-weight:900;font-size:clamp(34px,5vw,50px);margin:12px 0 0;line-height:1.3}
+.entry-head .meta{margin:12px 0 0;font-size:19px;color:#cfe0fa}
+.entry-body{padding:40px 48px 44px}
+.entry-body blockquote{margin:0;font-family:var(--serif);font-size:25px;line-height:2.05;color:var(--ink)}
+.entry-body blockquote p{margin:0 0 14px}
+.entry-body blockquote p:last-child{margin-bottom:0}
+.source{margin:28px 0 0;font-size:20px;color:var(--muted)}
+.source a{color:var(--sky);font-weight:700;text-decoration:none}
+.source a:hover{text-decoration:underline}
+
+/* 點悟筆記 */
+.insight{margin:34px 0 0;padding:28px 30px;background:linear-gradient(180deg,#fff8ec,var(--mist));border:1px solid #f0dfba;border-radius:22px}
+.insight-q{font-family:var(--serif);font-weight:900;font-size:27px;color:var(--navy);margin:0;line-height:1.5}
+.insight-hint{margin:8px 0 0;font-size:19px;color:var(--muted)}
+.insight-form{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.insight-form input{font-family:var(--sans);font-size:20px;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:13px 16px;min-width:0}
+.insight-date{flex:0 1 195px}
+.insight-text{flex:1 1 280px}
+.insight-form input:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
+.insight-save{font-family:var(--sans);font-size:20px;font-weight:700;color:#3d2a07;cursor:pointer;border:0;border-radius:14px;
+  padding:13px 26px;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 8px 22px rgba(232,169,63,.38)}
+.insight-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.insight-list li{display:flex;gap:16px;align-items:baseline;background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);
+  border-radius:0 16px 16px 0;padding:14px 20px}
+.insight-list .d{font-size:19px;color:var(--gold-deep);font-weight:700;white-space:nowrap}
+.insight-list .s{font-family:var(--serif);font-size:23px;color:var(--ink);line-height:1.7}
+.insight-list .del{margin-left:auto;flex:none;font-size:18px;color:var(--muted);background:none;border:0;cursor:pointer;padding:4px 8px}
+
+/* 救回橫幅 */
+.rescue-banner{max-width:920px;margin:0 auto 32px;background:linear-gradient(180deg,#fff9ec,#fff3d6);border:2px solid var(--gold);
+  border-radius:24px;padding:26px 32px;box-shadow:0 16px 40px rgba(232,169,63,.2)}
+.rescue-banner h3{margin:0;font-family:var(--serif);font-size:26px;color:var(--navy)}
+.rescue-banner p{margin:10px 0 0;font-size:19px;color:var(--ink)}
+.rescue-actions{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.rescue-btn{font-family:var(--sans);font-size:20px;font-weight:700;color:#3d2a07;border:0;border-radius:999px;
+  padding:13px 30px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 8px 22px rgba(232,169,63,.4)}
+.rescue-btn:disabled{opacity:.6;cursor:wait}
+.add-msg-ok{color:#0f6b3d;font-weight:700}
+.add-msg-err{color:#b42318;font-weight:700}
+
+/* 新增一則 */
+.add-card{max-width:920px;margin:40px auto 0;background:var(--paper);border:1px solid #f0dfba;border-radius:30px;
+  box-shadow:0 24px 60px rgba(19,48,110,.12);padding:42px 48px 46px}
+.add-card label{display:block;font-weight:700;color:var(--ink);font-size:21px;margin:24px 0 10px}
+.add-card label:first-child{margin-top:0}
+.add-card input[type=text],.add-card input[type=date],.add-card textarea{width:100%;font-family:var(--sans);font-size:21px;
+  color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:15px 18px;line-height:1.7}
+.add-card textarea{min-height:210px;resize:vertical}
+.add-card input:focus,.add-card textarea:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
+.add-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.add-submit{margin-top:30px;font-family:var(--sans);font-size:22px;font-weight:700;color:#3d2a07;cursor:pointer;border:0;
+  border-radius:999px;padding:17px 44px;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 10px 26px rgba(232,169,63,.4)}
+.add-submit:disabled{opacity:.65;cursor:wait}
+.add-note{margin:18px 0 0;font-size:19px;color:var(--muted)}
+
+/* 三句典雅牌卡區 */
+.card-zone{margin:0 0 30px}
 .card-cta-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
   background:linear-gradient(180deg,#fdf9ef,#f7eedb);border:1.5px dashed #d6b984;border-radius:18px;padding:16px 22px}
 .card-cta-txt{margin:0;font-size:19px;color:#5c4522}
 .card-cta-btn{font-family:var(--sans);font-size:18px;font-weight:700;color:#3d2a07;border:0;border-radius:999px;
   padding:10px 22px;cursor:pointer;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 16px rgba(214,167,78,.32)}
-.card-cta-btn:hover{filter:brightness(1.03)}
-
-.dafa-card{position:relative;border-radius:22px;padding:16px;
-  background:radial-gradient(85% 65% at 50% 18%,#fffef9 0%,#faf3e3 58%,#f3e7ce 100%);
-  border:1.5px solid #dfc89c;box-shadow:0 18px 46px rgba(107,79,34,.14);color:#2f2114}
-.dafa-card-inner{position:relative;border:1px solid #d5b880;border-radius:14px;padding:34px 28px 28px}
-.dafa-card-inner::before,.dafa-card-inner::after{content:"";position:absolute;width:22px;height:22px;border-color:#c9a462;border-style:solid;pointer-events:none}
-.dafa-card-inner::before{top:8px;left:8px;border-width:2px 0 0 2px;border-top-left-radius:4px}
-.dafa-card-inner::after{bottom:8px;right:8px;border-width:0 2px 2px 0;border-bottom-right-radius:4px}
-.dc-ord{text-align:center;margin:0;font-family:var(--serif);font-size:17px;letter-spacing:.42em;text-indent:.42em;color:#9a7338;font-weight:700}
-.dc-title{text-align:center;margin:10px 0 0;font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.6vw,46px);
-  letter-spacing:.14em;text-indent:.14em;color:#2f2114;line-height:1.3}
-.dc-divider{width:min(280px,62%);height:1px;margin:18px auto 26px;
-  background:linear-gradient(90deg,transparent,#cfb178 22%,#cfb178 78%,transparent)}
-.dc-grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
-.dc-grid.cols-1{grid-template-columns:minmax(0,1fr);max-width:540px;margin-inline:auto}
-.dc-grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:720px;margin-inline:auto}
-.dc-grid.stacked{grid-template-columns:minmax(0,1fr)}
-.dc-mini{position:relative;background:linear-gradient(180deg,#fffefb,#fcf7eb);border:1.5px solid #decba2;
-  border-radius:18px;padding:30px 20px 24px;display:flex;align-items:center;justify-content:center;text-align:center;
-  min-height:142px;box-shadow:0 8px 22px rgba(138,104,48,.10);overflow:hidden}
-.dc-mini::before{content:"";position:absolute;top:0;left:0;right:0;height:12px;
-  background:linear-gradient(180deg,#ecdab3,#f7edd5);border-bottom:1px solid #e6d4ad}
-.dc-mini p{margin:0;font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.8;color:#332416}
-.dc-grid.stacked .dc-mini{min-height:auto;padding:24px 26px 20px;text-align:left;justify-content:flex-start}
-.dc-footer{margin:24px auto 0;max-width:92%;width:fit-content;padding:10px 26px;border-radius:999px;
-  background:rgba(255,253,247,.82);border:1px solid #d6bc89;text-align:center;font-family:var(--serif);font-size:17px;color:#6b522c}
-.dc-footer a{color:#7c5820;font-weight:700;text-decoration:none}
-.dc-footer a:hover{text-decoration:underline}
-
 .dafa-card-stage{display:flex;justify-content:center}
 .dafa-card-img{width:min(440px,100%);height:auto;border-radius:18px;box-shadow:0 20px 50px rgba(107,79,34,.22);border:1px solid #e4cfa5;display:block}
-.picker-ref{background:#fffaf0;border:1.5px solid #e2cca0;border-radius:16px;padding:18px 22px;margin:12px 0 18px;max-height:280px;overflow-y:auto}
-.picker-ref-lbl{margin:0 0 8px;font-size:16px;font-weight:700;color:#8a652d;letter-spacing:.06em}
+.card-tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;justify-content:center}
+.card-tool-btn{font-family:var(--sans);font-size:17px;font-weight:700;border-radius:999px;padding:9px 20px;cursor:pointer;
+  border:1.5px solid #d6bc89;background:#fffdf7;color:#5a411d;transition:background .2s}
+.card-tool-btn:hover{background:#fbf2dd}
+.card-tool-btn.primary{border:0;color:#3d2a07;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 16px rgba(214,167,78,.32)}
+.picker-box{margin-top:16px;background:#fffdf8;border:2px solid #dfc590;border-radius:20px;padding:24px;
+  box-shadow:0 14px 36px rgba(107,79,34,.12)}
+.picker-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.picker-head h4{margin:0;font-family:var(--serif);font-size:22px;color:var(--navy)}
+.picker-count{font-size:18px;font-weight:700;color:var(--gold-deep)}
+.picker-hint{margin:8px 0 14px;font-size:18px;color:var(--muted)}
+.picker-ref{background:#fffaf0;border:1.5px solid #e2cca0;border-radius:16px;padding:16px 20px;margin:12px 0 18px;max-height:260px;overflow-y:auto}
+.picker-ref-lbl{margin:0 0 8px;font-size:16px;font-weight:700;color:#8a652d}
 .picker-ref-txt{font-family:var(--serif);font-size:20px;line-height:1.9;color:var(--ink);user-select:text;-webkit-user-select:text}
 .picker-ref-txt p{margin:0 0 10px}
 .picker-ref-txt p:last-child{margin-bottom:0}
@@ -296,41 +288,72 @@ section[id]{scroll-margin-top:84px}
 .picker-field input{width:100%;font-family:var(--serif);font-size:20px;color:var(--ink);background:#fff;
   border:2px solid var(--line);border-radius:14px;padding:12px 16px;line-height:1.5}
 .picker-field input:focus{outline:3px solid var(--gold-hi);border-color:var(--gold)}
-
-.card-tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;justify-content:center}
-.card-tool-btn{font-family:var(--sans);font-size:17px;font-weight:700;border-radius:999px;padding:9px 20px;cursor:pointer;
-  border:1.5px solid #d6bc89;background:#fffdf7;color:#5a411d;transition:background .2s}
-.card-tool-btn:hover{background:#fbf2dd}
-.card-tool-btn.primary{border:0;color:#3d2a07;background:linear-gradient(180deg,#f6d98e,#e1b25e);box-shadow:0 6px 16px rgba(214,167,78,.32)}
-
-/* 挑選三句面板 */
-.picker-box{margin-top:16px;background:#fffdf8;border:2px solid #dfc590;border-radius:20px;padding:24px 24px 26px;
-  box-shadow:0 14px 36px rgba(107,79,34,.12)}
-.picker-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.picker-head h4{margin:0;font-family:var(--serif);font-size:23px;color:var(--navy)}
-.picker-count{font-size:18px;font-weight:700;color:var(--gold-deep)}
-.picker-hint{margin:8px 0 16px;font-size:18px;color:var(--muted)}
-.picker-chips{display:grid;gap:10px;max-height:360px;overflow-y:auto;padding-right:4px}
-.picker-chip{display:flex;align-items:flex-start;gap:12px;text-align:left;width:100%;font-family:var(--serif);font-size:19px;
-  line-height:1.65;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer;transition:all .18s}
-.picker-chip:hover{border-color:#d6b77b;background:#fffcf4}
-.picker-chip.on{border-color:#c99b45;background:linear-gradient(180deg,#fff9ea,#fdf1d2);box-shadow:0 4px 12px rgba(214,167,78,.22)}
-.picker-badge{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid #cbd7e6;display:grid;place-items:center;
-  font-family:var(--sans);font-size:15px;font-weight:700;color:var(--muted);margin-top:2px}
-.picker-chip.on .picker-badge{background:linear-gradient(180deg,#f6d98e,#d89d3e);border-color:#c99232;color:#3d2a07}
-.picker-custom-toggle{margin-top:14px;font-size:17px;color:var(--sky);background:none;border:0;cursor:pointer;padding:0;font-weight:700}
-.picker-custom{margin-top:12px;display:grid;gap:10px}
-.picker-custom input{width:100%;font-family:var(--serif);font-size:18px;color:var(--ink);background:#fff;
-  border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
-.picker-preview{margin-top:20px}
+.picker-preview{margin-top:18px}
 .picker-preview-lbl{margin:0 0 10px;font-size:17px;font-weight:700;color:#8a652d}
-.picker-actions{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.picker-actions{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .picker-msg{margin:10px 0 0;font-size:18px}
 
-/* 轉盤展開全文區 */
-.draw-full-wrap{margin-top:20px;padding-top:18px;border-top:1px dashed #dcc69b}
+/* 個人雲端鑰匙區塊（沿用比學比修風格） */
+.ck-section{background:linear-gradient(180deg,var(--cloud),var(--mist))}
+.ck-box{max-width:920px;margin:38px auto 0;background:#fff;border:2px solid #e7d4a8;border-radius:28px;
+  padding:34px 38px;box-shadow:0 20px 52px rgba(19,48,110,.1)}
+.ck-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.ck-head h3{margin:0;font-family:var(--serif);font-weight:900;font-size:30px;color:var(--deep);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ck-head h3 small{font-family:var(--sans);font-size:16px;font-weight:700;color:#8a5d10;background:#fff5da;border:1px solid #eccf86;padding:3px 12px;border-radius:999px}
+.ck-pill{display:inline-flex;align-items:center;gap:6px;font-size:17px;font-weight:700;padding:6px 14px;border-radius:999px;background:var(--mist);color:var(--deep);border:1px solid var(--line)}
+.ck-pill.is-ok{background:#edf9f0;color:#1b6b3a;border-color:#a8dfbb}
+.ck-pill.is-wait{background:#fff8e6;color:#8a5d10;border-color:#efd28b}
+.ck-pill.is-off{background:#fff3f0;color:#9b3722;border-color:#efc2b6}
+.ck-lead{font-size:19px;color:var(--text);margin:0 0 20px;line-height:1.7}
+.ck-qr-wrap{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.ck-qr-wrap canvas{width:220px;height:220px;flex:none;background:#fff;border:2px solid #e6d5ad;border-radius:18px;padding:10px;box-shadow:0 8px 22px rgba(11,29,71,.08)}
+.ck-qr-side{flex:1 1 300px;min-width:0}
+.ck-qr-note{font-size:19px;color:var(--ink);margin:0 0 16px;line-height:1.68}
+.ck-acts{display:flex;gap:10px;flex-wrap:wrap}
+.ck-btn{font-family:var(--sans);font-size:18px;font-weight:700;border-radius:999px;padding:11px 22px;cursor:pointer;border:0;transition:transform .2s,filter .2s}
+.ck-btn:hover{transform:translateY(-2px)}
+.ck-btn.gold{background:linear-gradient(180deg,#f6d98e,#e1b25e);color:#3d2a07;box-shadow:0 6px 18px rgba(232,169,63,.35)}
+.ck-btn.navy{background:var(--navy);color:#fff}
+.ck-btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.ck-btn.danger{background:#fff;color:#a12c2c;border:1.5px solid #e4b4b4}
+.ck-key-line{font-size:18px;color:var(--muted);margin:14px 0 6px;line-height:1.6}
+.ck-key-line code{display:inline-block;max-width:100%;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:16px;color:var(--deep);background:var(--mist);padding:3px 10px;border-radius:8px;border:1px solid var(--line)}
+.ck-warn{font-size:17px;color:#8a6220;margin:8px 0 0;line-height:1.6}
+.ck-share-row{margin-top:18px;padding:16px 20px;background:#f4f9ff;border:1.5px solid #cfe1f7;border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.ck-share-row p{margin:0;font-size:18px;color:var(--ink);flex:1 1 280px}
+.ck-bind{margin-top:24px;padding-top:22px;border-top:1px dashed var(--line)}
+.ck-bind label{display:block;font-size:19px;font-weight:700;color:var(--deep);margin:0 0 10px}
+.ck-bind textarea{width:100%;font-family:var(--sans);font-size:19px;line-height:1.5;padding:12px 16px;border:2px solid var(--line);border-radius:14px;background:var(--mist);color:var(--ink);word-break:break-all;resize:vertical}
+.ck-bind-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px}
+.ck-msg{font-size:18px;color:var(--gold-deep);font-weight:700}
+.ck-adv{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.ck-adv summary{cursor:pointer;font-size:18px;font-weight:700;color:var(--muted);list-style:none;display:inline-flex;align-items:center;gap:6px}
+.ck-adv summary::-webkit-details-marker{display:none}
+.ck-adv summary::before{content:"▸";color:var(--gold-deep);transition:transform .2s}
+.ck-adv[open] summary::before{transform:rotate(90deg)}
+.ck-adv-in{margin-top:14px}
+.ck-adv-in p{margin:0 0 12px;font-size:18px;color:var(--muted)}
 
-/* 手機長按存圖預覽彈窗（備援） */
+/* 浮動提示 Toast */
+.ck-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,24px);z-index:130;width:min(540px,calc(100vw - 32px));
+  background:linear-gradient(135deg,#0b1d47,#17356e);color:#fff8e6;border:1.5px solid #f3cf7a;border-radius:18px;
+  padding:14px 20px;font-size:18px;font-weight:700;line-height:1.5;box-shadow:0 16px 40px rgba(6,17,46,.38);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;cursor:pointer;text-align:center}
+.ck-toast.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+
+/* 學法同行 */
+.together{background:linear-gradient(180deg,var(--mist),var(--cloud))}
+.together-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center;margin-top:46px}
+.together figure{margin:0}
+.together figure img{border-radius:26px;box-shadow:0 24px 55px rgba(19,48,110,.2);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
+.together figcaption{font-size:20px;color:var(--muted);text-align:center;margin-top:16px}
+.together .txt p{margin:0 0 20px}
+.btn{display:inline-block;background:linear-gradient(180deg,#f6d98e,#e1b25e);color:#3d2a07;font-weight:700;font-size:21px;
+  padding:15px 34px;border-radius:999px;text-decoration:none;box-shadow:0 10px 26px rgba(232,169,63,.4);transition:transform .3s var(--ease);border:0;cursor:pointer}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--sky2);box-shadow:none;margin-left:12px}
+
+/* 手機長按存圖彈窗 */
 .png-modal{position:fixed;inset:0;z-index:120;background:rgba(6,17,46,.76);display:grid;place-items:center;padding:20px}
 .png-modal[hidden]{display:none}
 .png-modal-box{background:#fffdf8;border-radius:22px;padding:20px;max-width:min(460px,94vw);max-height:90vh;overflow:auto;text-align:center}
@@ -338,39 +361,43 @@ section[id]{scroll-margin-top:84px}
 .png-modal-box p{margin:12px 0 14px;font-size:17px;color:var(--ink)}
 
 /* 頁尾 */
-footer{background:linear-gradient(180deg,var(--deep),var(--night));color:#dbe7fb;text-align:center;padding:56px 24px 48px}
-footer .logo{width:min(320px,70vw);margin:0 auto 26px}
+footer{background:linear-gradient(180deg,var(--deep),var(--night));color:#dbe7fb;text-align:center;padding:52px 24px 44px}
 footer p{margin:8px 0;font-size:20px}
 footer a{color:#f6e3b8;text-decoration:none}
 footer a:hover{text-decoration:underline}
 
 @media (max-width:860px){
   .menu{display:none}
+  .mob-key-btn{display:inline-flex;align-items:center;gap:5px}
   .brand{font-size:25px;letter-spacing:.08em}
   .together-grid{grid-template-columns:minmax(0,1fr)}
-  .entry-body{padding:34px 26px 38px}
-  .entry-head{padding:32px 26px 28px}
+  .wc-steps{grid-template-columns:minmax(0,1fr)}
+  .add-card{padding:32px 24px 36px}
+  .add-row{grid-template-columns:minmax(0,1fr)}
+  .entry-body{padding:30px 24px 34px}
+  .entry-head{padding:30px 24px 26px}
   .toc a{flex-wrap:wrap;gap:10px 18px}
   .toc .dt{margin-left:0}
-  .btn.ghost{margin-left:0;margin-top:14px}
-}
-@media (max-width:680px){
-  .dc-grid{grid-template-columns:minmax(0,1fr)}
-  .dc-mini{min-height:auto;padding:24px 18px 20px}
-  .dafa-card-inner{padding:26px 16px 22px}
-  .dc-footer{border-radius:16px;padding:10px 18px;font-size:16px}
+  .btn.ghost{margin-left:0;margin-top:12px}
+  .ck-box{padding:26px 22px}
 }
 @media (max-width:560px){
-  body{word-break:normal;overflow-wrap:anywhere}
-  .hero h1{font-size:clamp(36px,9.5vw,52px)}
+  body{word-break:normal;overflow-wrap:anywhere;font-size:19px}
+  .wrap{width:min(1240px,100% - 32px)}
+  .hero h1{font-size:clamp(38px,10vw,54px)}
+  .hero .sub{font-size:20px}
+  .hero-quick a{width:100%;justify-content:center}
+  .welcome-card{padding:28px 20px}
   .insight-text,.title-editor input{flex:1 1 100%}
-  .rescue-banner{padding:22px 20px}
-  .draw-card{padding:28px 20px 30px}
+  .rescue-banner{padding:22px 18px}
+  .draw-card{padding:26px 18px 28px}
   .draw-top{justify-content:center;text-align:center}
   .draw-actions{justify-content:center}
-  .draw-result{padding:22px 18px}
+  .draw-result{padding:22px 16px}
   .draw-res-dt{margin-left:0}
-  .search-wrap{padding:16px 16px}
+  .search-wrap{padding:16px}
+  .ck-qr-wrap{justify-content:center}
+  .ck-acts .ck-btn{flex:1 1 100%}
 }
 </style>
 </head>
@@ -378,11 +405,13 @@ footer a:hover{text-decoration:underline}
 
 <header class="site-head" id="siteHead">
   <div class="wrap">
-    <a class="brand" id="brandTop" href="#"><i></i>大樹學法啟示錄</a>
+    <a class="brand" id="brandTop" href="#"><i></i>學法啟示錄</a>
+    <a class="mob-key-btn" href="#cloudKeySec">🔑 雲端鑰匙</a>
     <ul class="menu">
       <li><a href="#draw">🎲 隨機一抽</a></li>
       <li><a href="#toc">目錄搜尋</a></li>
       <li><a href="#add">新增一則</a></li>
+      <li><a href="#cloudKeySec">🔑 雲端鑰匙</a></li>
       <li><a class="cta" href="https://event.bymyway.com/curated/falun-dafa-books/">比學比修</a></li>
     </ul>
   </div>
@@ -395,17 +424,18 @@ footer a:hover{text-decoration:underline}
     <div class="ring r2" aria-hidden="true"></div>
     <canvas class="fx" id="heroFx" aria-hidden="true"></canvas>
     <div class="wrap hero-in">
-      <p class="kicker">法輪大法經書・學法筆記</p>
-      <h1>大樹學法啟示錄</h1>
-      <p class="sub">學到哪一段，就記下哪一段。<br>這是大樹教練一路學法、一路記下的啟示。</p>
+      <p class="kicker">法輪大法經書・個人學法筆記</p>
+      <h1>學法啟示錄</h1>
+      <p class="sub">學到哪一段，就記下哪一段。<br>每一位同修都擁有自己獨立私密的學法空間。</p>
       <img class="logo" src="images/falundafa-logo.webp" alt="法輪大法 真善忍" width="370" height="150">
       <ul class="hero-stats">
-        <li><b>16</b>則啟示</li>
-        <li>持續更新中</li>
+        <li><b id="heroCount">0</b>則個人啟示</li>
+        <li id="heroSyncBadge">☁️ 個人私密空間</li>
       </ul>
       <div class="hero-quick" data-no-nw>
-        <a class="hq-main" href="#draw">🎲 隨機抽一則今日啟示</a>
-        <a class="hq-ghost" href="#searchWrap">🔍 關鍵字搜尋</a>
+        <a class="hq-main" href="#add">✍️ 新增一則經文</a>
+        <a class="hq-ghost" href="#draw">🎲 隨機抽一則</a>
+        <a class="hq-ghost" href="#cloudKeySec">🔑 跨裝置同步鑰匙</a>
       </div>
     </div>
   </section>
@@ -414,7 +444,7 @@ footer a:hover{text-decoration:underline}
     <div class="wrap">
       <div id="rescueTop"></div>
       <div id="insightSyncTop"></div>
-      <div class="draw-card">
+      <div class="draw-card" id="drawCard" hidden>
         <div class="draw-top">
           <div class="wheel-wrap" aria-hidden="true">
             <div class="wheel-ptr"></div>
@@ -424,7 +454,7 @@ footer a:hover{text-decoration:underline}
           <div class="draw-info">
             <p class="draw-kicker">今日學法提醒・隨機轉盤</p>
             <h2 class="draw-title">轉一下，抽一則提醒自己</h2>
-            <p class="draw-desc">則數越來越多時不用一則一則翻——按一下轉盤，隨機抽一則您親手記下的啟示；每輪全數洗牌不連抽重複，日後新增的條目也會自動加入。</p>
+            <p class="draw-desc">則數越來越多時不用一則一則翻——按一下轉盤，隨機抽一則您親手記下的啟示；每輪全數洗牌不連抽重複。</p>
           </div>
         </div>
         <div class="draw-slot" id="drawSlot" aria-live="polite">
@@ -433,567 +463,72 @@ footer a:hover{text-decoration:underline}
         </div>
         <div class="draw-actions">
           <button type="button" class="draw-btn" id="drawBtn">🎲 轉一下・隨機抽一則</button>
-          <span class="draw-pool-note" id="drawPoolNote">目前共 11 則納入轉盤</span>
+          <span class="draw-pool-note" id="drawPoolNote">目前共 0 則納入轉盤</span>
         </div>
         <div class="draw-result" id="drawResult" hidden></div>
+      </div>
+
+      <div class="welcome-card" id="welcomeCard" hidden>
+        <h3>📖 歡迎來到您的專屬《學法啟示錄》</h3>
+        <p class="wc-sub">這裡是您自己獨立的私密空間，別人看不到、也不會互相改到。免註冊、免留個資，立刻就能開始記錄您一路學法的所學與所悟。</p>
+        <div class="wc-steps">
+          <div class="wc-step">
+            <span class="num">第一步</span>
+            <h4>貼上觸動您的經文</h4>
+            <p>把今天學法最點醒您的一段貼進下方，系統自動核對法輪大法官方出處。</p>
+          </div>
+          <div class="wc-step">
+            <span class="num">第二步</span>
+            <h4>親筆寫標題與點悟</h4>
+            <p>自己定題、記下最觸動的那一句話，還能把 3 句精華做成典雅牌卡下載。</p>
+          </div>
+          <div class="wc-step">
+            <span class="num">第三步</span>
+            <h4>掃 QR 跨手機同步</h4>
+            <p>手機掃一次您的「個人雲端鑰匙」QR Code，手機與電腦就永久自動同步。</p>
+          </div>
+        </div>
+        <div class="wc-btns">
+          <a class="btn" href="#add" id="welcomeStartBtn">✍️ 貼上我的第一則經文</a>
+          <a class="btn ghost" href="#cloudKeySec">🔑 已有鑰匙？點此綁定載入</a>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section" id="toc">
     <div class="wrap">
-      <p class="sec-kicker">啟示錄目錄與搜尋</p>
-      <h2 class="sec-title">快速搜尋，或<em>一則一則讀</em></h2>
-      <p class="sec-lead">輸入任何關鍵字就能從標題、經文、出處與您的點悟中即時篩選；清空即可瀏覽全部目錄。</p>
-      <div class="search-wrap" id="searchWrap" data-no-nw>
-        <div class="search-bar">
-          <input type="search" class="search-input" id="searchInput" placeholder="🔍 搜尋標題、經文關鍵字、出處或點悟筆記（例如：正念、考驗、慈悲）…" aria-label="搜尋大樹學法啟示錄">
-          <button type="button" class="search-clear" id="searchClear">清除</button>
+      <div id="tocHeaderWrap" hidden>
+        <p class="sec-kicker">啟示錄目錄與搜尋</p>
+        <h2 class="sec-title">快速搜尋，或<em>一則一則讀</em></h2>
+        <p class="sec-lead">輸入任何關鍵字就能從標題、經文、出處與您的點悟中即時篩選；清空即可瀏覽全部目錄。</p>
+        <div class="search-wrap" id="searchWrap" data-no-nw>
+          <div class="search-bar">
+            <input type="search" class="search-input" id="searchInput" placeholder="🔍 搜尋標題、經文關鍵字、出處或點悟筆記（例如：正念、考驗、慈悲）…" aria-label="搜尋學法啟示錄">
+            <button type="button" class="search-clear" id="searchClear">清除</button>
+          </div>
+          <p class="search-meta" id="searchMeta">顯示全部啟示錄</p>
         </div>
-        <p class="search-meta" id="searchMeta">顯示全部啟示錄</p>
+        <div class="search-empty" id="searchEmpty" data-no-nw>
+          <p style="margin:0">找不到符合「<strong id="searchEmptyKey"></strong>」的啟示錄。</p>
+          <button type="button" id="searchResetBtn">顯示全部啟示錄</button>
+        </div>
+        <nav class="toc" id="tocList" aria-label="啟示錄目錄"></nav>
       </div>
-      <div class="search-empty" id="searchEmpty" data-no-nw>
-        <p style="margin:0">找不到符合「<strong id="searchEmptyKey"></strong>」的啟示錄。</p>
-        <button type="button" id="searchResetBtn">顯示全部啟示錄</button>
-      </div>
-      <nav class="toc" aria-label="啟示錄目錄">
-        <a href="#entry-001">
-          <span class="no">第一則</span>
-          <span class="tt">正念闖關</span>
-          <span class="dt">2026 年 12 月 24 日</span>
-        </a>
-        <a href="#entry-002">
-          <span class="no">第二則</span>
-          <span class="tt">都是好事</span>
-          <span class="dt">2026 年 12 月 24 日</span>
-        </a>
-        <a href="#entry-003">
-          <span class="no">第三則</span>
-          <span class="tt">這就是正悟</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-004">
-          <span class="no">第四則</span>
-          <span class="tt">最後一步你還在被考驗</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-005">
-          <span class="no">第五則</span>
-          <span class="tt">我們講隨其自然</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-006">
-          <span class="no">第六則</span>
-          <span class="tt">發正念</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-007">
-          <span class="no">第七則</span>
-          <span class="tt">心不動</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-008">
-          <span class="no">第八則</span>
-          <span class="tt">正念正行</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-009">
-          <span class="no">第九則</span>
-          <span class="tt">去找事情做</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-010">
-          <span class="no">第十則</span>
-          <span class="tt">你帶有救度眾生的巨大使命</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-011">
-          <span class="no">第十一則</span>
-          <span class="tt">大家在迷中修煉</span>
-          <span class="dt">2026 年 12 月 25 日</span>
-        </a>
-        <a href="#entry-012">
-          <span class="no">第十二則</span>
-          <span class="tt">我也要爭取被選擇</span>
-          <span class="dt">2026 年 12 月 26 日</span>
-        </a>
-        <a href="#entry-013">
-          <span class="no">第十三則</span>
-          <span class="tt">（待教練填寫標題）</span>
-          <span class="dt">2026 年 12 月 26 日</span>
-        </a>
-        <a href="#entry-014">
-          <span class="no">第十四則</span>
-          <span class="tt">（待教練填寫標題）</span>
-          <span class="dt">2026 年 12 月 26 日</span>
-        </a>
-        <a href="#entry-015">
-          <span class="no">第十五則</span>
-          <span class="tt">（待教練填寫標題）</span>
-          <span class="dt">2026 年 12 月 26 日</span>
-        </a>
-        <a href="#entry-016">
-          <span class="no">第十六則</span>
-          <span class="tt">（待教練填寫標題）</span>
-          <span class="dt">2026 年 12 月 26 日</span>
-        </a>
-      </nav>
+      <div id="entriesContainer"></div>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <article class="entry" id="entry-001">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第一則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-001">✏️ 改標題</button>
-          </div>
-          <h3>正念闖關</h3>
-          <p class="meta">2026 年 12 月 24 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>正法是絕對嚴肅的，開始修煉時應該做的師父都已經給你們做了，現在就得靠你正念闖關了。你正念足了師父就能幫你。你正念不足、達不到標準，師父一動就牽扯那麼大的事情。所以一旦大法弟子你修煉的路安排好了，基本上是誰也不能輕易動的，無論是好的壞的都對你無能為力。誰想給你點特殊好處都加不進來，誰想給你點特殊的不是屬於你修煉過程中原有的東西，誰想額外的迫害你，都做不到。除非你自己做不好帶來的。懂我說的了嗎？</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm">《洛杉磯市法會講法》</a>（二零零六年二月二十五日）</p>
-          <div class="insight" data-insight="entry-001">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-002">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第二則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-002">✏️ 改標題</button>
-          </div>
-          <h3>都是好事</h3>
-          <p class="meta">2026 年 12 月 24 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>你身體這個反應、那個反應，如果你是個煉功人都是好事。你也知道是旋轉著的，法輪在轉，非要我再給你講出來，各種感覺你就不要提了，成千上萬的感覺太多了。你都來問我，你自己就不悟了，其實都是好事，不然以後你問誰？</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/fajie_6.htm">《轉法輪法解》〈廣州講法答疑〉</a></p>
-          <div class="insight" data-insight="entry-002">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-003">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第三則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-003">✏️ 改標題</button>
-          </div>
-          <h3>這就是正悟</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>不管怎麼樣吧，作為修煉的人一定要用修煉人的方式、用修煉人的思想思考問題，絕對不能用常人的思想去想問題。你碰到的任何問題都不是簡簡單單的，都不是偶然的，都不是常人中的問題，一定與修煉有關係，與你提高有關係。因為你是個修煉的人，你的生命的路是改變過的，你的修煉之路是從新安排的，所以這條路上就沒有偶然的事。可是表現出來卻一定是偶然狀態，因為在這迷中、在和常人一樣的狀態下，才能夠表現出來你是不是在修、你修的好不好、你能不能走過這一關又一關。這就是修煉，這就是正悟！</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm">《洛杉磯市法會講法》</a>（二零零六年二月二十五日）</p>
-          <div class="insight" data-insight="entry-003">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-004">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第四則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-004">✏️ 改標題</button>
-          </div>
-          <h3>最後一步你還在被考驗</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>大法弟子直到你走到圓滿的最後一步你還在被考驗著行和不行，一直到你只差那麼一步就完事的時候可能對你都是很關鍵、很關鍵的考驗，因為每一步對你們的修煉、對你們的考驗都越來越關鍵，尤其到了最後階段。你們知道舊宇宙的那些亂神，只要它們還在，它們就要左右到最後。你不行了它一定要想辦法把你弄下去。它知道，李洪志不會捨下你，那麼它們會採取各種方式讓你掉下去。人的一念差了，就會使自己發生動搖。所以越到最後對你們的考驗也越嚴峻、越關鍵。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm">《洛杉磯市法會講法》</a>（二零零六年二月二十五日）</p>
-          <div class="insight" data-insight="entry-004">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-005">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第五則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-005">✏️ 改標題</button>
-          </div>
-          <h3>我們講隨其自然</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>那麼我們修煉人就更不應該這樣去做了，我們修煉人講隨其自然，是你的東西不丟，不是你的東西你也爭不來。當然也不是絕對的。要都是那麼絕對，也就不存在人做壞事的問題了，也就是說它也可能存在著一些不穩定因素。但是我們作為煉功人，按理是由老師的法身在管的，別人想拿你的東西可拿不動。所以我們講隨其自然，有的時候你看那東西是你的，人家還告訴你，說這東西是你的，其實它不是你的。你可能就認為是你的了，到最後它不是你的，從中看你對這事能不能放下，放不下就是執著心，就得用這辦法給你去這利益之心，就是這個問題。因為常人悟不到這個理，在利益面前都要去爭，去鬥的。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/zfl_7.htm">《轉法輪》〈第七講・妒嫉心〉</a></p>
-          <div class="insight" data-insight="entry-005">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-006">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第六則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-006">✏️ 改標題</button>
-          </div>
-          <h3>發正念</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>宇宙在正法中，不干擾我證實法的，我也都可以給你們一個合理的安排，成為未來的生命；想善解的就離開我，到我的周圍的環境中去等著；如果你真的無能力離開我的，也不要發揮任何作用干擾我，將來我能夠圓滿，我會善解你們；那些個完全不好的，還在干擾我的，按照標準不能留下的只能清除，我不清除你宇宙的法也不能留你。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/ny2004.htm" target="_blank" rel="noopener">二零零四年紐約國際法會講法</a></p>
-          <div class="insight" data-insight="entry-006">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-007">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第七則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-007">✏️ 改標題</button>
-          </div>
-          <h3>心不動</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>弟子：請問師父，學員之間的層次差別有加大的趨勢，有的學員在病業干擾中反復，長期突破不了。我們如何更好的整體提高？</p>
-            <p>師：這個問題呢過去我已經講過多次了，很多學員其實也都明白。學員出現病業嚴重，它無非是為了兩個目地。一個是讓他出現這個狀態，看周圍的人怎麼看。看你的心怎麼動，看你動不動心，不就這問題嗎？大家都在動心，哎呀，他修那麼好，他怎麼就這樣啦？執著都起來了，人心都上來了。有人在想：他都這樣，我能不能行啊？各種各樣的人心都返出來了。那舊勢力就說：我這件事幹對了吧？我讓他病業這麼嚴重的目地就是為了檢驗他們是正念還是人心，我們幹對了吧？你看你的弟子這些人心都返出來了吧？有這麼多的人心返出來，得針對這些人心去弄。從而加大那個學員的病業，看你們還修不修了。</p>
-            <p>出現甚麼問題大家都心不動，每個學員除了作為大法弟子我能幫你我就幫，沒有甚麼可浮動的；我幫不了你也要正念對待這個問題，該做甚麼做甚麼，不用人心去執著，不在思想中加深這些問題，關係都擺的很正，沒把它看的很重，非常平靜。舊勢力覺的太沒意思了，這些人不動心啊。這些人都不動心，這有啥意思哎？不管了。他病業一下又好了。這是一種情況。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/san2005.htm" target="_blank" rel="noopener">二零零五年舊金山法會講法</a></p>
-          <div class="insight" data-insight="entry-007">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-008">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第八則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-008">✏️ 改標題</button>
-          </div>
-          <h3>正念正行</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>弟子：有些學員全身心的為大法做事，有些遇到了生命危險，這可能是他們忽略了個人修煉，有些關沒過好。但正因為他們還是修煉的人，不可能關關都過好，為甚麼大法不能保護他們？</p>
-            <p>師：你好像在指問大法為甚麼不保護他們。每個人的情況都是很複雜的，不是說每個關你都要同樣的有那麼一點點正念就能過去。有的就得用相當大的正念過去，有的得用放下生命的執著才能過的去。甚麼是修煉？是要走向神的！師父甚麼都替你承擔了，遇到甚麼危險大法都保護著，你頭上有個保護傘哪？甚麼難都沒有，這修煉多舒服啊，那誰不會修啊？其實情況很複雜。有的學員史前與舊勢力有過協定，他就是要在這時候走怎麼辦？有的學員根本執著一直沒去，這就是根本上是不是大法弟子的問題。常人也能做大法弟子做的事，但卻不能當作大法弟子帶。有的學員被舊勢力鑽了空子，對執著又不願放棄，可是在過關中又很可能是生死大關怎麼辦？有的學員年壽到了而又不精進，還有極少數必須先走一步才行的，等等。千萬別用人心看待修煉哪！</p>
-            <p>我剛才還在講呢，修煉的人和常人的理是反的，人認為舒服那是好事，大法弟子認為人舒服對提高是壞事，不舒服對提高來講是好事。（鼓掌）這根本觀念你轉變過來沒有？碰到點魔難、碰點甚麼你都過不了，最後積攢到很大的時候就是一大關，那一大關你不放下生命你都過不去，那怎麼辦？甚至於關大的你放下生命都平衡不了，舊勢力不放你過去，而你正念又不足，你說怎麼辦？你叫師父怎麼辦？師父無條件的保護你，你卻不精進，甚至像是個常人一樣！你說我是大法弟子，可是你的思想與行為就是個常人。我今天度的是大法弟子，不能夠無故的去保護一個常人。常人的生老病死是天理，不能無故干預。你們知道今天師父在幹甚麼嗎？我在正宇宙的法，我怎麼正的？我用甚麼正的？我能用不對的做法來正宇宙的法嗎？無條件的保護一個不合格的修煉人就是對你負責？那是正宇宙的法嗎？大法弟子為甚麼要修煉、為甚麼要過關、為甚麼要正念強、為甚麼要吃苦？只有這樣才能算是修煉。其實修煉就是來吃苦來了，不是為了得到在人世間的保護來的。學大法有保護，修大法也要吃苦啊。有的學員說了碰到危險師父會保護，是！正念正行時一定會保護。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/san2005.htm" target="_blank" rel="noopener">二零零五年舊金山法會講法</a></p>
-          <div class="insight" data-insight="entry-008">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-009">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第九則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-009">✏️ 改標題</button>
-          </div>
-          <h3>去找事情做</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>弟子：如何發揮學員的主動性、積極性？在相當一段時間裏有較多學員還主要依賴輔導站、輔導員來組織和參與證實法，依賴性較強。</p>
-            <p>師：是，我念出這個條子本身，學員就應該明白了，大法弟子都得走自己的路啊。每個人都得主動的去發揮自己的作用，去找事情做，找你要救的人去救，不能夠依賴負責人叫你怎麼做。負責人現在基本上沒有大的活動他是不組織的，那其餘的時間你就不證實法了嗎？所以更多的時間呢，那是大法弟子自己在做。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/san2005.htm" target="_blank" rel="noopener">二零零五年舊金山法會講法</a></p>
-          <div class="insight" data-insight="entry-009">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-010">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第十則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-010">✏️ 改標題</button>
-          </div>
-          <h3>你帶有救度眾生的巨大使命</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>弟子：我們現在的修煉是為別人修煉、為救度眾生在修煉，這種說法對嗎？</p>
-            <p>師：不對，是為你自己修煉。你救度的眾生是溶在你自己修煉中的，也是在圓滿自己的世界為目地的。我在以前就講過，很多人已達到圓滿的境界了。我不是在給大家隨便亂說，那個時候百分之九十的學員已經都推到位了，而且大法弟子的位置那非同小可，不是一般的果位。這種果位是靠個人修煉得不來的，一個普通修煉人十世八世、一百世都修不了那麼高！（鼓掌）就是因為第一你是大法度的生命，第二你是宇宙正法時期的大法弟子，第三你帶有救度眾生的巨大使命，而被救度的生命本身也不一般，很多眾生也是高層次來的，大法弟子就帶有這麼大的使命，你才能修那麼高、證那麼大的果位，你才能有那麼輝煌的成就。（鼓掌）</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/san2005.htm" target="_blank" rel="noopener">二零零五年舊金山法會講法</a></p>
-          <div class="insight" data-insight="entry-010">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-011">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第十一則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-011">✏️ 改標題</button>
-          </div>
-          <h3>大家在迷中修煉</h3>
-          <p class="meta">2026 年 12 月 25 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>大家在迷中修煉，所以表現出來的狀態有的時候會比較懈怠，有的時候會被干擾，有的時候還表現的很常人化。當然了，這也都是在修煉過程中的狀態表現。如果不是這樣那也就不是修煉了，也不是人在修煉了，那是神在修煉。當然神修煉是不存在的。也就是說，不管怎麼樣，大家面對問題認識的好還是認識的不好，關過的好與不好，執著心去的多少，其實也都是修煉的實踐，也都是過程中的表現。關過的好與不好也都是正常的，也不會因為某個學員因為一時糊塗做錯了，也不能因為某些學員在一段時間中不精進或者是在一段時間走不過來了、甚至於做了錯事，就說他不是修煉了，或者說他不行了。其實這不都是在修煉中的表現嗎？是因為修煉本身的比較，才顯出你做的好和做的不好、你行和不行、你執著和不執著。那麼也就是說在這個過程中會有這樣的表現，但是整個正法形勢和大法弟子所做的一切是主流，整體是正的、是非常健康的在往前走。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm" target="_blank" rel="noopener">洛杉磯市法會講法</a></p>
-          <div class="insight" data-insight="entry-011">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-012">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第十二則</p>
-            <button type="button" class="title-edit-btn" data-edit-title="entry-012">✏️ 改標題</button>
-          </div>
-          <h3>我也要爭取被選擇</h3>
-          <p class="meta">2026 年 12 月 26 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>那麼也就是說正法中是不是所有體系的生命都牽扯到了？如果都包括在內，那麼那些生命體系中的神他不知道你根本是誰，他能夠叫你想怎麼做就怎麼做了嗎？既然是全宇宙的事，他能不參與嗎？每一個體系都有巨大的他們體系的主，他能夠袖手旁觀嗎？（笑）其實都算上他們也只能知道他們境界的事，超越他們更高或者最後的事他們根本也不可能知道，所以他們認為這事既然包括我們，你們想對我怎麼樣就怎麼樣了？我也有無量眾生啊，我也要爭取被選擇。這巨大的天體這麼多體系都這麼想的話，是不是所有的體系對正法之事都有所為了？那這小小的地球就成了宇宙在正法中的焦點。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm" target="_blank" rel="noopener">洛杉磯市法會講法</a></p>
-          <div class="insight" data-insight="entry-012">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-013">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第十三則</p>
-            <button type="button" class="title-edit-btn need-fill" data-edit-title="entry-013">✏️ 填寫標題</button>
-          </div>
-          <h3>（待教練填寫標題）</h3>
-          <p class="meta">2026 年 12 月 26 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>人現在有轎車，當人知道還有飛碟，這個東西不用現在這種能源，一下子就起來了，說上哪去一秒鐘到了，這個玩意兒更方便。那時轎車誰要啊？那車是甚麼東西啊？太落後啦。（眾笑）其實現代人真要在那樣一個狀態中生存也同樣不會滿足，他還會不斷的追求更好的。當然人能創造出甚麼來也是神的作用，也不是人為而成的。當今神給人這些不是叫人這樣生活，目地是展現他們體系的造化，從而有機會被選擇上。也就是說，雖然人在所謂的研究中追求，可並不是人追求得來的。人看不到這個迷、看不到這個真相，所以人才在現代化的社會中盡情的享樂。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm" target="_blank" rel="noopener">洛杉磯市法會講法</a></p>
-          <div class="insight" data-insight="entry-013">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-014">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第十四則</p>
-            <button type="button" class="title-edit-btn need-fill" data-edit-title="entry-014">✏️ 填寫標題</button>
-          </div>
-          <h3>（待教練填寫標題）</h3>
-          <p class="meta">2026 年 12 月 26 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>其實人類社會近代出現的這些個所謂豐富的文化表現，其實是不同宇宙、不同遙遠的巨大天體中那些神弄過來的。用人的話講是他們體系生命的維繫方式，弄過來的是他們體系中生命層次的昇華與下降的法則在最低的人類社會的表現形式，都是這些東西。當然這些東西對生命來講，如果有大法指導，這種形式就能使生命昇華，也能使不好的生命下降。我講「大道無形」引出這番話來。大家想過沒有？如果這個社會中許許多多行業、許許多多的領域都是他們遙遠的生命體系弄來的東西，大法弟子在這樣一個環境中修煉、各種不同的行業中都有大法弟子修煉，是不是等於是在用法正他們？是不是承認他們的存在？是不是在救度他們？</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm" target="_blank" rel="noopener">洛杉磯市法會講法</a></p>
-          <div class="insight" data-insight="entry-014">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-015">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第十五則</p>
-            <button type="button" class="title-edit-btn need-fill" data-edit-title="entry-015">✏️ 填寫標題</button>
-          </div>
-          <h3>（待教練填寫標題）</h3>
-          <p class="meta">2026 年 12 月 26 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>大法弟子在各行各業中修煉就是承認那些體系的生命，也是在救度著一切眾生。我過去對你們講，我傳的是宇宙大法，甚麼都包括在其中了，你們想一想這法大不大？我說大的無形，無形卻包容一切，（鼓掌）正法在正著整個宇宙生命與儘量挽救神所留下的一切原始的東西。</p>
-            <p>一開始啊，沒有生命知道我在做甚麼，連那個外星人都以為我是它們一夥的。（眾笑）沒有人知道，因此各個境界不同的神在我這次正法中才表現出對舊勢力的干擾視而不見。所以我過去講，我說整個宇宙眾生對這件事情都在犯罪，我說他們都欠了我，因為我是在救他們，這部法就是一切生命的根本。</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm" target="_blank" rel="noopener">洛杉磯市法會講法</a></p>
-          <div class="insight" data-insight="entry-015">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="entry" id="entry-016">
-        <div class="entry-head">
-          <div class="entry-head-top">
-            <p class="no">第十六則</p>
-            <button type="button" class="title-edit-btn need-fill" data-edit-title="entry-016">✏️ 填寫標題</button>
-          </div>
-          <h3>（待教練填寫標題）</h3>
-          <p class="meta">2026 年 12 月 26 日・大樹學法啟示錄</p>
-        </div>
-        <div class="entry-body">
-          <blockquote>
-            <p>其實人類社會的任何一個東西，我只要選定它，都能用其來使大法弟子修煉。你比如我過去談過的音樂，如果人在音樂的學習與創作中有大法來指導，就能夠進步、在思想中能夠有靈感，能夠意識到、想到需要的，那是神的點化。那麼也就是說呢，不論你在哪一個領域裏，你的技能方面能夠提高那是你不斷的使自己境界提高後的表現，表現上是你在做好人、在修心，從人的角度上來講你在變成好人，由於學法內修你做的越來越好，神就會給你應有的智慧、給你靈感，讓你在學習中明白很多、讓你創造出更好的東西、讓你技術更高、讓你超越。大家想想，在人類社會中，任何一個正當的行業是不是都能夠這樣？你既在做好工作中的那一切同時你又在修你自己，你是不是就能夠提高？</p>
-          </blockquote>
-          <p class="source">出處：<a href="https://big5.falundafa.org/chibig5/la2006.htm" target="_blank" rel="noopener">洛杉磯市法會講法</a></p>
-          <div class="insight" data-insight="entry-016">
-            <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>
-            <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>
-            <div class="insight-form">
-              <input type="date" class="insight-date" aria-label="日期">
-              <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">
-              <button type="button" class="insight-save">記下這一句</button>
-            </div>
-            <ul class="insight-list"></ul>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section" id="add" style="padding-top:0">
+  <section class="section" id="add" style="padding-top:12px">
     <div class="wrap">
       <p class="sec-kicker">新增一則</p>
       <h2 class="sec-title">學到一段，<em>就貼上來</em></h2>
-      <p class="sec-lead">把經文段落貼進來送出，系統自動核對法輪大法官方出處並正式寫入啟示錄（查無出處則不收錄，免暗號、免電話 Email）。</p>
+      <p class="sec-lead">把經文段落貼進來送出，系統自動核對法輪大法官方出處，直接存入您的個人私密雲端空間（查無出處則不收錄，免註冊、免留個資）。</p>
       <form class="add-card" id="addForm">
         <div class="add-row">
           <div>
-            <label for="addTitle">這一則的標題（由教練親填，AI 不代寫）</label>
-            <input type="text" id="addTitle" name="item" placeholder="由教練親自定題，也可上架後再補填">
+            <label for="addTitle">這一則的標題（由您親填，系統不代寫）</label>
+            <input type="text" id="addTitle" name="item" maxlength="30" placeholder="由您親自定題，也可上架後再補填">
           </div>
           <div>
             <label for="addDate">日期</label>
@@ -1002,11 +537,67 @@ footer a:hover{text-decoration:underline}
         </div>
         <label for="addText">經文段落</label>
         <textarea id="addText" name="message" required placeholder="把學到的那一段法貼在這裡"></textarea>
-        <button type="submit" class="add-submit" id="addBtn">送出這一則（自動核對出處上頁）</button>
-        <p class="add-note">核對到大法出處會直接正式上架並自動比對「比學比修」補齊；不會發到活動報名通知群。</p>
+        <button type="submit" class="add-submit" id="addBtn">送出這一則（自動核對出處並存入我的空間）</button>
+        <p class="add-note">核對到法輪大法官方出處就會直接存進您的個人雲端空間，不會公開給其他人看。</p>
         <p class="add-note" id="addMsg" role="status"></p>
       </form>
       <div id="pendingList"></div>
+    </div>
+  </section>
+
+  <section class="section ck-section" id="cloudKeySec" data-no-nw>
+    <div class="wrap">
+      <p class="sec-kicker">跨裝置永久同步</p>
+      <h2 class="sec-title">我的<em>個人雲端鑰匙</em></h2>
+      <p class="sec-lead">免註冊、零個資、免設密碼——每位同修都擁有一把專屬雲端鑰匙，掃一次 QR Code 就能在手機與電腦之間永久同步您的學法啟示錄。</p>
+
+      <div class="ck-box">
+        <div class="ck-head">
+          <h3>個人雲端鑰匙<small>免註冊・掃一次終身同步</small></h3>
+          <span class="ck-pill is-wait" id="ckStatus">連線中…</span>
+        </div>
+        <p class="ck-lead">您的每一則經文、自填標題、點悟筆記與三句牌卡都獨立保存在專屬私密雲端空間，<strong>絕不公開</strong>。拿另一支手機掃下方 QR Code，或把同步連結傳到自己的另一台電腦點開，兩邊就會自動連上同一本《學法啟示錄》。</p>
+
+        <div class="ck-qr-wrap">
+          <canvas id="ckQr" width="440" height="440" aria-label="個人雲端鑰匙同步 QR Code"></canvas>
+          <div class="ck-qr-side">
+            <p class="ck-qr-note"><strong>掃一次，手機電腦同步：</strong>用手機相機直接掃描左側 QR Code 打開網頁，就會自動接上您的個人空間；之後無論在手機或電腦新增經文與點悟，兩邊都會即時同步。</p>
+            <div class="ck-acts">
+              <button type="button" class="ck-btn gold" id="ckCopyUrl">📋 複製我的同步連結</button>
+              <button type="button" class="ck-btn navy" id="ckQrDl">📥 下載 QR 圖片</button>
+              <button type="button" class="ck-btn line" id="ckSyncBtn">🔄 立即重新同步</button>
+            </div>
+            <p class="ck-key-line">我的鑰匙編號：<code id="ckKeyText">啟用中…</code></p>
+            <p class="ck-warn">⚠️ 這組同步連結與 QR Code 就是您私密筆記的鑰匙，請只留給自己跨裝置使用，切勿公開張貼。</p>
+          </div>
+        </div>
+
+        <div class="ck-share-row">
+          <p><strong>想分享《學法啟示錄》給其他同修使用？</strong>按右側按鈕複製「乾淨空白網址」，同修打開就會自動拿到屬於他自己的全新獨立空間，完全看不到您的私密筆記！</p>
+          <button type="button" class="ck-btn line" id="ckShareClean">📤 複製分享網址給同修</button>
+        </div>
+
+        <div class="ck-bind">
+          <label for="ckBindInput">已有其他裝置的同步連結或鑰匙編號？貼在這裡切換並載入：</label>
+          <textarea id="ckBindInput" rows="2" placeholder="貼上同步連結（https://...?qsl_key=...）或鑰匙編號（qsl_...）"></textarea>
+          <div class="ck-bind-row">
+            <button type="button" class="ck-btn navy" id="ckBindBtn">🔑 綁定並載入這把鑰匙</button>
+            <span class="ck-msg" id="ckMsg" role="status"></span>
+          </div>
+        </div>
+
+        <details class="ck-adv">
+          <summary>進階管理（匯出文字備份／複製純鑰匙／換一把新鑰匙）</summary>
+          <div class="ck-adv-in">
+            <p>可隨時將您的全部啟示錄與點悟下載成純文字備份檔留存，或為這台裝置換發一把全新的空白鑰匙（原鑰匙資料不會刪除）。</p>
+            <div class="ck-acts">
+              <button type="button" class="ck-btn line" id="ckCopyKey">複製純鑰匙編號</button>
+              <button type="button" class="ck-btn line" id="ckExportJson">💾 下載本機備份檔（JSON）</button>
+              <button type="button" class="ck-btn danger" id="ckResetKey">換一把全新空白鑰匙</button>
+            </div>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -1020,8 +611,8 @@ footer a:hover{text-decoration:underline}
           <figcaption>法輪大法學員煉功</figcaption>
         </figure>
         <div class="txt">
-          <p>這本啟示錄記的是大樹教練自己學法時被點醒的段落，一則一則累積。</p>
-          <p>想依眼前遇到的情境讀經文，可以去「比學比修」：每一段經文都標好情境和出處，心裡有事的時候，從那裡開始讀。</p>
+          <p>這本《學法啟示錄》陪每位同修把學法時被點醒的段落一則一則存下來，隨時回頭再讀、記下不同階段的新體悟。</p>
+          <p>想依眼前遇到的情境找經文，也可以前往「比學比修」：108 個生活與修煉情境都標好原文和出處，心裡有事的時候，從那裡開始讀。</p>
           <p>
             <a class="btn" href="https://event.bymyway.com/curated/falun-dafa-books/">去比學比修讀經文</a>
             <a class="btn ghost" href="#toc">回啟示錄目錄</a>
@@ -1035,13 +626,15 @@ footer a:hover{text-decoration:underline}
 <div class="png-modal" id="pngModal" hidden>
   <div class="png-modal-box">
     <p>✅ 牌卡圖片已生成！電腦已自動下載，手機可長按下方圖片「加入照片」收藏。</p>
-    <img id="pngModalImg" alt="大樹學法啟示錄牌卡">
+    <img id="pngModalImg" alt="學法啟示錄牌卡">
     <div style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
       <a class="card-tool-btn primary" id="pngModalDl" download style="text-decoration:none">📥 再次下載圖片</a>
       <button type="button" class="card-tool-btn" id="pngModalClose">關閉</button>
     </div>
   </div>
 </div>
+
+<div class="ck-toast" id="ckToast" role="status" aria-live="polite"></div>
 
 <footer>
   <p>本網頁由 MUSE AI 製作</p>
@@ -1050,6 +643,7 @@ footer a:hover{text-decoration:underline}
   <p><a href="https://event.bymyway.com/curated/skyteam/">顧問師天團・人才軍火庫</a></p>
 </footer>
 
+<script src="qrcode.min.js"></script>
 <script>
 // 表頭：捲動後變白底；品牌字點了回最上面
 (function(){
@@ -1062,9 +656,8 @@ footer a:hover{text-decoration:underline}
     setTimeout(function(){ if(window.scrollY>2) window.scrollTo({top:0,behavior:'instant'}); },700);
   });
 })();
-</script>
-<script>
-// 首屏特效：金色光點緩緩上升＋偶爾流星（打開就看得到）
+
+// 首屏特效：金色光點緩緩上升＋偶爾流星
 (function(){
   var cv=document.getElementById('heroFx'); if(!cv) return;
   var ctx=cv.getContext('2d'), W=0,H=0,dots=[],meteor=null;
@@ -1095,215 +688,124 @@ footer a:hover{text-decoration:underline}
   }
   requestAnimationFrame(frame);
 })();
-// 原地填寫／修改標題（直接同步網頁、目錄與伺服器，免暗號）
+
+// 學法啟示錄・個人雲端鑰匙完整主引擎（私密個人空間＋QR 同步＋轉盤＋搜尋＋三句牌卡＋點悟筆記）
 (function(){
-  var PLACEHOLDER='（待教練填寫標題）';
-  document.addEventListener('click',function(e){
-    var btn=e.target.closest('[data-edit-title]'); if(!btn) return;
-    var eid=btn.getAttribute('data-edit-title');
-    var art=document.getElementById(eid); if(!art) return;
-    var head=art.querySelector('.entry-head');
-    if(head.querySelector('.title-editor')){ head.querySelector('.title-editor input').focus(); return; }
-    var h3=head.querySelector('h3');
-    var cur=(h3.textContent||'').trim();
-    var box=document.createElement('div'); box.className='title-editor';
-    var inp=document.createElement('input'); inp.type='text'; inp.maxLength=30;
-    inp.placeholder='請輸入這一則的標題（由教練親填）';
-    inp.value=(cur===PLACEHOLDER)?'':cur;
-    var save=document.createElement('button'); save.type='button'; save.className='te-save'; save.textContent='儲存標題';
-    var cancel=document.createElement('button'); cancel.type='button'; cancel.className='te-cancel'; cancel.textContent='取消';
-    var st=document.createElement('p'); st.className='title-editor-msg';
-    box.appendChild(inp); box.appendChild(save); box.appendChild(cancel); box.appendChild(st);
-    h3.insertAdjacentElement('afterend',box);
-    inp.focus();
-    function close(){ box.remove(); }
-    cancel.addEventListener('click',close);
-    function doSave(){
-      var val=inp.value.trim();
-      if(!val){ st.textContent='請先輸入標題再儲存。'; inp.focus(); return; }
-      save.disabled=true; save.textContent='儲存中…'; st.textContent='';
-      fetch('/api/qishilu/title',{
-        method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({entry_id:eid,title:val})
-      }).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
-      .then(function(res){
-        if(!res.ok||!res.d.ok){
-          st.textContent=(res.d&&res.d.error)||'儲存失敗，請稍後再試。';
-          save.disabled=false; save.textContent='儲存標題'; return;
-        }
-        h3.textContent=res.d.title;
-        var tocLink=document.querySelector('.toc a[href="#'+eid+'"] .tt');
-        if(tocLink) tocLink.textContent=res.d.title;
-        btn.classList.remove('need-fill');
-        btn.textContent='✏️ 改標題';
-        close();
-      }).catch(function(){
-        st.textContent='連線失敗，請確認網路後再試。';
-        save.disabled=false; save.textContent='儲存標題';
-      });
-    }
-    save.addEventListener('click',doSave);
-    inp.addEventListener('keydown',function(ev){ if(ev.key==='Enter'){ ev.preventDefault(); doSave(); } if(ev.key==='Escape') close(); });
-  });
-})();
-// 新增一則（真後端核對官網出處上頁＋自動救回先前卡在瀏覽器本機暫存的條目）
-(function(){
-  var form=document.getElementById('addForm'); if(!form) return;
-  var d=document.getElementById('addDate'), title=document.getElementById('addTitle'),
-      text=document.getElementById('addText'), msg=document.getElementById('addMsg'),
-      btn=document.getElementById('addBtn'), list=document.getElementById('pendingList'),
-      rescueTop=document.getElementById('rescueTop');
-  var t=new Date(),pad=function(n){return (n<10?'0':'')+n;};
-  d.value=t.getFullYear()+'-'+pad(t.getMonth()+1)+'-'+pad(t.getDate());
-  function loadPending(){ try{return JSON.parse(localStorage.getItem('qishilu-pending')||'[]');}catch(e){return[];} }
-  function savePending(a){ localStorage.setItem('qishilu-pending',JSON.stringify(a)); }
+  var API_BASE = (location.hostname === 'event.bymyway.com' ? '' : 'https://event.bymyway.com') + '/api/qishilu';
+  var KEY_STORE = 'qsl_cloud_key';
+  var KEY_RE = /^[A-Za-z0-9_-]{16,48}$/;
+  var PLACEHOLDER_TITLES = {'（待填寫標題）':1, '（待教練填寫標題）':1};
 
-  function rescueAll(statusEl, triggerBtn){
-    var items=loadPending(); if(!items.length) return;
-    if(triggerBtn){ triggerBtn.disabled=true; triggerBtn.textContent='正在核對出處並救回上架…'; }
-    if(statusEl) statusEl.textContent='正在比對法輪大法官方出處，請稍候幾秒…';
-    fetch('/api/qishilu/add',{
-      method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({items:items})
-    }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
-    .then(function(pack){
-      var res=pack.res||{};
-      var arr=res.results||[];
-      var remaining=[], okCount=0, errs=[];
-      items.forEach(function(it,i){
-        var r=arr[i];
-        if(r&&r.ok){ okCount++; }
-        else{ remaining.push(it); errs.push('第'+(i+1)+'則：'+((r&&r.error)||'查無出處')); }
-      });
-      savePending(remaining);
-      if(okCount>0){
-        if(statusEl) statusEl.textContent='✅ 已救回並正式上架 '+okCount+' 則！即將更新畫面…'+(errs.length?('（另有 '+errs.length+' 則待查：'+errs.join('；')+'）'):'');
-        setTimeout(function(){ window.location.reload(); },1500);
-      }else{
-        if(statusEl) statusEl.textContent='未自動上架：'+(errs.join('；')||res.error||'請檢查內容');
-        if(triggerBtn){ triggerBtn.disabled=false; triggerBtn.textContent='🚀 一鍵全部核對出處並救回上架'; }
-      }
-    }).catch(function(){
-      if(statusEl) statusEl.textContent='連線失敗，請確認網路後再按一次。';
-      if(triggerBtn){ triggerBtn.disabled=false; triggerBtn.textContent='🚀 一鍵全部核對出處並救回上架'; }
-    });
-  }
+  var state = {
+    key: '',
+    entries: [],
+    cards: {},
+    insights: {},
+    currentDrawnId: '',
+    deck: [],
+    lastDrawnId: '',
+    spinDeg: 0,
+    spinning: false
+  };
 
-  function renderPending(){
-    var items=loadPending();
-    list.innerHTML='';
-    if(rescueTop) rescueTop.innerHTML='';
-    if(!items.length) return;
-    if(rescueTop){
-      var ban=document.createElement('div'); ban.className='rescue-banner';
-      ban.innerHTML='<h3>發現您這台裝置還有 '+items.length+' 則之前未送出到伺服器的學法筆記</h3>'
-        +'<p>之前表單只暫存在瀏覽器裡；現在後端已經接通，按一下按鈕就能自動核對官網出處並全部正式上架，免重貼！</p>';
-      var acts=document.createElement('div'); acts.className='rescue-actions';
-      var rbtn=document.createElement('button'); rbtn.type='button'; rbtn.className='rescue-btn';
-      rbtn.textContent='🚀 一鍵全部核對出處並救回上架';
-      var rmsg=document.createElement('p'); rmsg.className='add-note'; rmsg.style.margin='0';
-      rbtn.addEventListener('click',function(){ rescueAll(rmsg,rbtn); });
-      acts.appendChild(rbtn); ban.appendChild(acts); ban.appendChild(rmsg);
-      rescueTop.appendChild(ban);
-    }
-    items.forEach(function(it,idx){
-      var card=document.createElement('article'); card.className='entry';
-      var head=document.createElement('div'); head.className='entry-head';
-      var no=document.createElement('p'); no.className='no'; no.textContent='本機待送出（第 '+(idx+1)+' 則）';
-      var h3=document.createElement('h3'); h3.textContent=it.title||'（待教練填寫標題）';
-      var meta=document.createElement('p'); meta.className='meta'; meta.textContent=(it.date||d.value)+'・尚未同步至伺服器';
-      head.appendChild(no); head.appendChild(h3); head.appendChild(meta);
-      var body=document.createElement('div'); body.className='entry-body';
-      var bq=document.createElement('blockquote'); var p=document.createElement('p'); p.textContent=it.text;
-      bq.appendChild(p); body.appendChild(bq);
-      var del=document.createElement('button'); del.type='button'; del.className='insight-save';
-      del.style.marginTop='22px'; del.textContent='刪除這則暫存';
-      del.addEventListener('click',function(){ var a=loadPending(); a.splice(idx,1); savePending(a); renderPending(); });
-      body.appendChild(del);
-      card.appendChild(head); card.appendChild(body); list.appendChild(card);
-    });
-  }
-
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var v=text.value.trim(); if(!v){ text.focus(); return; }
-    msg.className='add-note'; msg.textContent='正在核對法輪大法官方出處並寫入啟示錄，請稍候…';
-    if(btn){ btn.disabled=true; btn.textContent='核對出處中…'; }
-    fetch('/api/qishilu/add',{
-      method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({title:title.value.trim(),date:d.value,text:v})
-    }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
-    .then(function(pack){
-      var res=pack.res||{};
-      if(!pack.ok||!res.ok){
-        msg.className='add-note add-msg-err';
-        msg.textContent='❌ '+(res.error||'查無出處，未收錄。');
-        if(btn){ btn.disabled=false; btn.textContent='送出這一則（自動核對出處上頁）'; }
-        return;
-      }
-      if(res.already_exists){
-        msg.className='add-note add-msg-ok';
-        msg.textContent='ℹ️ 這段經文原本已經在啟示錄裡了（'+res.title+'），為您跳轉過去。';
-        if(btn){ btn.disabled=false; btn.textContent='送出這一則（自動核對出處上頁）'; }
-        var el=document.getElementById(res.entry_id);
-        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
-        return;
-      }
-      title.value=''; text.value='';
-      msg.className='add-note add-msg-ok';
-      msg.textContent='✅ 已正式上架成為'+res.ordinal+'！出處：'+res.source_display+'｜'+res.bxbx_status+'（即將重新載入）';
-      setTimeout(function(){ window.location.hash='#'+res.entry_id; window.location.reload(); },1400);
-    }).catch(function(){
-      msg.className='add-note add-msg-err';
-      msg.textContent='連線失敗，請稍後再試。';
-      if(btn){ btn.disabled=false; btn.textContent='送出這一則（自動核對出處上頁）'; }
-    });
-  });
-  renderPending();
-})();
-// 隨機轉盤一抽＋即時關鍵字搜尋＋米白雙金框三句典雅牌卡引擎（自動納管全部 entry，日後新增免改程式）
-(function(){
-  var articles=Array.prototype.slice.call(document.querySelectorAll('article.entry[id^="entry-"]'));
-  var entries=articles.map(function(art){
-    var id=art.id;
-    var noEl=art.querySelector('.entry-head .no');
-    var h3=art.querySelector('.entry-head h3');
-    var meta=art.querySelector('.entry-head .meta');
-    var bq=art.querySelector('.entry-body blockquote');
-    var src=art.querySelector('.entry-body .source');
-    var tocLink=document.querySelector('.toc a[href="#'+id+'"]');
-    return {
-      id:id,
-      el:art,
-      toc:tocLink,
-      no:noEl?noEl.textContent.trim():'',
-      title:h3?h3.textContent.trim():'',
-      meta:meta?meta.textContent.trim():'',
-      bodyHtml:bq?bq.innerHTML:'',
-      bodyText:bq?bq.textContent.trim():'',
-      srcHtml:src?src.innerHTML:'',
-      srcText:src?src.textContent.trim():''
-    };
-  });
-  var entryById={};
-  entries.forEach(function(e){ entryById[e.id]=e; });
-  var cardsMap={};
-  var currentDrawnId='';
-
+  function $(id){ return document.getElementById(id); }
   function escHtml(s){
     return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});
   }
-  function liveTitleOf(item){
-    var h3=item.el.querySelector('.entry-head h3');
-    return h3?h3.textContent.trim():item.title;
-  }
-
   function todayYmd(){
     var d=new Date(), pad=function(n){return (n<10?'0':'')+n;};
     return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
   }
+  function normTxt(s){ return String(s||'').replace(/\s+/g,' ').trim(); }
 
-  // 統一 3:4 直式典雅牌卡繪製引擎（1200x1600 高清 PNG：網頁顯示與下載圖片 100% 完全一致！）
+  var toastTimer=null;
+  function showToast(text){
+    var el=$('ckToast'); if(!el) return;
+    el.textContent=text;
+    el.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){ el.classList.remove('on'); }, 4200);
+  }
+  var toastEl=$('ckToast');
+  if(toastEl) toastEl.addEventListener('click',function(){ toastEl.classList.remove('on'); });
+
+  function setStatus(cls, txt){
+    var el=$('ckStatus');
+    if(el){ el.className='ck-pill '+cls; el.textContent=txt; }
+    var badge=$('heroSyncBadge');
+    if(badge){
+      if(cls==='is-ok') badge.textContent='☁️ 個人私密空間・已同步';
+      else if(cls==='is-off') badge.textContent='⚠️ 離線模式';
+      else badge.textContent='☁️ 連線個人空間中…';
+    }
+  }
+
+  function cleanPageUrl(){
+    return location.origin + location.pathname;
+  }
+  function shareKeyUrl(){
+    if(!state.key) return '';
+    return cleanPageUrl() + '?qsl_key=' + encodeURIComponent(state.key);
+  }
+  function extractKey(raw){
+    var s=String(raw||'').trim();
+    if(!s) return '';
+    try{
+      if(/^https?:\/\//i.test(s)){
+        var u=new URL(s);
+        var k=(u.searchParams.get('qsl_key')||u.searchParams.get('key')||'').trim();
+        if(KEY_RE.test(k)) return k;
+      }
+    }catch(e){}
+    var m=s.match(/[?&](?:qsl_key|key)=([A-Za-z0-9_-]{16,48})/);
+    if(m) return m[1];
+    if(KEY_RE.test(s)) return s;
+    return '';
+  }
+  function copyText(text, onOk){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(onOk, function(){ fallbackCopy(text, onOk); });
+    }else{ fallbackCopy(text, onOk); }
+  }
+  function fallbackCopy(text, onOk){
+    var ta=document.createElement('textarea'); ta.value=text;
+    ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    if(onOk) onOk();
+  }
+
+  function drawQr(){
+    var cv=$('ckQr'); if(!cv||typeof qrcode==='undefined') return;
+    var ctx=cv.getContext('2d'), S=cv.width;
+    var url=shareKeyUrl();
+    if(!url){
+      ctx.fillStyle='#ffffff'; ctx.fillRect(0,0,S,S);
+      ctx.fillStyle='#5c6b84'; ctx.font='24px "Noto Sans TC",sans-serif'; ctx.textAlign='center';
+      ctx.fillText('正在配發個人雲端鑰匙…', S/2, S/2);
+      return;
+    }
+    try{
+      var qr=qrcode(0,'M'); qr.addData(url); qr.make();
+      var n=qr.getModuleCount(), cell=S/(n+8);
+      ctx.fillStyle='#ffffff'; ctx.fillRect(0,0,S,S);
+      ctx.fillStyle='#06112e';
+      for(var r=0;r<n;r++){
+        for(var c=0;c<n;c++){
+          if(qr.isDark(r,c)) ctx.fillRect((c+4)*cell,(r+4)*cell,Math.ceil(cell),Math.ceil(cell));
+        }
+      }
+    }catch(e){}
+  }
+
+  function updateKeyUI(){
+    var kt=$('ckKeyText');
+    if(kt) kt.textContent = state.key || '配發中…';
+    drawQr();
+  }
+
+  /* ---------- 3:4 直式典雅三句牌卡繪製引擎（1200x1600 高清 PNG） ---------- */
   function wrapCjkLines(ctx, text, maxW){
     var noStart=/^[，。、；：！？』」》）】）,.!?;:]/;
     var lines=[], cur='';
@@ -1326,18 +828,16 @@ footer a:hover{text-decoration:underline}
     ctx.arcTo(x,y,x+w,y,r);
     ctx.closePath();
   }
-  function renderCardDataUrl(item, quotes, producedDate){
+  function renderCardDataUrl(entry, quotes, producedDate){
     var W=1200, H=1600;
     var cvs=document.createElement('canvas'); cvs.width=W; cvs.height=H;
     var ctx=cvs.getContext('2d');
     var serif='"Noto Serif TC","Songti TC",PMingLiU,serif';
 
-    // 1. 米白宣紙漸層底色
     var bg=ctx.createRadialGradient(W*0.5,H*0.24,90,W*0.5,H*0.5,H*0.84);
     bg.addColorStop(0,'#fffef9'); bg.addColorStop(0.55,'#faf3e2'); bg.addColorStop(1,'#f1e3c7');
     ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
 
-    // 2. 雙層細金框＋四角古典折角
     ctx.strokeStyle='#dfc694'; ctx.lineWidth=3;
     ctx.strokeRect(44,44,W-88,H-88);
     ctx.strokeStyle='#d0b074'; ctx.lineWidth=1.8;
@@ -1350,19 +850,17 @@ footer a:hover{text-decoration:underline}
       ctx.stroke();
     });
 
-    // 3. 則數與書法感明體大標題
     ctx.textAlign='center'; ctx.textBaseline='middle';
     ctx.fillStyle='#9a7338'; ctx.font='700 30px '+serif;
-    ctx.fillText(item.no.split('').join(' '), W/2, 174);
+    ctx.fillText((entry.ordinal||'').split('').join(' '), W/2, 174);
 
-    var title=liveTitleOf(item);
+    var title=entry.title||'';
     var tSize=title.length<=6?98:(title.length<=10?78:60);
     ctx.fillStyle='#2f2114'; ctx.font='900 '+tSize+'px '+serif;
     var tLines=wrapCjkLines(ctx, title, W-220);
     var ty=284;
     tLines.forEach(function(ln){ ctx.fillText(ln, W/2, ty); ty+=tSize*1.26; });
 
-    // 金色漸層分隔線
     var divY=ty+26;
     var dg=ctx.createLinearGradient(W*0.22,divY,W*0.78,divY);
     dg.addColorStop(0,'rgba(207,177,120,0)'); dg.addColorStop(0.25,'#cfb178');
@@ -1370,7 +868,6 @@ footer a:hover{text-decoration:underline}
     ctx.strokeStyle=dg; ctx.lineWidth=2.2;
     ctx.beginPath(); ctx.moveTo(W*0.22,divY); ctx.lineTo(W*0.78,divY); ctx.stroke();
 
-    // 4. 三張乾淨無圖標金邊小卡（短句三欄優雅豎牌，長句大方橫排）
     var areaTop=divY+64, areaBot=H-265, areaH=areaBot-areaTop;
     var maxLen=Math.max.apply(null, quotes.map(function(q){return q.length;}).concat([0]));
     var useColumns=(quotes.length>=2 && maxLen<=28);
@@ -1432,8 +929,7 @@ footer a:hover{text-decoration:underline}
       });
     }
 
-    // 5. 底部官方出處膠囊（絕不混入挑選日期；產出日期獨立標註在最下方）
-    var srcClean=(item.srcText||'法輪大法官方經書').trim();
+    var srcClean = entry.source_title ? ('出處：' + entry.source_title) : '法輪大法官方經書';
     ctx.font='700 28px '+serif;
     var srcW=Math.min(W-200, Math.max(480, ctx.measureText(srcClean).width+100));
     var pillH=74, pillX=(W-srcW)/2, pillY=H-214;
@@ -1446,33 +942,30 @@ footer a:hover{text-decoration:underline}
 
     var pd=(producedDate||todayYmd()).slice(0,10);
     ctx.fillStyle='#a07f4b'; ctx.font='500 22px '+serif;
-    ctx.fillText('大樹學法啟示錄｜本牌卡產出日期：'+pd, W/2, H-102);
+    ctx.fillText('學法啟示錄｜本牌卡產出日期：'+pd, W/2, H-102);
 
     return cvs.toDataURL('image/png');
   }
 
-  function renderCardImageInto(container, item, quotes, producedDate){
-    if(!container||!item||!quotes||!quotes.length){ if(container) container.innerHTML=''; return; }
+  function renderCardImageInto(container, entry, quotes, producedDate){
+    if(!container||!entry||!quotes||!quotes.length){ if(container) container.innerHTML=''; return; }
     var draw=function(){
-      var dataUrl=renderCardDataUrl(item, quotes, producedDate);
-      container.innerHTML='<div class="dafa-card-stage" data-no-nw><img class="dafa-card-img" src="'+dataUrl+'" alt="'+escHtml(item.no+' '+liveTitleOf(item)+' 三句牌卡')+'"></div>';
+      var dataUrl=renderCardDataUrl(entry, quotes, producedDate);
+      container.innerHTML='<div class="dafa-card-stage" data-no-nw><img class="dafa-card-img" src="'+dataUrl+'" alt="'+escHtml(entry.ordinal+' '+entry.title+' 三句牌卡')+'"></div>';
     };
     if(document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
     else draw();
   }
 
-  function downloadCardPng(item, quotes, producedDate){
-    if(!item||!quotes||!quotes.length) return;
+  function downloadCardPng(entry, quotes, producedDate){
+    if(!entry||!quotes||!quotes.length) return;
     var go=function(){
-      var dataUrl=renderCardDataUrl(item, quotes, producedDate);
-      var title=liveTitleOf(item);
-      var safeName=('大樹學法啟示錄_'+item.no+'_'+title).replace(/[\\/:*?"<>|\s]+/g,'_')+'.png';
+      var dataUrl=renderCardDataUrl(entry, quotes, producedDate);
+      var safeName=('學法啟示錄_'+entry.ordinal+'_'+entry.title).replace(/[\\/:*?"<>|\s]+/g,'_')+'.png';
       var a=document.createElement('a'); a.href=dataUrl; a.download=safeName;
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
 
-      var modal=document.getElementById('pngModal');
-      var mImg=document.getElementById('pngModalImg');
-      var mDl=document.getElementById('pngModalDl');
+      var modal=$('pngModal'), mImg=$('pngModalImg'), mDl=$('pngModalDl');
       if(modal && mImg){
         mImg.src=dataUrl;
         if(mDl){ mDl.href=dataUrl; mDl.download=safeName; }
@@ -1482,21 +975,38 @@ footer a:hover{text-decoration:underline}
     if(document.fonts && document.fonts.ready) document.fonts.ready.then(go);
     else go();
   }
-  var pngModal=document.getElementById('pngModal');
-  var pngClose=document.getElementById('pngModalClose');
+  var pngModal=$('pngModal'), pngClose=$('pngModalClose');
   if(pngClose && pngModal) pngClose.addEventListener('click',function(){ pngModal.hidden=true; });
   if(pngModal) pngModal.addEventListener('click',function(e){ if(e.target===pngModal) pngModal.hidden=true; });
 
-  function mountCardZone(item){
-    var body=item.el.querySelector('.entry-body'); if(!body) return;
+  function entryById(eid){
+    for(var i=0;i<state.entries.length;i++){
+      if(state.entries[i].entry_id===eid) return state.entries[i];
+    }
+    return null;
+  }
+
+  function renderSourceInnerHtml(entry){
+    if(entry.source_title && entry.source_url){
+      return '出處：<a href="'+escHtml(entry.source_url)+'" target="_blank" rel="noopener">'+escHtml(entry.source_title)+'</a>';
+    }
+    if(entry.source_title) return '出處：'+escHtml(entry.source_title);
+    return '';
+  }
+
+  function renderParasHtml(entry){
+    return (entry.paragraphs||[]).map(function(p){ return '<p>'+escHtml(p)+'</p>'; }).join('');
+  }
+
+  /* ---------- 牌卡區＆挑選器 ---------- */
+  function mountCardZone(entry, artEl){
+    var body=artEl.querySelector('.entry-body'); if(!body) return;
     var zone=body.querySelector('.card-zone');
     if(!zone){
-      zone=document.createElement('div');
-      zone.className='card-zone';
-      zone.setAttribute('data-no-nw','');
+      zone=document.createElement('div'); zone.className='card-zone'; zone.setAttribute('data-no-nw','');
       body.insertBefore(zone, body.firstChild);
     }
-    var rec=cardsMap[item.id];
+    var rec=state.cards[entry.entry_id];
     var saved=(rec && Array.isArray(rec.quotes)) ? rec.quotes : [];
     var prodDate=(rec && rec.updated_at) ? rec.updated_at : todayYmd();
     zone.innerHTML='';
@@ -1504,35 +1014,35 @@ footer a:hover{text-decoration:underline}
     if(saved.length){
       var imgHost=document.createElement('div');
       zone.appendChild(imgHost);
-      renderCardImageInto(imgHost, item, saved, prodDate);
+      renderCardImageInto(imgHost, entry, saved, prodDate);
       var tools=document.createElement('div'); tools.className='card-tools';
       tools.innerHTML='<button type="button" class="card-tool-btn primary" data-dl-card>📥 下載高清牌卡圖（PNG）</button>'
         +'<button type="button" class="card-tool-btn" data-open-picker>✏️ 修改這則的 3 句</button>';
       zone.appendChild(tools);
-      tools.querySelector('[data-dl-card]').addEventListener('click',function(){ downloadCardPng(item, saved, prodDate); });
-      tools.querySelector('[data-open-picker]').addEventListener('click',function(){ openPicker(item, zone, saved); });
+      tools.querySelector('[data-dl-card]').addEventListener('click',function(){ downloadCardPng(entry, saved, prodDate); });
+      tools.querySelector('[data-open-picker]').addEventListener('click',function(){ openPicker(entry, zone, saved, artEl); });
     }else{
       var bar=document.createElement('div'); bar.className='card-cta-bar';
       bar.innerHTML='<p class="card-cta-txt">✨ 從這則原文自貼 1～3 句最打動您的短句，做成 3:4 典雅牌卡，抽轉盤直接亮牌！</p>'
         +'<button type="button" class="card-cta-btn" data-open-picker>✨ 製作三句典雅牌卡</button>';
       zone.appendChild(bar);
-      bar.querySelector('[data-open-picker]').addEventListener('click',function(){ openPicker(item, zone, []); });
+      bar.querySelector('[data-open-picker]').addEventListener('click',function(){ openPicker(entry, zone, [], artEl); });
     }
   }
 
-  function openPicker(item, zone, initialQuotes){
+  function openPicker(entry, zone, initialQuotes, artEl){
     var old=zone.querySelector('.picker-box'); if(old){ old.remove(); return; }
     var box=document.createElement('div'); box.className='picker-box';
     box.innerHTML='<div class="picker-head"><h4>✨ 製作三句典雅牌卡（不預設句子，由您親貼小段原文）</h4><span class="picker-count"></span></div>'
       +'<p class="picker-hint">請直接對照下方「本則師父原文」，反白複製最精煉的 1～3 小段貼進空格（每句皆強制驗證出自本則原著，下方即時顯示與下載圖 100% 相同的 3:4 牌卡預覽）。</p>'
       +'<div class="picker-ref">'
       +'<p class="picker-ref-lbl">📖 本則師父原文對照（可直接反白複製想要的短句）</p>'
-      +'<div class="picker-ref-txt">'+item.bodyHtml+'</div>'
+      +'<div class="picker-ref-txt">'+renderParasHtml(entry)+'</div>'
       +'</div>'
       +'<div class="picker-inputs"></div>'
       +'<div class="picker-preview"></div>'
       +'<div class="picker-actions">'
-      +'<button type="button" class="card-tool-btn primary" data-save-card>💾 儲存牌卡（同步全裝置與雲端）</button>'
+      +'<button type="button" class="card-tool-btn primary" data-save-card>💾 儲存牌卡（同步個人雲端）</button>'
       +(initialQuotes.length?'<button type="button" class="card-tool-btn" data-clear-card>清除此則牌卡</button>':'')
       +'<button type="button" class="card-tool-btn" data-close-picker>取消</button>'
       +'</div>'
@@ -1574,16 +1084,16 @@ footer a:hover{text-decoration:underline}
       }
       prevTimer=setTimeout(function(){
         prevWrap.innerHTML='<p class="picker-preview-lbl">即時牌卡預覽（與下載 PNG 100% 完全一致）：</p><div class="prev-img-host"></div>';
-        renderCardImageInto(prevWrap.querySelector('.prev-img-host'), item, qs, todayYmd());
+        renderCardImageInto(prevWrap.querySelector('.prev-img-host'), entry, qs, todayYmd());
       }, 120);
     }
 
     function saveQuotes(qList){
       saveBtn.disabled=true;
-      msgEl.className='picker-msg'; msgEl.textContent='正在核對原著並同步至伺服器…';
-      fetch('/api/qishilu/cards',{
+      msgEl.className='picker-msg'; msgEl.textContent='正在核對原著並同步至您的個人雲端…';
+      fetch(API_BASE+'/cards',{
         method:'POST', headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({entry_id:item.id, quotes:qList})
+        body:JSON.stringify({key:state.key, entry_id:entry.entry_id, quotes:qList})
       }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
       .then(function(pack){
         saveBtn.disabled=false;
@@ -1592,9 +1102,10 @@ footer a:hover{text-decoration:underline}
           msgEl.textContent='❌ '+((pack.res&&pack.res.error)||'儲存失敗');
           return;
         }
-        cardsMap=pack.res.cards||cardsMap;
-        mountCardZone(item);
-        if(currentDrawnId===item.id) renderDrawn(item);
+        state.cards=pack.res.cards||state.cards;
+        mountCardZone(entry, artEl);
+        if(state.currentDrawnId===entry.entry_id) renderDrawn(entry);
+        showToast('✅ 三句牌卡已同步到您的個人雲端！');
       }).catch(function(){
         saveBtn.disabled=false;
         msgEl.className='picker-msg add-msg-err';
@@ -1613,48 +1124,242 @@ footer a:hover{text-decoration:underline}
     syncPreview();
   }
 
-  function refreshAllCards(){
-    entries.forEach(mountCardZone);
+  /* ---------- 點悟筆記（單則渲染） ---------- */
+  function renderInsightList(eid, listEl){
+    var items=(state.insights[eid]||[]).slice();
+    listEl.innerHTML='';
+    items.forEach(function(it){
+      var li=document.createElement('li');
+      var d=document.createElement('span'); d.className='d'; d.textContent=it.date||todayYmd();
+      var s=document.createElement('span'); s.className='s'; s.textContent=it.text;
+      var del=document.createElement('button'); del.className='del'; del.type='button'; del.textContent='刪除';
+      del.addEventListener('click',function(){
+        del.disabled=true;
+        fetch(API_BASE+'/insights/delete',{
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({key:state.key, entry_id:eid, id:it.id||'', text:it.text||''})
+        }).then(function(r){return r.json();})
+        .then(function(res){
+          if(res && res.ok && res.insights) state.insights=res.insights;
+          renderInsightList(eid, listEl);
+        }).catch(function(){ del.disabled=false; });
+      });
+      li.appendChild(d); li.appendChild(s); li.appendChild(del);
+      listEl.appendChild(li);
+    });
   }
 
-  fetch('/api/qishilu/cards?t='+Date.now())
-    .then(function(r){return r.ok?r.json():null;})
-    .then(function(res){
-      if(res && res.ok && res.cards){ cardsMap=res.cards; }
-      refreshAllCards();
-    }).catch(function(){ refreshAllCards(); });
+  /* ---------- 完整畫面重繪（目錄＋所有條目＋轉盤＋搜尋） ---------- */
+  function renderAll(){
+    var count=state.entries.length;
+    var hc=$('heroCount'); if(hc) hc.textContent=String(count);
+    var drawCard=$('drawCard'), welcomeCard=$('welcomeCard'), tocHdr=$('tocHeaderWrap');
+    var tocList=$('tocList'), container=$('entriesContainer');
 
-  // 1. 隨機轉盤一抽（不連抽重複洗牌池；抽中有做三句牌卡的直接亮典雅牌卡！）
-  var drawBtn=document.getElementById('drawBtn');
-  var wheel=document.getElementById('wheelDisc');
-  var slotNo=document.getElementById('slotNo');
-  var slotTitle=document.getElementById('slotTitle');
-  var poolNote=document.getElementById('drawPoolNote');
-  var resBox=document.getElementById('drawResult');
-  if(poolNote) poolNote.textContent='目前共 '+entries.length+' 則納入轉盤・全部抽完一輪自動重洗';
-
-  var deck=[], lastId='', spinDeg=0, spinning=false;
-  function refillDeck(){
-    deck=entries.slice();
-    for(var i=deck.length-1;i>0;i--){
-      var j=Math.floor(Math.random()*(i+1));
-      var tmp=deck[i]; deck[i]=deck[j]; deck[j]=tmp;
+    if(count===0){
+      if(drawCard) drawCard.hidden=true;
+      if(welcomeCard) welcomeCard.hidden=false;
+      if(tocHdr) tocHdr.hidden=true;
+      if(tocList) tocList.innerHTML='';
+      if(container) container.innerHTML='';
+      return;
     }
-    if(deck.length>1 && deck[deck.length-1].id===lastId){
-      var swap=deck[0]; deck[0]=deck[deck.length-1]; deck[deck.length-1]=swap;
+
+    if(drawCard) drawCard.hidden=false;
+    if(welcomeCard) welcomeCard.hidden=true;
+    if(tocHdr) tocHdr.hidden=false;
+
+    var poolNote=$('drawPoolNote');
+    if(poolNote) poolNote.textContent='目前共 '+count+' 則納入轉盤・全部抽完一輪自動重洗';
+
+    // 1. 目錄
+    tocList.innerHTML='';
+    state.entries.forEach(function(e){
+      var a=document.createElement('a');
+      a.href='#'+e.entry_id;
+      a.dataset.entryId=e.entry_id;
+      a.innerHTML='<span class="no">'+escHtml(e.ordinal)+'</span>'
+        +'<span class="tt">'+escHtml(e.title)+'</span>'
+        +'<span class="dt">'+escHtml(e.date_tw)+'</span>';
+      tocList.appendChild(a);
+    });
+
+    // 2. 正文條目
+    container.innerHTML='';
+    var today=todayYmd();
+    state.entries.forEach(function(e){
+      var isPh = !!PLACEHOLDER_TITLES[e.title];
+      var art=document.createElement('article');
+      art.className='entry';
+      art.id=e.entry_id;
+      art.innerHTML=''
+        +'<div class="entry-head">'
+        +'  <div class="entry-head-top">'
+        +'    <p class="no">'+escHtml(e.ordinal)+'</p>'
+        +'    <div class="entry-head-acts">'
+        +'      <button type="button" class="title-edit-btn'+(isPh?' need-fill':'')+'" data-edit-title="'+escHtml(e.entry_id)+'">'+(isPh?'✏️ 填寫標題':'✏️ 改標題')+'</button>'
+        +'      <button type="button" class="entry-del-btn" data-del-entry="'+escHtml(e.entry_id)+'" title="刪除此則">刪除</button>'
+        +'    </div>'
+        +'  </div>'
+        +'  <h3>'+escHtml(e.title)+'</h3>'
+        +'  <p class="meta">'+escHtml(e.date_tw)+'・學法啟示錄</p>'
+        +'</div>'
+        +'<div class="entry-body">'
+        +'  <blockquote>'+renderParasHtml(e)+'</blockquote>'
+        +(e.source_title?('  <p class="source">'+renderSourceInnerHtml(e)+'</p>'):'')
+        +'  <div class="insight" data-insight="'+escHtml(e.entry_id)+'">'
+        +'    <p class="insight-q">這段法當中，哪一句話對我的點悟最大？</p>'
+        +'    <p class="insight-hint">不同階段學同一段法，點悟都不一樣。今天被哪一句提醒，就把那一句記下來；下個月再讀，又是另外一句。</p>'
+        +'    <div class="insight-form">'
+        +'      <input type="date" class="insight-date" value="'+today+'" aria-label="日期">'
+        +'      <input type="text" class="insight-text" placeholder="把那一句話填在這裡" aria-label="哪一句話對我的點悟最大">'
+        +'      <button type="button" class="insight-save">記下這一句</button>'
+        +'    </div>'
+        +'    <ul class="insight-list"></ul>'
+        +'  </div>'
+        +'</div>';
+      container.appendChild(art);
+
+      // 牌卡區
+      mountCardZone(e, art);
+
+      // 點悟互動
+      var box=art.querySelector('.insight');
+      var listEl=box.querySelector('.insight-list');
+      var dateEl=box.querySelector('.insight-date');
+      var textEl=box.querySelector('.insight-text');
+      var saveBtn=box.querySelector('.insight-save');
+      renderInsightList(e.entry_id, listEl);
+
+      saveBtn.addEventListener('click',function(){
+        var txt=textEl.value.trim(); if(!txt){ textEl.focus(); return; }
+        var dt=dateEl.value||todayYmd();
+        saveBtn.disabled=true; saveBtn.textContent='同步中…';
+        fetch(API_BASE+'/insights/add',{
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({key:state.key, entry_id:e.entry_id, date:dt, text:txt})
+        }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
+        .then(function(pack){
+          saveBtn.disabled=false; saveBtn.textContent='記下這一句';
+          if(!pack.ok || !pack.res.ok){
+            alert((pack.res&&pack.res.error)||'儲存失敗，請稍後再試。');
+            return;
+          }
+          state.insights=pack.res.insights||state.insights;
+          textEl.value='';
+          renderInsightList(e.entry_id, listEl);
+        }).catch(function(){
+          saveBtn.disabled=false; saveBtn.textContent='記下這一句';
+          alert('連線失敗，請稍後再試。');
+        });
+      });
+      textEl.addEventListener('keydown',function(ev){ if(ev.key==='Enter') saveBtn.click(); });
+    });
+
+    // 重整搜尋與抽牌池
+    state.deck=[];
+    applySearch();
+    renderLegacyBanners();
+  }
+
+  /* ---------- 原地改標題 & 刪除條目（事件委派） ---------- */
+  document.addEventListener('click',function(ev){
+    var editBtn=ev.target.closest('[data-edit-title]');
+    if(editBtn){
+      var eid=editBtn.getAttribute('data-edit-title');
+      var entry=entryById(eid);
+      var art=$(eid); if(!entry||!art) return;
+      var head=art.querySelector('.entry-head');
+      if(head.querySelector('.title-editor')){ head.querySelector('.title-editor input').focus(); return; }
+      var h3=head.querySelector('h3');
+      var box=document.createElement('div'); box.className='title-editor';
+      var inp=document.createElement('input'); inp.type='text'; inp.maxLength=30;
+      inp.placeholder='請輸入這一則的標題（由您親填）';
+      inp.value=PLACEHOLDER_TITLES[entry.title]?'':entry.title;
+      var save=document.createElement('button'); save.type='button'; save.className='te-save'; save.textContent='儲存標題';
+      var cancel=document.createElement('button'); cancel.type='button'; cancel.className='te-cancel'; cancel.textContent='取消';
+      var st=document.createElement('p'); st.className='title-editor-msg';
+      box.appendChild(inp); box.appendChild(save); box.appendChild(cancel); box.appendChild(st);
+      h3.insertAdjacentElement('afterend',box);
+      inp.focus();
+      function close(){ box.remove(); }
+      cancel.addEventListener('click',close);
+      function doSave(){
+        var val=inp.value.trim();
+        if(!val){ st.textContent='請先輸入標題再儲存。'; inp.focus(); return; }
+        save.disabled=true; save.textContent='儲存中…'; st.textContent='';
+        fetch(API_BASE+'/title',{
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({key:state.key, entry_id:eid, title:val})
+        }).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+        .then(function(res){
+          if(!res.ok||!res.d.ok){
+            st.textContent=(res.d&&res.d.error)||'儲存失敗，請稍後再試。';
+            save.disabled=false; save.textContent='儲存標題'; return;
+          }
+          entry.title=res.d.title;
+          h3.textContent=res.d.title;
+          var tocLink=document.querySelector('#tocList a[data-entry-id="'+eid+'"] .tt');
+          if(tocLink) tocLink.textContent=res.d.title;
+          editBtn.classList.remove('need-fill');
+          editBtn.textContent='✏️ 改標題';
+          close();
+          if(state.cards[eid]) mountCardZone(entry, art);
+          if(state.currentDrawnId===eid) renderDrawn(entry);
+        }).catch(function(){
+          st.textContent='連線失敗，請稍後再試。';
+          save.disabled=false; save.textContent='儲存標題';
+        });
+      }
+      save.addEventListener('click',doSave);
+      inp.addEventListener('keydown',function(k){ if(k.key==='Enter'){ k.preventDefault(); doSave(); } if(k.key==='Escape') close(); });
+      return;
+    }
+
+    var delBtn=ev.target.closest('[data-del-entry]');
+    if(delBtn){
+      var deid=delBtn.getAttribute('data-del-entry');
+      var dentry=entryById(deid); if(!dentry) return;
+      if(!confirm('確定要從您的個人啟示錄刪除「'+dentry.ordinal+'・'+dentry.title+'」（含該則點悟與牌卡）嗎？刪除後無法復原。')) return;
+      delBtn.disabled=true;
+      fetch(API_BASE+'/entry/delete',{
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({key:state.key, entry_id:deid})
+      }).then(function(r){return r.json();})
+      .then(function(res){
+        if(res && res.ok && res.locker){
+          applyLockerPayload(res.locker);
+          showToast('已刪除該則啟示錄。');
+        }else{
+          delBtn.disabled=false;
+          alert((res&&res.error)||'刪除失敗，請稍後再試。');
+        }
+      }).catch(function(){ delBtn.disabled=false; alert('連線失敗，請稍後再試。'); });
+    }
+  });
+
+  /* ---------- 隨機轉盤一抽 ---------- */
+  function refillDeck(){
+    state.deck=state.entries.slice();
+    for(var i=state.deck.length-1;i>0;i--){
+      var j=Math.floor(Math.random()*(i+1));
+      var tmp=state.deck[i]; state.deck[i]=state.deck[j]; state.deck[j]=tmp;
+    }
+    if(state.deck.length>1 && state.deck[state.deck.length-1].entry_id===state.lastDrawnId){
+      var sw=state.deck[0]; state.deck[0]=state.deck[state.deck.length-1]; state.deck[state.deck.length-1]=sw;
     }
   }
   function pickNext(){
-    if(!entries.length) return null;
-    if(!deck.length) refillDeck();
-    var chosen=deck.pop();
-    lastId=chosen.id;
+    if(!state.entries.length) return null;
+    if(!state.deck.length) refillDeck();
+    var chosen=state.deck.pop();
+    state.lastDrawnId=chosen.entry_id;
     return chosen;
   }
-  function jumpToEntry(id, openCardPicker){
-    var si=document.getElementById('searchInput');
-    if(si && si.value.trim()){ si.value=''; si.dispatchEvent(new Event('input')); }
-    var target=document.getElementById(id);
+  function jumpToEntry(eid, openCardPicker){
+    var si=$('searchInput');
+    if(si && si.value.trim()){ si.value=''; applySearch(); }
+    var target=$(eid);
     if(target){
       target.scrollIntoView({behavior:'smooth',block:'start'});
       target.classList.remove('flash-hit');
@@ -1662,135 +1367,116 @@ footer a:hover{text-decoration:underline}
       target.classList.add('flash-hit');
       setTimeout(function(){ target.classList.remove('flash-hit'); },2400);
       if(openCardPicker){
-        var item=entryById[id];
+        var entry=entryById(eid);
         var zone=target.querySelector('.card-zone');
-        if(item && zone){
-          var saved=(cardsMap[id]&&cardsMap[id].quotes)||[];
-          if(!zone.querySelector('.picker-box')) openPicker(item, zone, saved);
+        if(entry && zone && !zone.querySelector('.picker-box')){
+          var saved=(state.cards[eid]&&state.cards[eid].quotes)||[];
+          openPicker(entry, zone, saved, target);
         }
       }
     }
   }
-  function renderDrawn(item){
-    if(!resBox||!item) return;
-    currentDrawnId=item.id;
-    var dateOnly=(item.meta||'').split('・')[0];
-    var saved=(cardsMap[item.id] && Array.isArray(cardsMap[item.id].quotes)) ? cardsMap[item.id].quotes : [];
+  function renderDrawn(entry){
+    var resBox=$('drawResult'); if(!resBox||!entry) return;
+    state.currentDrawnId=entry.entry_id;
+    var rec=state.cards[entry.entry_id];
+    var saved=(rec && Array.isArray(rec.quotes)) ? rec.quotes : [];
+    var prodDate=(rec && rec.updated_at) ? rec.updated_at : todayYmd();
+    var srcHtml=renderSourceInnerHtml(entry);
 
-    var prodDate=(cardsMap[item.id] && cardsMap[item.id].updated_at) ? cardsMap[item.id].updated_at : todayYmd();
     if(saved.length){
       resBox.innerHTML='<div id="drawCardImgHost"></div>'
         +'<div class="draw-full-wrap" id="drawFullWrap" hidden>'
-        +'<div class="draw-res-body">'+item.bodyHtml+'</div>'
-        +(item.srcHtml?'<p class="draw-res-src">'+item.srcHtml+'</p>':'')
+        +'<div class="draw-res-body">'+renderParasHtml(entry)+'</div>'
+        +(srcHtml?'<p class="draw-res-src">'+srcHtml+'</p>':'')
         +'</div>'
         +'<div class="draw-res-btns" style="justify-content:center">'
         +'<button type="button" class="draw-go" id="drawToggleFull">📖 展開完整經文</button>'
         +'<button type="button" class="draw-again" id="drawDlBtn">📥 下載牌卡圖片</button>'
-        +'<button type="button" class="draw-again" data-jump="'+escHtml(item.id)+'">📝 跳到這則寫點悟</button>'
+        +'<button type="button" class="draw-again" data-jump="'+escHtml(entry.entry_id)+'">📝 跳到這則寫點悟</button>'
         +'<button type="button" class="draw-again" id="drawAgainBtn">🔄 再轉一則</button>'
         +'</div>';
-      renderCardImageInto(resBox.querySelector('#drawCardImgHost'), item, saved, prodDate);
-      var tBtn=resBox.querySelector('#drawToggleFull');
-      var fWrap=resBox.querySelector('#drawFullWrap');
-      if(tBtn && fWrap){
-        tBtn.addEventListener('click',function(){
-          fWrap.hidden=!fWrap.hidden;
-          tBtn.textContent=fWrap.hidden?'📖 展開完整經文':'📖 收合完整經文';
-        });
-      }
+      renderCardImageInto(resBox.querySelector('#drawCardImgHost'), entry, saved, prodDate);
+      var tBtn=resBox.querySelector('#drawToggleFull'), fWrap=resBox.querySelector('#drawFullWrap');
+      if(tBtn && fWrap) tBtn.addEventListener('click',function(){ fWrap.hidden=!fWrap.hidden; tBtn.textContent=fWrap.hidden?'📖 展開完整經文':'📖 收合完整經文'; });
       var dlB=resBox.querySelector('#drawDlBtn');
-      if(dlB) dlB.addEventListener('click',function(){ downloadCardPng(item, saved, prodDate); });
+      if(dlB) dlB.addEventListener('click',function(){ downloadCardPng(entry, saved, prodDate); });
     }else{
       resBox.innerHTML=''
         +'<div class="draw-res-head">'
-        +'<span class="draw-res-no">'+escHtml(item.no)+'</span>'
-        +'<h3 class="draw-res-tt">'+escHtml(liveTitleOf(item))+'</h3>'
-        +(dateOnly?'<span class="draw-res-dt">'+escHtml(dateOnly)+'</span>':'')
+        +'<span class="draw-res-no">'+escHtml(entry.ordinal)+'</span>'
+        +'<h3 class="draw-res-tt">'+escHtml(entry.title)+'</h3>'
+        +(entry.date_tw?'<span class="draw-res-dt">'+escHtml(entry.date_tw)+'</span>':'')
         +'</div>'
-        +'<div class="draw-res-body">'+item.bodyHtml+'</div>'
-        +(item.srcHtml?'<p class="draw-res-src">'+item.srcHtml+'</p>':'')
+        +'<div class="draw-res-body">'+renderParasHtml(entry)+'</div>'
+        +(srcHtml?'<p class="draw-res-src">'+srcHtml+'</p>':'')
         +'<div class="draw-res-btns">'
-        +'<button type="button" class="draw-go" data-pick-card="'+escHtml(item.id)+'">✨ 為這則挑 3 句做牌卡</button>'
-        +'<button type="button" class="draw-again" data-jump="'+escHtml(item.id)+'">📖 跳到這則寫點悟</button>'
+        +'<button type="button" class="draw-go" data-pick-card="'+escHtml(entry.entry_id)+'">✨ 為這則挑 3 句做牌卡</button>'
+        +'<button type="button" class="draw-again" data-jump="'+escHtml(entry.entry_id)+'">📖 跳到這則寫點悟</button>'
         +'<button type="button" class="draw-again" id="drawAgainBtn">🔄 再轉一則</button>'
         +'</div>';
       var pickBtn=resBox.querySelector('[data-pick-card]');
-      if(pickBtn) pickBtn.addEventListener('click',function(){ jumpToEntry(item.id, true); });
+      if(pickBtn) pickBtn.addEventListener('click',function(){ jumpToEntry(entry.entry_id, true); });
     }
-
     resBox.hidden=false;
-    var jumpBtn=resBox.querySelector('[data-jump]');
-    if(jumpBtn) jumpBtn.addEventListener('click',function(){ jumpToEntry(item.id, false); });
-    var againBtn=resBox.querySelector('#drawAgainBtn');
-    if(againBtn) againBtn.addEventListener('click',runDraw);
+    var jBtn=resBox.querySelector('[data-jump]');
+    if(jBtn) jBtn.addEventListener('click',function(){ jumpToEntry(entry.entry_id, false); });
+    var aBtn=resBox.querySelector('#drawAgainBtn');
+    if(aBtn) aBtn.addEventListener('click',runDraw);
   }
   function runDraw(){
-    if(spinning||!entries.length) return;
-    spinning=true;
+    if(state.spinning || !state.entries.length) return;
+    state.spinning=true;
+    var drawBtn=$('drawBtn'), wheel=$('wheelDisc'), slotNo=$('slotNo'), slotTitle=$('slotTitle'), poolNote=$('drawPoolNote');
     if(drawBtn){ drawBtn.disabled=true; drawBtn.textContent='轉盤旋轉中…'; }
     var chosen=pickNext();
-    spinDeg += 1440 + Math.floor(Math.random()*360);
-    if(wheel) wheel.style.transform='rotate('+spinDeg+'deg)';
+    state.spinDeg += 1440 + Math.floor(Math.random()*360);
+    if(wheel) wheel.style.transform='rotate('+state.spinDeg+'deg)';
     var steps=14, cur=0;
     function tick(){
       if(cur<steps){
-        var sample=entries[Math.floor(Math.random()*entries.length)];
-        if(slotNo) slotNo.textContent=sample.no;
-        if(slotTitle) slotTitle.textContent=liveTitleOf(sample);
+        var sample=state.entries[Math.floor(Math.random()*state.entries.length)];
+        if(slotNo) slotNo.textContent=sample.ordinal;
+        if(slotTitle) slotTitle.textContent=sample.title;
         cur++;
-        var delay=55 + cur*10;
-        setTimeout(tick,delay);
+        setTimeout(tick, 55+cur*10);
       }else{
-        if(slotNo) slotNo.textContent='✨ 今日抽中・'+chosen.no;
-        if(slotTitle) slotTitle.textContent=liveTitleOf(chosen);
+        if(slotNo) slotNo.textContent='✨ 今日抽中・'+chosen.ordinal;
+        if(slotTitle) slotTitle.textContent=chosen.title;
         renderDrawn(chosen);
-        if(poolNote) poolNote.textContent='本輪已抽 '+(entries.length-deck.length)+'／'+entries.length+' 則（抽完自動重洗）';
+        if(poolNote) poolNote.textContent='本輪已抽 '+(state.entries.length-state.deck.length)+'／'+state.entries.length+' 則（抽完自動重洗）';
         if(drawBtn){ drawBtn.disabled=false; drawBtn.textContent='🎲 再轉一下・抽下一則'; }
-        spinning=false;
+        state.spinning=false;
       }
     }
     tick();
   }
-  if(drawBtn) drawBtn.addEventListener('click',runDraw);
+  if($('drawBtn')) $('drawBtn').addEventListener('click',runDraw);
 
-  // 2. 即時關鍵字搜尋（標題＋經文＋出處＋本機點悟筆記，支援常見異體字）
-  var sInput=document.getElementById('searchInput');
-  var sClear=document.getElementById('searchClear');
-  var sMeta=document.getElementById('searchMeta');
-  var sEmpty=document.getElementById('searchEmpty');
-  var sEmptyKey=document.getElementById('searchEmptyKey');
-  var sReset=document.getElementById('searchResetBtn');
-  var vMap={'裏':'裡','爲':'為','臺':'台','説':'說','眞':'真','衆':'眾','却':'卻','着':'著','麽':'麼','甚':'什','么':'麼','这':'這','师':'師','炼':'煉','法':'法','学':'學','修':'修','记':'記','经':'經','讲':'講','会':'會','难':'難','关':'關','执':'執','发':'發','正':'正'};
+  /* ---------- 即時關鍵字搜尋 ---------- */
+  var vMap={'裏':'裡','爲':'為','臺':'台','説':'說','眞':'真','衆':'眾','却':'卻','着':'著','麽':'麼','甚':'什','么':'麼','这':'這','师':'師','炼':'煉','学':'學','记':'記','经':'經','讲':'講','会':'會','难':'難','关':'關','执':'執','发':'發'};
   function normSearch(s){
     return String(s||'').toLowerCase().replace(/[^\u4e00-\u9fffa-z0-9\s]/g,'').replace(/./g,function(ch){return vMap[ch]||ch;});
   }
-  function getInsightText(id){
-    var parts=[];
-    try{
-      var cloud=(window.__qishiluCloudInsights && window.__qishiluCloudInsights[id])||[];
-      cloud.forEach(function(x){ parts.push((x.date||'')+' '+(x.text||'')); });
-      var arr=JSON.parse(localStorage.getItem('qishilu-'+id)||'[]');
-      arr.forEach(function(x){ parts.push((x.date||'')+' '+(x.text||'')); });
-    }catch(e){}
-    return parts.join(' ');
-  }
   function applySearch(){
+    var sInput=$('searchInput'), sClear=$('searchClear'), sMeta=$('searchMeta'), sEmpty=$('searchEmpty'), sEmptyKey=$('searchEmptyKey');
     if(!sInput) return;
     var raw=sInput.value.trim();
-    if(sClear) sClear.classList.toggle('show',!!raw);
+    if(sClear) sClear.classList.toggle('show', !!raw);
     var terms=raw?normSearch(raw).split(/\s+/).filter(Boolean):[];
     var hitCount=0;
-    entries.forEach(function(item){
-      var liveTitle=(item.el.querySelector('.entry-head h3')||{}).textContent||item.title;
-      var hay=normSearch(item.no+' '+liveTitle+' '+item.meta+' '+item.bodyText+' '+item.srcText+' '+getInsightText(item.id));
+    state.entries.forEach(function(e){
+      var ins=(state.insights[e.entry_id]||[]).map(function(x){return (x.date||'')+' '+(x.text||'');}).join(' ');
+      var hay=normSearch(e.ordinal+' '+e.title+' '+e.date_tw+' '+(e.paragraphs||[]).join(' ')+' '+e.source_title+' '+ins);
       var ok=!terms.length || terms.every(function(t){return hay.indexOf(t)!==-1;});
-      item.el.style.display=ok?'':'none';
-      if(item.toc) item.toc.style.display=ok?'':'none';
+      var art=$(e.entry_id);
+      if(art) art.style.display=ok?'':'none';
+      var tocLink=document.querySelector('#tocList a[data-entry-id="'+e.entry_id+'"]');
+      if(tocLink) tocLink.style.display=ok?'':'none';
       if(ok) hitCount++;
     });
     if(!terms.length){
-      if(sMeta) sMeta.textContent='目前共 '+entries.length+' 則啟示錄（輸入關鍵字即可即時篩選）';
+      if(sMeta) sMeta.textContent='目前共 '+state.entries.length+' 則啟示錄（輸入關鍵字即可即時篩選）';
       if(sEmpty) sEmpty.style.display='none';
     }else if(hitCount>0){
       if(sMeta) sMeta.textContent='找到 '+hitCount+' 則符合「'+raw+'」（點下方目錄或直接往下滑閱讀）';
@@ -1801,214 +1487,284 @@ footer a:hover{text-decoration:underline}
       if(sEmpty) sEmpty.style.display='block';
     }
   }
-  if(sInput) sInput.addEventListener('input',applySearch);
-  if(sClear) sClear.addEventListener('click',function(){ sInput.value=''; applySearch(); sInput.focus(); });
-  if(sReset) sReset.addEventListener('click',function(){ sInput.value=''; applySearch(); sInput.focus(); });
-  applySearch();
-})();
-// 點悟筆記：全自動雲端同步（跨瀏覽器／跨裝置共用）＋舊瀏覽器本機點悟一鍵整批同步上雲端
-(function(){
-  var syncTop=document.getElementById('insightSyncTop');
-  var boxes=Array.prototype.slice.call(document.querySelectorAll('.insight'));
-  var today=new Date(), pad=function(n){return (n<10?'0':'')+n;};
-  var todayStr=today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
-  var cloudMap={};
-  window.__qishiluCloudInsights=cloudMap;
+  if($('searchInput')) $('searchInput').addEventListener('input',applySearch);
+  if($('searchClear')) $('searchClear').addEventListener('click',function(){ $('searchInput').value=''; applySearch(); $('searchInput').focus(); });
+  if($('searchResetBtn')) $('searchResetBtn').addEventListener('click',function(){ $('searchInput').value=''; applySearch(); $('searchInput').focus(); });
 
-  function normTxt(s){ return String(s||'').replace(/\s+/g,' ').trim(); }
-  function loadLocal(eid){
-    try{ return JSON.parse(localStorage.getItem('qishilu-'+eid)||'[]'); }catch(e){ return []; }
-  }
-  function saveLocal(eid, arr){
-    if(arr && arr.length) localStorage.setItem('qishilu-'+eid, JSON.stringify(arr));
-    else localStorage.removeItem('qishilu-'+eid);
-  }
-  function collectUnsyncedLocal(){
-    var unsynced=[];
-    for(var i=0;i<localStorage.length;i++){
-      var k=localStorage.key(i);
-      if(!k || !/^qishilu-entry-\d+$/.test(k)) continue;
-      var eid=k.slice('qishilu-'.length);
-      var arr=loadLocal(eid);
-      var cArr=cloudMap[eid]||[];
-      arr.forEach(function(it){
-        var txt=normTxt(it && it.text);
-        if(!txt) return;
-        var dup=cArr.some(function(c){ return normTxt(c.text)===txt; });
-        if(!dup) unsynced.push({entry_id:eid, date:(it.date||todayStr), text:txt});
-      });
-    }
-    return unsynced;
-  }
+  /* ---------- 新增一則 ---------- */
+  var addForm=$('addForm');
+  if($('addDate')) $('addDate').value=todayYmd();
+  if($('welcomeStartBtn')) $('welcomeStartBtn').addEventListener('click',function(){ setTimeout(function(){ if($('addText')) $('addText').focus(); }, 350); });
 
-  function renderSyncBanner(){
-    if(!syncTop) return;
-    var unsynced=collectUnsyncedLocal();
-    syncTop.innerHTML='';
-    if(!unsynced.length) return;
-    var ban=document.createElement('div'); ban.className='rescue-banner';
-    ban.innerHTML='<h3>☁️ 發現這台瀏覽器裡還有 '+unsynced.length+' 則尚未同步上雲端的點悟筆記</h3>'
-      +'<p>您先前在這台瀏覽器記下的點悟已經偵測到了！按一下下方按鈕就會整批合併到雲端（自動去重），之後開 COMET、乾淨世界或手機全部自動同步！</p>';
-    var acts=document.createElement('div'); acts.className='rescue-actions';
-    var sbtn=document.createElement('button'); sbtn.type='button'; sbtn.className='rescue-btn';
-    sbtn.textContent='☁️ 一鍵把這 '+unsynced.length+' 則點悟全部同步上雲端';
-    var smsg=document.createElement('p'); smsg.className='add-note'; smsg.style.margin='0';
-    sbtn.addEventListener('click',function(){
-      sbtn.disabled=true; sbtn.textContent='正在整批同步上雲端…';
-      smsg.textContent='請稍候一秒…';
-      fetch('/api/qishilu/insights/sync',{
+  if(addForm){
+    addForm.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var titleEl=$('addTitle'), dateEl=$('addDate'), textEl=$('addText'), msgEl=$('addMsg'), btn=$('addBtn');
+      var txt=textEl.value.trim(); if(!txt){ textEl.focus(); return; }
+      msgEl.className='add-note'; msgEl.textContent='正在核對法輪大法官方出處並寫入您的個人雲端空間，請稍候…';
+      btn.disabled=true; btn.textContent='核對出處中…';
+
+      fetch(API_BASE+'/add',{
         method:'POST', headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({items:unsynced})
+        body:JSON.stringify({key:state.key, title:titleEl.value.trim(), date:dateEl.value, text:txt})
       }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
       .then(function(pack){
-        if(!pack.ok || !pack.res.ok){
-          sbtn.disabled=false; sbtn.textContent='☁️ 一鍵把這 '+unsynced.length+' 則點悟全部同步上雲端';
-          smsg.className='add-note add-msg-err';
-          smsg.textContent='❌ '+((pack.res&&pack.res.error)||'同步失敗，請重試');
+        btn.disabled=false; btn.textContent='送出這一則（自動核對出處並存入我的空間）';
+        var res=pack.res||{};
+        if(!pack.ok || !res.ok){
+          msgEl.className='add-note add-msg-err';
+          msgEl.textContent='❌ '+(res.error||'查無出處，未收錄。');
           return;
         }
-        cloudMap=pack.res.insights||cloudMap;
-        window.__qishiluCloudInsights=cloudMap;
-        // 清除這台瀏覽器已同步上去的舊 localStorage
-        var touched={};
-        unsynced.forEach(function(u){ touched[u.entry_id]=true; });
-        Object.keys(touched).forEach(function(eid){ saveLocal(eid, []); });
-        renderAllBoxes();
-        sbtn.style.display='none';
-        smsg.className='add-note add-msg-ok';
-        smsg.textContent='✅ 已成功同步 '+unsynced.length+' 則點悟到雲端！現在切去 COMET 或手機重新整理，全部都會自動出現！';
-      }).catch(function(){
-        sbtn.disabled=false; sbtn.textContent='☁️ 一鍵把這 '+unsynced.length+' 則點悟全部同步上雲端';
-        smsg.className='add-note add-msg-err';
-        smsg.textContent='連線失敗，請稍後再按一次。';
-      });
-    });
-    acts.appendChild(sbtn); ban.appendChild(acts); ban.appendChild(smsg);
-    syncTop.appendChild(ban);
-  }
-
-  function renderBox(box){
-    var eid=box.dataset.insight;
-    var list=box.querySelector('.insight-list');
-    var cItems=(cloudMap[eid]||[]).slice();
-    var lItems=loadLocal(eid).filter(function(x){
-      var t=normTxt(x && x.text);
-      return t && !cItems.some(function(c){ return normTxt(c.text)===t; });
-    });
-    list.innerHTML='';
-    cItems.forEach(function(it){
-      var li=document.createElement('li');
-      var d=document.createElement('span'); d.className='d'; d.textContent=it.date||todayStr;
-      var s=document.createElement('span'); s.className='s'; s.textContent=it.text;
-      var del=document.createElement('button'); del.className='del'; del.type='button'; del.textContent='刪除';
-      del.addEventListener('click',function(){
-        del.disabled=true;
-        fetch('/api/qishilu/insights/delete',{
-          method:'POST', headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({entry_id:eid, id:it.id||'', text:it.text||''})
-        }).then(function(r){return r.json();})
-        .then(function(res){
-          if(res && res.ok && res.insights){ cloudMap=res.insights; window.__qishiluCloudInsights=cloudMap; }
-          renderBox(box);
-        }).catch(function(){ del.disabled=false; });
-      });
-      li.appendChild(d); li.appendChild(s); li.appendChild(del); list.appendChild(li);
-    });
-    lItems.forEach(function(it){
-      var li=document.createElement('li');
-      var d=document.createElement('span'); d.className='d'; d.textContent=(it.date||todayStr)+'（本機待同步）';
-      var s=document.createElement('span'); s.className='s'; s.textContent=it.text;
-      var del=document.createElement('button'); del.className='del'; del.type='button'; del.textContent='刪除';
-      del.addEventListener('click',function(){
-        var a=loadLocal(eid).filter(function(x){ return normTxt(x.text)!==normTxt(it.text); });
-        saveLocal(eid, a); renderBox(box); renderSyncBanner();
-      });
-      li.appendChild(d); li.appendChild(s); li.appendChild(del); list.appendChild(li);
-    });
-  }
-
-  function renderAllBoxes(){
-    boxes.forEach(renderBox);
-  }
-
-  boxes.forEach(function(box){
-    var eid=box.dataset.insight;
-    var dateEl=box.querySelector('.insight-date'), textEl=box.querySelector('.insight-text'),
-        btn=box.querySelector('.insight-save');
-    dateEl.value=todayStr;
-    btn.addEventListener('click',function(){
-      var text=textEl.value.trim(); if(!text){ textEl.focus(); return; }
-      var dt=dateEl.value||todayStr;
-      btn.disabled=true; btn.textContent='同步雲端中…';
-      fetch('/api/qishilu/insights/add',{
-        method:'POST', headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({entry_id:eid, date:dt, text:text})
-      }).then(function(r){return r.json().then(function(res){return {ok:r.ok,res:res};});})
-      .then(function(pack){
-        btn.disabled=false; btn.textContent='記下這一句';
-        if(!pack.ok || !pack.res.ok){
-          alert((pack.res&&pack.res.error)||'儲存失敗，請稍後再試。');
-          return;
+        if(res.key && res.key!==state.key){
+          state.key=res.key;
+          try{ localStorage.setItem(KEY_STORE, state.key); }catch(e){}
+          updateKeyUI();
         }
-        cloudMap=pack.res.insights||cloudMap;
-        window.__qishiluCloudInsights=cloudMap;
-        textEl.value='';
-        renderBox(box);
+        if(res.locker) applyLockerPayload(res.locker);
+        titleEl.value=''; textEl.value='';
+        msgEl.className='add-note add-msg-ok';
+        msgEl.textContent='✅ 已存進您的個人空間成為'+res.ordinal+'！出處：'+res.source_display+(res.bxbx_status?('｜'+res.bxbx_status):'');
+        showToast('✅ 已新增'+res.ordinal+'到您的個人雲端空間！');
+        if(res.entry_id) setTimeout(function(){ jumpToEntry(res.entry_id, false); }, 250);
       }).catch(function(){
-        btn.disabled=false; btn.textContent='記下這一句';
-        // 離線備援：先存本機，有網路時上方會自動跳出「一鍵同步上雲端」
-        var a=loadLocal(eid); a.push({date:dt, text:text});
-        saveLocal(eid, a); textEl.value='';
-        renderBox(box); renderSyncBanner();
+        btn.disabled=false; btn.textContent='送出這一則（自動核對出處並存入我的空間）';
+        msgEl.className='add-note add-msg-err';
+        msgEl.textContent='連線失敗，請稍後再試。';
       });
     });
-    textEl.addEventListener('keydown',function(e){ if(e.key==='Enter') btn.click(); });
-  });
+  }
 
-  fetch('/api/qishilu/insights?t='+Date.now())
-    .then(function(r){return r.ok?r.json():null;})
-    .then(function(res){
-      if(res && res.ok && res.insights){
-        cloudMap=res.insights;
-        window.__qishiluCloudInsights=cloudMap;
+  /* ---------- 舊瀏覽器 localStorage 暫存救回（向下相容） ---------- */
+  function renderLegacyBanners(){
+    var rescueTop=$('rescueTop'), insightSyncTop=$('insightSyncTop');
+    if(rescueTop){
+      rescueTop.innerHTML='';
+      var pending=[];
+      try{ pending=JSON.parse(localStorage.getItem('qishilu-pending')||'[]'); }catch(e){}
+      if(pending.length && state.key){
+        var ban=document.createElement('div'); ban.className='rescue-banner';
+        ban.innerHTML='<h3>📦 發現這台瀏覽器裡還有 '+pending.length+' 則先前暫存的經文</h3>'
+          +'<p>按一下下方按鈕即可核對官方出處並整批匯入您目前的個人雲端空間。</p>';
+        var acts=document.createElement('div'); acts.className='rescue-actions';
+        var rbtn=document.createElement('button'); rbtn.type='button'; rbtn.className='rescue-btn';
+        rbtn.textContent='🚀 一鍵匯入我的個人雲端空間';
+        var rmsg=document.createElement('p'); rmsg.className='add-note'; rmsg.style.margin='0';
+        rbtn.addEventListener('click',function(){
+          rbtn.disabled=true; rmsg.textContent='正在核對並匯入…';
+          fetch(API_BASE+'/add',{
+            method:'POST', headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({key:state.key, items:pending})
+          }).then(function(r){return r.json();})
+          .then(function(res){
+            var arr=res.results||[], rem=[], okN=0;
+            pending.forEach(function(it,i){ if(arr[i]&&arr[i].ok) okN++; else rem.push(it); });
+            localStorage.setItem('qishilu-pending', JSON.stringify(rem));
+            if(res.locker) applyLockerPayload(res.locker);
+            if(okN>0) showToast('✅ 已匯入 '+okN+' 則暫存經文！');
+            else{ rbtn.disabled=false; rmsg.textContent='部分條目查無出處，未自動匯入。'; }
+          }).catch(function(){ rbtn.disabled=false; rmsg.textContent='連線失敗，請稍後重試。'; });
+        });
+        acts.appendChild(rbtn); ban.appendChild(acts); ban.appendChild(rmsg);
+        rescueTop.appendChild(ban);
       }
-      renderAllBoxes();
-      renderSyncBanner();
-    }).catch(function(){
-      renderAllBoxes();
-      renderSyncBanner();
-    });
-})();
-</script>
-<script>
-(function () {
-  var PAT = /(?:全球|全台|全國|亞洲|亞太)?第\s?\d+\s?(?:名|屆|期|位|次|梯)|(?:\d+\s?(?:金|銀|銅|佳作|優選|入選)\s?){2,}|\d[\d,.]*\s?(?:年代|年|月|日|位|名|家|張|間|屆|號|歲|萬|億|元|分鐘|小時|天|週|%|％|公里|公尺|個|項|場|次|人|件|本|部|座|所|期|堂|梯|席|樓|段|巷|弄)|[（(][^（）()]{1,12}[）)]|《[^《》]{1,16}》|「[^「」]{1,10}」|[A-Za-z][A-Za-z0-9.&'’\-]*(?:\s[A-Za-z0-9][A-Za-z0-9.&'’\-]*){0,3}/g;
-  var SKIP = 'script,style,noscript,textarea,input,select,code,pre,.nw,[data-no-nw]';
-  function wrapText(node) {
-    var t = node.nodeValue; PAT.lastIndex = 0; if (!PAT.test(t)) return; PAT.lastIndex = 0;
-    var f = document.createDocumentFragment(), last = 0, m;
-    while ((m = PAT.exec(t))) {
-      if (m[0].length < 2) continue;
-      f.appendChild(document.createTextNode(t.slice(last, m.index)));
-      var s = document.createElement('span'); s.className = 'nw'; s.textContent = m[0]; f.appendChild(s);
-      last = m.index + m[0].length;
     }
-    f.appendChild(document.createTextNode(t.slice(last)));
-    node.parentNode.replaceChild(f, node);
+
+    if(insightSyncTop){
+      insightSyncTop.innerHTML='';
+      if(!state.key || !state.entries.length) return;
+      var validMap={}; state.entries.forEach(function(e){ validMap[e.entry_id]=true; });
+      var unsynced=[];
+      for(var i=0;i<localStorage.length;i++){
+        var k=localStorage.key(i);
+        if(!k || !/^qishilu-entry-\d+$/.test(k)) continue;
+        var eid=k.slice('qishilu-'.length);
+        if(!validMap[eid]) continue;
+        var lArr=[]; try{ lArr=JSON.parse(localStorage.getItem(k)||'[]'); }catch(e){}
+        var cArr=state.insights[eid]||[];
+        lArr.forEach(function(it){
+          var t=normTxt(it && it.text);
+          if(!t) return;
+          if(!cArr.some(function(c){return normTxt(c.text)===t;})){
+            unsynced.push({entry_id:eid, date:(it.date||todayYmd()), text:t});
+          }
+        });
+      }
+      if(unsynced.length){
+        var iban=document.createElement('div'); iban.className='rescue-banner';
+        iban.innerHTML='<h3>☁️ 發現這台瀏覽器裡還有 '+unsynced.length+' 則本機點悟筆記尚未合併</h3>'
+          +'<p>按一下下方按鈕即可合併到您目前的個人雲端空間（自動去重）。</p>';
+        var iacts=document.createElement('div'); iacts.className='rescue-actions';
+        var ibtn=document.createElement('button'); ibtn.type='button'; ibtn.className='rescue-btn';
+        ibtn.textContent='☁️ 一鍵合併這 '+unsynced.length+' 則點悟到雲端';
+        ibtn.addEventListener('click',function(){
+          ibtn.disabled=true;
+          fetch(API_BASE+'/insights/sync',{
+            method:'POST', headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({key:state.key, items:unsynced})
+          }).then(function(r){return r.json();})
+          .then(function(res){
+            if(res && res.ok){
+              state.insights=res.insights||state.insights;
+              unsynced.forEach(function(u){ localStorage.removeItem('qishilu-'+u.entry_id); });
+              renderAll();
+              showToast('✅ 已合併 '+unsynced.length+' 則點悟筆記到個人雲端！');
+            }else{ ibtn.disabled=false; }
+          }).catch(function(){ ibtn.disabled=false; });
+        });
+        iacts.appendChild(ibtn); iban.appendChild(iacts);
+        insightSyncTop.appendChild(iban);
+      }
+    }
   }
-  var root = document.querySelector('main') || document.body, list = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
-  while ((n = w.nextNode())) if (n.nodeValue.trim() && !n.parentElement.closest(SKIP)) list.push(n);
-  list.forEach(wrapText);
-  root.querySelectorAll('p,li,h1,h2,h3,h4,figcaption,dd,blockquote').forEach(function (el) {
-    if (el.closest(SKIP) || el.textContent.trim().length < 10) return;
-    var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), lastNode = null, x;
-    while ((x = tw.nextNode())) if (x.nodeValue.trim() && !x.parentElement.closest('.nw')) lastNode = x;
-    if (!lastNode) return;
-    var v = lastNode.nodeValue.replace(/\s+$/, ''), k = /[，。、；：！？」』）]$/.test(v) ? 5 : 4;
-    if (v.length <= k) return;
-    var s = document.createElement('span'); s.className = 'nw'; s.textContent = v.slice(-k);
-    lastNode.nodeValue = v.slice(0, -k); lastNode.parentNode.insertBefore(s, lastNode.nextSibling);
+
+  /* ---------- 個人雲端鑰匙初始化與操作 ---------- */
+  function applyLockerPayload(data){
+    if(!data) return;
+    if(data.key){
+      state.key=data.key;
+      try{ localStorage.setItem(KEY_STORE, state.key); }catch(e){}
+    }
+    state.entries=Array.isArray(data.entries)?data.entries:[];
+    state.cards=data.cards||{};
+    state.insights=data.insights||{};
+    state.currentDrawnId='';
+    var resBox=$('drawResult'); if(resBox) resBox.hidden=true;
+    setStatus('is-ok', '☁️ 已自動同步');
+    updateKeyUI();
+    renderAll();
+  }
+
+  function loadOrInitLocker(targetKey, isBindAction){
+    setStatus('is-wait', '連線同步中…');
+    var payload = targetKey ? {key: targetKey, create_if_missing: !isBindAction} : {};
+    return fetch(API_BASE+'/locker',{
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(payload)
+    }).then(function(r){return r.json();})
+    .then(function(res){
+      if(!res || !res.ok){
+        setStatus('is-off', '連線失敗');
+        return {ok:false, error:(res&&res.error)||'無法連線個人雲端'};
+      }
+      if(!res.exists){
+        setStatus('is-ok', state.key?'☁️ 已自動同步':'待綁定');
+        return {ok:false, error:res.error||'找不到這把鑰匙的雲端空間，請確認連結或鑰匙編號是否完整。'};
+      }
+      applyLockerPayload(res);
+      return {ok:true, data:res};
+    }).catch(function(){
+      setStatus('is-off', '離線模式');
+      return {ok:false, error:'無法連線伺服器，請確認網路後再試。'};
+    });
+  }
+
+  function setCkMsg(txt){ var el=$('ckMsg'); if(el) el.textContent=txt; }
+
+  if($('ckCopyUrl')) $('ckCopyUrl').addEventListener('click',function(){
+    var u=shareKeyUrl();
+    if(!u){ setCkMsg('鑰匙尚未準備完成，請稍候再試。'); return; }
+    copyText(u, function(){ setCkMsg('✅ 個人同步連結已複製！傳到自己的另一台手機或電腦點開即可同步。'); showToast('已複製個人同步連結！'); });
   });
+  if($('ckCopyKey')) $('ckCopyKey').addEventListener('click',function(){
+    if(!state.key) return;
+    copyText(state.key, function(){ setCkMsg('✅ 純鑰匙編號已複製：'+state.key); });
+  });
+  if($('ckQrDl')) $('ckQrDl').addEventListener('click',function(){
+    if(!state.key) return;
+    drawQr();
+    var a=document.createElement('a');
+    a.href=$('ckQr').toDataURL('image/png');
+    a.download='學法啟示錄-個人雲端鑰匙QR.png';
+    a.click();
+    setCkMsg('✅ 個人雲端鑰匙 QR 圖片已下載，請妥善保存。');
+  });
+  if($('ckSyncBtn')) $('ckSyncBtn').addEventListener('click',function(){
+    setCkMsg('正在重新同步個人雲端空間…');
+    loadOrInitLocker(state.key, false).then(function(r){
+      if(r.ok) setCkMsg('✅ 已與雲端同步（共 '+state.entries.length+' 則啟示錄）。');
+      else setCkMsg('❌ '+r.error);
+    });
+  });
+  if($('ckShareClean')) $('ckShareClean').addEventListener('click',function(){
+    var clean=cleanPageUrl();
+    copyText(clean, function(){
+      setCkMsg('✅ 乾淨分享網址已複製！同修打開就會自動拿到自己的全新獨立空間。');
+      showToast('✅ 已複製空白分享網址，放心發給同修！');
+    });
+  });
+  if($('ckBindBtn')) $('ckBindBtn').addEventListener('click',function(){
+    var raw=($('ckBindInput').value||'').trim();
+    var k=extractKey(raw);
+    if(!k){ setCkMsg('❌ 看不懂這組內容，請完整貼上同步連結（...?qsl_key=...）或鑰匙編號（qsl_...）。'); return; }
+    setCkMsg('正在驗證並載入這把鑰匙的雲端空間…');
+    loadOrInitLocker(k, true).then(function(r){
+      if(r.ok){
+        $('ckBindInput').value='';
+        setCkMsg('✅ 已成功切換並載入個人雲端空間（共 '+state.entries.length+' 則啟示錄）！');
+        showToast('🔑 已切換至您的個人雲端空間（共 '+state.entries.length+' 則）！');
+      }else{
+        setCkMsg('❌ '+r.error);
+      }
+    });
+  });
+  if($('ckExportJson')) $('ckExportJson').addEventListener('click',function(){
+    var blob=new Blob([JSON.stringify({
+      exported_at: new Date().toISOString(),
+      app: '學法啟示錄',
+      entries: state.entries,
+      cards: state.cards,
+      insights: state.insights
+    }, null, 2)], {type:'application/json;charset=utf-8'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='學法啟示錄-個人備份-'+todayYmd()+'.json';
+    a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+    setCkMsg('✅ 已下載本機備份檔（JSON）。');
+  });
+  if($('ckResetKey')) $('ckResetKey').addEventListener('click',function(){
+    if(!confirm('確定要為這台裝置換一把全新的空白個人雲端鑰匙嗎？（原本舊鑰匙的雲端資料仍會安全保留，不會刪除。）')) return;
+    state.key='';
+    try{ localStorage.removeItem(KEY_STORE); }catch(e){}
+    loadOrInitLocker('', false).then(function(r){
+      if(r.ok){
+        setCkMsg('✅ 已換發全新空白個人雲端鑰匙！');
+        showToast('🔑 已換發全新空白個人空間！');
+      }
+    });
+  });
+
+  /* ---------- 啟動流程：先檢查網址 ?qsl_key=，再讀本機鑰匙 ---------- */
+  (function boot(){
+    var urlKey='';
+    try{
+      var sp=new URLSearchParams(location.search);
+      var cand=(sp.get('qsl_key')||sp.get('key')||'').trim();
+      if(KEY_RE.test(cand)){
+        urlKey=cand;
+        sp.delete('qsl_key'); sp.delete('key');
+        var q=sp.toString();
+        history.replaceState(null, '', location.pathname + (q?('?'+q):'') + location.hash);
+      }
+    }catch(e){}
+
+    var storedKey='';
+    try{ storedKey=(localStorage.getItem(KEY_STORE)||'').trim(); }catch(e){}
+
+    if(urlKey){
+      loadOrInitLocker(urlKey, true).then(function(r){
+        if(r.ok){
+          showToast('🔑 已接上您的個人雲端鑰匙（載入 '+state.entries.length+' 則啟示）！');
+        }else{
+          showToast('⚠️ 找不到網址裡的鑰匙空間，已為您保留原本空間。');
+          loadOrInitLocker(KEY_RE.test(storedKey)?storedKey:'', false);
+        }
+      });
+    }else{
+      loadOrInitLocker(KEY_RE.test(storedKey)?storedKey:'', false);
+    }
+  })();
 })();
 </script>
 </body>
