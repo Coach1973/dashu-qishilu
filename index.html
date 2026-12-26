@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>學法啟示錄｜學到哪一段，就記下哪一段</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1d47'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-size='36' font-family='serif' font-weight='bold' fill='%23f3cf7a'%3E%E6%82%9F%3C/text%3E%3C/svg%3E">
 <meta name="description" content="每一位同修專屬的私密學法筆記：學到哪一段法，就記下哪一段。自動核對法輪大法官方出處、親筆定題與點悟、製作三句典雅牌卡，免註冊掃 QR Code 跨手機電腦永久同步。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -100,7 +101,7 @@ section[id]{scroll-margin-top:84px}
 .wc-step .num{display:inline-block;font-family:var(--serif);font-weight:900;font-size:18px;color:#7a5315;background:#fdf0cf;
   padding:2px 12px;border-radius:999px;margin-bottom:8px}
 .wc-step h4{margin:0 0 6px;font-family:var(--serif);font-size:22px;color:var(--navy)}
-.wc-step p{margin:0;font-size:18px;color:var(--muted);line-height:1.6}
+.wc-step p{margin:0;font-size:18px;color:var(--muted);line-height:1.68;word-break:normal;overflow-wrap:break-word}
 .wc-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 
 /* 轉盤 */
@@ -304,11 +305,11 @@ section[id]{scroll-margin-top:84px}
 .ck-pill.is-ok{background:#edf9f0;color:#1b6b3a;border-color:#a8dfbb}
 .ck-pill.is-wait{background:#fff8e6;color:#8a5d10;border-color:#efd28b}
 .ck-pill.is-off{background:#fff3f0;color:#9b3722;border-color:#efc2b6}
-.ck-lead{font-size:19px;color:var(--text);margin:0 0 20px;line-height:1.7}
+.ck-lead{font-size:19px;color:var(--text);margin:0 0 20px;line-height:1.7;word-break:normal}
 .ck-qr-wrap{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}
 .ck-qr-wrap canvas{width:220px;height:220px;flex:none;background:#fff;border:2px solid #e6d5ad;border-radius:18px;padding:10px;box-shadow:0 8px 22px rgba(11,29,71,.08)}
 .ck-qr-side{flex:1 1 300px;min-width:0}
-.ck-qr-note{font-size:19px;color:var(--ink);margin:0 0 16px;line-height:1.68}
+.ck-qr-note{font-size:19px;color:var(--ink);margin:0 0 16px;line-height:1.68;word-break:normal}
 .ck-acts{display:flex;gap:10px;flex-wrap:wrap}
 .ck-btn{font-family:var(--sans);font-size:18px;font-weight:700;border-radius:999px;padding:11px 22px;cursor:pointer;border:0;transition:transform .2s,filter .2s}
 .ck-btn:hover{transform:translateY(-2px)}
@@ -398,6 +399,11 @@ footer a:hover{text-decoration:underline}
   .search-wrap{padding:16px}
   .ck-qr-wrap{justify-content:center}
   .ck-acts .ck-btn{flex:1 1 100%}
+  .insight{padding:22px 18px}
+  .insight-list li{flex-wrap:wrap;gap:6px 12px;padding:14px 16px}
+  .insight-list .s{flex:1 1 100%;order:3;font-size:20px;line-height:1.65}
+  .insight-list .d{font-size:17px}
+  .insight-list .del{font-size:17px;padding:2px 6px}
 }
 </style>
 </head>
@@ -561,7 +567,7 @@ footer a:hover{text-decoration:underline}
         <div class="ck-qr-wrap">
           <canvas id="ckQr" width="440" height="440" aria-label="個人雲端鑰匙同步 QR Code"></canvas>
           <div class="ck-qr-side">
-            <p class="ck-qr-note"><strong>掃一次，手機電腦同步：</strong>用手機相機直接掃描左側 QR Code 打開網頁，就會自動接上您的個人空間；之後無論在手機或電腦新增經文與點悟，兩邊都會即時同步。</p>
+            <p class="ck-qr-note"><strong>掃一次，手機電腦同步：</strong>用手機相機直接掃描這個 QR Code 打開網頁，就會自動接上您的個人空間；之後無論在手機或電腦新增經文與點悟，兩邊都會即時同步。</p>
             <div class="ck-acts">
               <button type="button" class="ck-btn gold" id="ckCopyUrl">📋 複製我的同步連結</button>
               <button type="button" class="ck-btn navy" id="ckQrDl">📥 下載 QR 圖片</button>
